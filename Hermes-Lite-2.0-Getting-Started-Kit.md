@@ -188,30 +188,3 @@ A completed Hermes-Lite 2.0 and N2ADR companion filter card in the recommended e
 For best accuracy, calibrate the power meter against a known reference with repeated readings. In Quisk this is under Config->Your Radio->Hardware->Power meter calibration. A similar calibration table can be made and/or used in Spark SDR.
 
 
-
-# Setup and Software
-
-You must set the bias current for the Hermes-Lite 2.0 PA. This is done via software and you can use either [Quisk](http://james.ahlstrom.name/quisk) or [Spark SDR Software](http://www.ihopper.org/radio). Thanks to N2ADR, there is also a [simple standalone program](http://james.ahlstrom.name/hl2setup/) to set the PA bias.
-
-For basic operation, the Hermes-Lite 2.0 is compatible with all software supporting the openHPSDR protocol 1.
-
-## Quisk Setup
-
-Please see the [HL2 Quisk Setup](https://youtu.be/1pPbQplSBoo) video.
-
-## Quisk PA Bias
-
-Please see the [HL2 Quisk PA Bias](https://youtu.be/mEUiqmx37L8) video.
-
-## PowerSDR
-
-Please see the [HL2 PowerSDR Setup](https://youtu.be/97UZi8qYAKM) video.
-
-
-# Gateware Update
-
-The assembled Hermes-Lite 2.0 comes with the latest gateware preinstalled. When the Hermes-Lite 2.0 gateware is updated, you may want to flash your unit with the latest version as described in the [Updating Gateware](Updating-Gateware) page.
-
-# LEDs
-
-See [this page](Hermes-Lite-2.0-Getting-Started#leds) for an description of the Hermes Lite 2.0 LEDs indicators.
