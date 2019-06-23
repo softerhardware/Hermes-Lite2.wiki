@@ -1,5 +1,3 @@
-# LEDs
-
 There are several LEDs which provide information about the Ethernet link and board status. From left to right, when viewing the front of the Hermes-Lite 2, there are:
 
 ## Ethernet Connector CN3

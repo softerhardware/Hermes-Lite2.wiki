@@ -1,6 +1,4 @@
 
-# Hermes-Lite 2.x Community Projects
-
 ## Hardware
 
  * [N2ADR's Companion Filter Board](http://james.ahlstrom.name/hl2filter)

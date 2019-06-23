@@ -1,7 +1,7 @@
 
 ## Where can I purchase a complete tested unit?
 
-The Hermes-Lite 2.0 is an experimental project which targets homebrewers. You are expected to complete the build as described on [this wiki page](https://github.com/softerhardware/Hermes-Lite2/wiki/Hermes-Lite-2.0-Getting-Started).
+The Hermes-Lite 2.0 is an experimental project which targets homebrewers. Some people buy all the parts and PCBs on their own and build a unit. We also have [group buys](Group-Buy) for completed units. 
 
 ## What frequencies does the Hermes-Lite 2.0 cover?
 

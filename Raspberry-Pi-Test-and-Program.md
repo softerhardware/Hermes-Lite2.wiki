@@ -1,4 +1,4 @@
-# Raspberry Pi Test and Program
+This page describes how to use a Raspberry Pi to test and program a new Hermes-Lite 2.0 unit. This is part of the procedure used by the group buy manufacturer.
 
 ## Install Raspberry Pi Image
 

@@ -1,5 +1,3 @@
-# Hermes-Lite 2.0 Basic Tests
-
 ## Visual Inspection
 
 Look for any obvious solder shorts or bridges, misaligned components, or poorly soldered components. In particular, check for tiny balls of solder near or in between the fine pitched leads of U2, U4, U6 and U7.

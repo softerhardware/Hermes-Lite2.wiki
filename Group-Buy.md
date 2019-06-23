@@ -15,7 +15,7 @@ Payment is through the www.makerfabs.com site and appears to be PayPal or bank t
 
 Makerfabs is saying 4-6 weeks for production, starting from April 1. From past experience, I know it can take longer as sometimes specific part orders are delayed.
 
-[Makerfabs](www.makerfabs.com )is a company in China's Silicon Delta that specializes in small batch assembly for open source and hardware projects. They assembled all the N2ADR companion filter boards (35 units) in the last two builds. I have worked with them successfully on other projects as well.
+[Makerfabs](www.makerfabs.com) is a company in China's Silicon Delta that specializes in small batch assembly for open source and hardware projects. They assembled all the N2ADR companion filter boards (35 units) in the last two builds. I have worked with them successfully on other projects as well.
 
 
 

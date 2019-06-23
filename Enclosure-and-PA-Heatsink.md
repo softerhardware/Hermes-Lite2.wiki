@@ -1,5 +1,3 @@
-# Enclosure
-
 For proper heat dissipation during full power transmit, you must use the recommended enclosure or other means of PA heat sinking. In all cases, do not operate the Hermes-Lite 2.0 if the onboard temperature sensor registers 60 degrees Celsius or higher.
 
 The recommended and tested enclosure for the Hermes-Lite 2 is brand SZOMK model number AK-C-C12. A raw finish (no powder coating) is recommended for best thermal dissipation. These enclosures are available from AliExpress, Ebay and Amazon. Equivalent enclosures can be found by searching for "55\*105\*150 aluminum" or "55\*106\*150 aluminum" on Google. Different permutations of 55\*105\*150 and substituting x for \* will lead to more hits. Note that some makers specify this enclosure at 106mm width and others at 105mm width. Some sources are:

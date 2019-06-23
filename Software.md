@@ -1,7 +1,3 @@
-
-
-# Software
-
 For basic operation, the Hermes-Lite 2.0 is compatible with all software supporting the openHPSDR protocol 1; a specific configuration may be needed to enable the PA output and use the companion filter board. Please refer to the following chapters for detailed instructions.
 
 [Quisk](http://james.ahlstrom.name/quisk/) and [SparkSDR](http://www.ihopper.org/radio/) have additional support for the Hermes-Lite, such as setting the PA bias, and are recommended.

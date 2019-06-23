@@ -1,4 +1,4 @@
-# Optional Connectors
+The Hermes-Lite 2.0 includes additonal hardware options on the main PCB. This page describes how to use some of these options.
 
 ## RF and Clock Connectors
 

@@ -1,4 +1,3 @@
-# Hermes-Lite2 Releases
 
 The Hermes-Lite 2 is an entirely open source and open hardware project. This includes not only the source files, but the tools used to design the Hermes-Lite as well as all production files. Full releases are found on [github](https://github.com/softerhardware/Hermes-Lite2/tree/master/hardware/hl/releases). Because this project is entirely open source and open hardware, there are several ways to realize a Hermes-Lite 2. A goal of this project is to explore and pursue new and inexpensive ways to have open hardware manufactured in small batches.
 
