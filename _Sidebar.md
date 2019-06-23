@@ -20,7 +20,7 @@
   * [Receiver Simulation](Receiver-Simulation)
   * [N2ADR Filter Board](N2ADR-Filter-Board-Plots)
 * Archive
-  * [Build 5 to 7 Kit Notes](Hermes-Lite-2.0-Getting-Started-Kit)
+  * [Build 5 to 7 Kit Notes](Hermes-Lite-2.0-Getting-Started)
   * [Beta3 Build Notes](Build-Notes-2.0beta3)
   * [Beta2 Build Notes](Build-Notes-2.0beta2)
 
