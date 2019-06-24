@@ -1,11 +1,16 @@
 For proper heat dissipation during full power transmit, you must use the recommended enclosure or other means of PA heat sinking. In all cases, do not operate the Hermes-Lite 2.0 if the onboard temperature sensor registers 60 degrees Celsius or higher.
 
-The recommended and tested enclosure for the Hermes-Lite 2 is brand SZOMK model number AK-C-C12. A raw finish (no powder coating) is recommended for best thermal dissipation. These enclosures are available from AliExpress, Ebay and Amazon. Equivalent enclosures can be found by searching for "55\*105\*150 aluminum" or "55\*106\*150 aluminum" on Google. Different permutations of 55\*105\*150 and substituting x for \* will lead to more hits. Note that some makers specify this enclosure at 106mm width and others at 105mm width. Some sources are:
+The recommended and tested enclosure for the Hermes-Lite 2 is brand SZOMK model number AK-C-C12. A raw finish (no powder coating) is recommended for best thermal dissipation. These enclosures are available from AliExpress, Ebay and Amazon. Equivalent enclosures can be found by searching for "55\*105\*150 aluminum" or "55\*106\*150 aluminum" on Google. Different permutations of 55\*105\*150 and substituting x for \* will lead to more hits. Note that some makers specify this enclosure at 106mm width and others at 105mm width. For best results, ensure that the slot is at least 1.6mm tall. Some sources are:
 
  * [Amazon](https://www.amazon.com/15010555mm-5-94-12-16inch-Electronic-Enclousure-Amplifier/dp/B00ZOM3BUK) raw aluminum
  * [Ebay](https://www.ebay.com/itm/Aluminium-Enclosure-Box-for-Electronic-Instrument-DIY-Project-150-106-55mm-/172974561580?var=&hash=item284616592c) unknown finish, MOQ 10
  * [Ebay](https://www.ebay.com/itm/DIY-Project-Aluminium-Enclosure-Box-for-Electronic-Instrument-150-106-55-mm-/253190179267) raw aluminum, MOQ 1
  * [AliExpress](https://www.aliexpress.com/store/product/10-pieces-silver-color-hot-selling-aluminum-industrial-case-for-electronics-pcb-size-55-106-150/505449_32589228296.html)
+
+Because of variation in PCB thickness and width, as well as in enclosure width and slot height, it is possible to have PCBs that don't fit well into the enclosure. It is easy to sand the sides of the PCBs to make them slightly narrower. Three or four strokes on a finer 100 to 200 grit sand paper is enough. It is harder if the PCB is too thick. If this is the case you may need to sand the slots of your enclosure, or use a dremel tool to make the slots taller. It may be easier to buy another enclosure with specified taller slots. Two such options are:
+
+ * [YGS-010-2](https://www.aliexpress.com/wholesale?catId=0&initiative_id=SB_20190623210902&SearchText=YGS-010-2)
+ * [AK-C-C69](https://www.aliexpress.com/wholesale?catId=0&initiative_id=SB_20190623211003&SearchText=ak-c-c69) with shorter overall height, one solid aluminum endplate which can be difficult to tool.
 
 ## PA Thermal Dissipation
 
