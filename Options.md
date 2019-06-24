@@ -1,5 +1,34 @@
 The Hermes-Lite 2.0 includes additonal hardware options on the main PCB. This page describes how to use some of these options.
 
+## FPGA-Generated Power Supply Switching Clock
+
+The N2ADR filter board picks up switching noise from the HL2 power supply via magnetic coupling of inductors in the high pass and 160M filters. You can see these spurs by viewing the bandscope view in Quisk with no antenna attached as shown below. These spurs are not or barely seen when using the HL2 standalone or with inline filters.
+
+[![powersupplyspurs](pictures/powersupplyspurs.png)](pictures/powersupplyspurs.png)
+
+The default internal switching frequency for the HL2 onboard regulators is around 900KHz. This can put the strong second harmonic in the 160M amateur radio band. A simple way to reduce these spurs is to not engage any of the N2ADR filters when receiving on 160M. Below is a picture of how to setup Quisk (similar for other software) to engage the 160M LPF filter during TX but not during RX. Note that on 160M the HPF that blocks AM broadcast frequencies is normally not engaged.
+
+[![filterselection](pictures/filterselection.png)](pictures/filterselection.png)
+
+In the picture below, you can see the difference when the 160M LPF filter is not used during RX.
+
+[![nopowersupplyspurs](pictures/nopowersupplyspurs.png)](pictures/nopowersupplyspurs.png)
+
+
+Another option is to move these spurs outside of the 160M band. The Hermes-Lite 2.0 has PCB support for the FPGA to generate the power supply switching frequency. Recent Hermes-Lite gateware (201906 and later) supports this option. The FPGA-generate frequency is at 1.059 MHz, and the strong lower frequency harmonics fall outside of any amateur radio bands. It may be that having these spurs present provides some incidental dither to the ADC for overall improvement.
+
+Enabling this feature requires a modification to build8 and early Hermes-Lite 2.0 units. In the picture below, move the jumpers pointed to by the red arrows, J11 and J2, to the footprints pointed to by the yellow arrows, R16 and R13. If you have 10K resistors, install them at J11 and J2. The 10K resistors are not required but help ensure that by default some power supply switching is on. This modification will probably be standard in builds after build8.
+
+[![switchfreqmod](pictures/switchfreqmod.jpg)](pictures/switchfreqmod.jpg)
+
+Below is a picture showing the FPGA-generated switching frequency enabled and disabled. Note the change in spur frequencies. Now there is a choice if a spur ever gets in the way. 
+
+[![switchedfreq](pictures/switchedfreq.png)](pictures/switchedfreq.png)
+
+
+By default, the gateware has the FPGA-generated switching frequency on. It can be disabled by setting the "LT2208 Random" bit which is unused in the HL2. Quisk and other software will have an option for this in the Hermes-Lite config screen. 
+
+
 ## RF and Clock Connectors
 
 There are various RF and clock connectors which may be installed depending on which (if any) external clock options are desired and which companion filter card is used. These are prefixed on the schematic with RF or CL. The expectation is that most builders will use edge mount SMA connectors.

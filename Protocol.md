@@ -27,7 +27,7 @@ Please refer to the [original openHPSDR protocol](https://github.com/TAPR/OpenHP
 | ---- | ------- | ----------- |
 | 0x00 | [25:24] | Speed (00=48kHz, 01=96kHz, 10=192kHz, 11=384kHz) |
 | 0x00 | [23:17] | Open Collector Outputs on Penelope or Hermes |
-| 0x00 | [12] | Hardware AGC (0=off, 1=on) |
+| 0x00 | [12] | FPGA-generated power supply switching clock (0=on, 1=off) |
 | 0x00 | [10] | VNA fixed RX Gain (0=-6dB, 1=+6dB) |
 | 0x00 | [6:3] | Number of Receivers (0000=1 to max 1011=12) |
 | 0x00 | [2] | Duplex (0=off, 1=on) |
