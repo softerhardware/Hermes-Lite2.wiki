@@ -49,6 +49,8 @@ Please refer to the [original openHPSDR protocol](https://github.com/TAPR/OpenHP
 | 0x0a | [22] | PureSignal (0=disable, 1=enable) |
 | 0x0a | [6] | See LNA gain section below |
 | 0x0a | [5:0] | LNA[5:0] gain |
+| 0x10 | [31:24] | CW Hang Time in ms, bits [9:2] |
+| 0x10 | [17:16] | CW Hang Time in ms, bits [1:0] |
 | 0x12 | [31:0] | If present, RX8 NCO Frequency in Hz |
 | 0x13 | [31:0] | If present, RX9 NCO Frequency in Hz |
 | 0x14 | [31:0] | If present, RX10 NCO Frequency in Hz |
