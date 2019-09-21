@@ -26,8 +26,7 @@ Below is a picture showing the FPGA-generated switching frequency enabled and di
 [![switchedfreq](pictures/switchedfreq.png)](pictures/switchedfreq.png)
 
 
-By default, the gateware has the FPGA-generated switching frequency on. It can be disabled by setting the "LT2208 Random" bit which is unused in the HL2. Quisk and other software will have an option for this in the Hermes-Lite config screen. 
-
+By default, the gateware has the FPGA-generated switching frequency on. It can be disabled by setting the "LT2208 Random" bit which is unused in the HL2. You can find the checkbox control for "LT2208 Random" in PowerSDR and other openhpsdr software configuration screens. On Quisk, there is Config-><Your Radio Name>->Hardware->Disable Power Supply Sync to turn this feature off or on.
 
 ## RF and Clock Connectors
 
