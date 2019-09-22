@@ -2,13 +2,13 @@ This page describes how to use a Raspberry Pi to test and program a new Hermes-L
 
 ## Install Raspberry Pi Image
 
- 1. Download and unzip the [custom Raspberry Pi Image](https://drive.google.com/open?id=1N8F8ojId98owi9X35IN-GPUHIj28Xnnh).
+ 1. Download and unzip the [custom Raspberry Pi 20190922 Image](https://drive.google.com/open?id=11pNabsrPLOLZlFHSVjXNt32HlUrmWPVZ)
  1. Copy the Raspberry Pi Image to an SD card, size 4GB or larger. [BalenaEtcher](https://www.balena.io/etcher/) works well. See the [Raspberry Pi Documentation](https://www.raspberrypi.org/documentation/installation/installing-images/) for more details.
 
 
 ## Setup Raspberry Pi
 
- 1. Insert the SD card with the custom Raspberry Pi Image into your [Raspberry Pi 3 Model B](https://www.makerfabs.com/Raspberry-Pi-3-Model-B-ARMv8-with-1G-RAM.html ).
+ 1. Insert the SD card with the custom Raspberry Pi Image into your [Raspberry Pi 3 Model B](https://www.makerfabs.com/Raspberry-Pi-3-Model-B-ARMv8-with-1G-RAM.html ). This must be a Raspberry Pi 3 Model B with black CPU, not silver CPU.
  1. Connect keyboard, mouse, monitor, power supply and ethernet cable to your Raspberry Pi. Leave the other end of the ethernet cable free. It will connect directly to the Hermes-Lite 2.0. No router or switch is necessary.
 
  ![](pictures/rpi/rpi1.jpg)
@@ -74,16 +74,22 @@ Shown below is a close up picture of the cable and attenuator.
  1. Turn power on to the Raspberry Pi.
  1. Once the Raspberry Pi has booted, turn power on to the Hermes-Lite 2.0.
  1. Double-click on the desktop icon labeled Program.
- 1. After 20 to 30 seconds, you should see the message below in the terminal window.
-    ```
-    Exit code = 0... Success
-    [RPi] closed JTAG
-    SUCCESS: Final configure
-    ```
+ 1. After 20 to 30 seconds, you should see a green SUCCESS message in the terminal window if all programming steps completed.
  1. Close the terminal window by clicking on the top-right X.
 
  **IMPORTANT: If programming does not complete within 1 minute, remove power from Hermes-Lite 2.0 unit quickly. Do not leave powered up for a long time (>5 minutes) without proper programming.**
 
+## Test Flashed Gatware and Clock
+
+After programming, power cycle the HL2 unit. This is to double-check that the gateware has been flashed to the EEPROM. The HL2 unit should have 2 LEDs, idle mode and link speed, IP assignment and radio HW status, solid. See the picture below to identify the LEDs as well as the [LEDs wiki page](LEDs).
+
+[![hl2b8leds](pictures/hl2b8leds.jpg)](pictures/hl2b8leds.jpg)
+
+It is important that the radio HW status is on solid. If not, there may be an issue with the radio clock X2. If the LED is off, use an oscilliscope to verify that there is a clock. See the pictures below for probe points and expected signals. Note that this is a clipped sine wave oscillator so the output is only expected to be about 900mV peak to peak at 38.6 MHz. Check the soldering of X2, B57 and U6. Sometimes X2 is damaged by excessive heat during assembly and may need to be replaced.
+
+[![probe_clock](pictures/probe_clock.jpg)](pictures/probe_clock.jpg)
+
+[![scope_clock](pictures/scope_clock.jpg)](pictures/scope_clock.jpg)
 
 ## Test
 
@@ -97,7 +103,7 @@ Shown below is a close up picture of the cable and attenuator.
 
 ![](pictures/rpi/hl2setup.png)
 
-More detailed test output is seen in the terminal window. An example is shown below.
+More detailed test output is seen in the terminal window. An example is shown below. Some failing tests will also identify board components to check.
 
 ![](pictures/rpi/hl2setupv.png)
 
