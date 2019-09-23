@@ -8,7 +8,15 @@ Please see the [HL2 Quisk Setup](https://youtu.be/1pPbQplSBoo) video.
 
 ## PowerSDR
 
-Please see the [HL2 PowerSDR Setup](https://youtu.be/97UZi8qYAKM) video.
+Please see the [HL2 PowerSDR Setup](https://youtu.be/97UZi8qYAKM) video. This video captures PowerSDR setup unique to the Hermes-Lite. Once setup, PowerSDR should behave very similar to use with openhpsdr radios. Please refer to other PowerSDR resources for more details on setting up audio, microphones, puresignal, etc. The Hermes-Lite 2.0 is intended to be an internet appliance so all audio must go through the host PC's sound card. Here are some helpful resources:
+
+ * [Setting up TX audio gain](http://www.w1aex.com/anantxgain/anantxgain.html) 
+ * [Setting up TX audio gain video](https://www.youtube.com/watch?v=fV_iolSf3OA)
+ * [Openhpsdr](http://openhpsdr.org/)
+ * [Openhpsdr List](http://openhpsdr.org/reflector.php)
+ * [Apache Labs List](https://groups.yahoo.com/neo/groups/apache-labs/conversations/messages)
+ * [Apache Labs Community](http://www.apache-labs.com/community)
+
 
 # Calibration
 
