@@ -39,7 +39,7 @@ Please refer to the [original openHPSDR protocol](https://github.com/TAPR/OpenHP
 | 0x06 | [31:0] | If present, RX5 NCO Frequency in Hz |
 | 0x07 | [31:0] | If present, RX6 NCO Frequency in Hz |
 | 0x08 | [31:0] | If present, RX7 NCO Frequency in Hz |
-| 0x09 | [31:24] | Hermes TX Drive Level
+| 0x09 | [31:24] | Hermes TX Drive Level (only [31:28] used)
 | 0x09 | [23] | VNA mode (0=off, 1=on) |
 | 0x09 | [22] | Alex manual mode (0=off, 1=on) (Not implemented yet) |
 | 0x09 | [19] | Onboard PA (0=off, 1=on) |
