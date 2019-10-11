@@ -2,8 +2,9 @@
 ## Hardware
 
  * [N2ADR's Companion Filter Board](http://james.ahlstrom.name/hl2filter)
- * [JI1UDD's CompactTRX with Power Control, Filters, and Audio Codec](https://github.com/ji1udd/Hermes-Lite2/tree/CompactTRX)
-   * [JI1UDD's Updates](https://github.com/ji1udd/Hermes-Lite2/tree/CTRX_HL2b5)
+ * [PA3GSB's Radioberry](https://github.com/pa3gsb/Radioberry-2.x) with tight Raspberry Pi integration
+ * [JI1UDD's Hermes-Lite 2.0 Plus](https://github.com/ji1udd/Hermes-Lite2)
+   * [Supporting group](https://groups.io/g/HermesLite2Plus)
    * [VU2ZAZ's updates for hl2b5 and later Hermes-Lite](https://github.com/bnamnaidu/HL2-Companion-board-codec-and-Filter-)
  * [ZL2APV's Diode-Switched Filter Board](https://github.com/radi8/HL_TX-RX_Filters)
  * [EA4GPZ's Hardrock-50 Amp Setup](http://destevez.net/2018/01/interfacing-the-hardrock-50-hf-amplifier-to-the-hermes-lite-2)
