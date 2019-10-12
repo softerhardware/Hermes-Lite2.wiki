@@ -155,8 +155,7 @@ Only the first 3 addresses are in use and correspond to response in the original
 | 0x02 | [31:16] | Reverse Power |
 | 0x02 | [15:0] | Current |
 
-** Underflow when [15:14] == 2'b10
-** Overflow when [15:14] == 2'b11 
+** Underflow when [15:14] == 2'b10  Overflow when [15:14] == 2'b11 
 
 
 ### Request Response when ACK==1
