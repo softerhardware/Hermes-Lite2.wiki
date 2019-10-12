@@ -147,13 +147,16 @@ Only the first 3 addresses are in use and correspond to response in the original
 | RADDR | RDATA    | Description |
 | ---- | ------- | ----------- |
 | 0x00 | [24]  | RF ADC Overload |
-| 0x00 | [15] | Under/overflow Recovery |
+| 0x00 | [15] | Under/overflow Recovery** |
 | 0x00 | [14:8] | TX IQ FIFO Count MSBs |
 | 0x00 | [7:0] | Firmware Version |
 | 0x01 | [31:16] | Temperature |
 | 0x01 | [15:0] | Forward Power |
 | 0x02 | [31:16] | Reverse Power |
 | 0x02 | [15:0] | Current |
+
+** Underflow when [15:14] == 2'b10
+** Overflow when [15:14] == 2'b11 
 
 
 ### Request Response when ACK==1
