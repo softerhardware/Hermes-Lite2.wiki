@@ -147,8 +147,8 @@ Only the first 3 addresses are in use and correspond to response in the original
 | RADDR | RDATA    | Description |
 | ---- | ------- | ----------- |
 | 0x00 | [24]  | RF ADC Overload |
-| 0x00 | [23:16] | TX IQ FIFO Underflow |
-| 0x00 | [15:8] | TX IQ FIFO Overflow |
+| 0x00 | [15] | Under/overflow Recovery |
+| 0x00 | [14:8] | TX IQ FIFO Count MSBs |
 | 0x00 | [7:0] | Firmware Version |
 | 0x01 | [31:16] | Temperature |
 | 0x01 | [15:0] | Forward Power |
