@@ -4,7 +4,7 @@
 # HL2 General Purpose IO Assignment
 
 | Pin | IO | Assignment |
-| ------------- | ------------- |
+| --- | -- | ---------- |
 | DB1-1 | 2.5V IO | RXD UART |
 | DB1-2 | 2.5V IO | TXD UART |
 | DB1-3 | 2.5V IO | CW Sidetone PWM |
