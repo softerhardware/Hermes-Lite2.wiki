@@ -6,6 +6,7 @@
 * [Community Projects](Community-Projects)
   * [Enabling EER PWM](Enabling-EER-PWM-Output)
 * [Hardware](Hardware)
+  * [IO](IO)
   * [Power Supply](Power-Supply)
   * [LEDs](LEDs)
   * [Enclosure/PA Heatsink](Enclosure-and-PA-Heatsink)
