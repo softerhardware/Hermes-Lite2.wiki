@@ -4,6 +4,7 @@
   * [Releases](Releases)
   * [Latest Group Buy](Group-Buy)
 * [Community Projects](Community-Projects)
+  * [Contributor Guidelines](Contributor-Guidelines)
   * [Enabling EER PWM](Enabling-EER-PWM-Output)
 * [Hardware](Hardware)
   * [IO](IO)
