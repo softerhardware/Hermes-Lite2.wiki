@@ -7,7 +7,7 @@ The Hermes-Lite 2.0 is an experimental open-source project. "One-off" changes by
 
 ## Larger Contributions
 
-Once your contribution has about 10 adopters, and you would like or expect to have more, then additional coordination is required. Please start a [group](https://groups.google.com/forum/#!forum/hermes-lite) thread expressing your intent and addressing these topics. For acceptance, you must obtain the approval (or at least no rejection) from past significant contributors. This includes those who have made significant past contributions to the hardware, gateware or software. You also must obtain final approval from the project lead, KF7O.
+Once your contribution has about 5 adopters, and you would like or expect to have more, then additional coordination is required. Please start a [group](https://groups.google.com/forum/#!forum/hermes-lite) thread expressing your intent and addressing these topics. For acceptance, you must obtain the approval (or at least no rejection) from past significant contributors to HL2 hardware, gateware or software. You also must obtain final approval from the project lead and owner, KF7O.
 
 ### IO Requirements and Changes
 
@@ -15,7 +15,7 @@ What IO requirements or IO changes does your contribution make? How will this pl
 
 ### Gateware Requirements and Changes
 
-What changes does your contribution require? How will this play nicely with the existing standard gateware and gateware with other options enabled? Is your contribution an option that is enabled for a special gateware build, or should it be included in all gateware builds? How have you integrated your changes into the main github branch?
+What gateware changes does your contribution require? How will this play nicely with the existing standard gateware and gateware with other options enabled? Is your contribution an option that is enabled for a special gateware build, or should it be included in all gateware builds? How have you integrated your changes into the main github branch?
 
 It is the contributors responsibility to submit or find someone to submit any gateware changes to the main repository. The Hermes-Lite 2.0 project follows the standard [git pull request](https://help.github.com/en/articles/about-pull-requests) paradigm for accepting changes to the gateware. If your changes are just a handful of lines, the changed file(s) or a patch can be sent directly to the group. This should be done in a timely manner so that your changes do not become stale.
 
@@ -35,12 +35,12 @@ How will users obtain support for your contribution? Will you be available on th
 
 If your contribution requires new hardware, how will a user obtain that hardware? Is that documented with a clear schematic, BOM and assembly procedure? 
 
-Sales of Hermes-Lite 2.0 related hardware is allowed on the [group](https://groups.google.com/forum/#!forum/hermes-lite) provided it is for an approved project, and your charge to a user is primarily your out-of-pocket costs plus no more than ~20% for your handling.
+Sales of Hermes-Lite 2.0 related hardware is allowed on the [group](https://groups.google.com/forum/#!forum/hermes-lite) provided it is for an approved project, and your charge to a user is your out-of-pocket costs plus no more than ~20% for your handling.
 
 
 ## Verilog
 
-The Hermes-Lite 2.0 gateware is written in Verilog, a standard industry-adopted hardware description language. Contributions to the gateware will require a good understanding of Verilog. Here are a few pointers for learning Verilog.
+The Hermes-Lite 2.0 gateware is written in Verilog, a industry-standard hardware description language. Contributions to the gateware will require a good understanding of Verilog. Here are a few pointers for learning Verilog.
 
 The free site [EDA Playground](https://www.edaplayground.com/) offers online access to various Verilog compilers, simulators and examples. you can practice and test Verilog by writing short bits of code online and then simulating. It is a great tool to use to learn Verilog. As part of my interview process, I always have candidates go to this site and write some specific Verilog modules for me.
 
@@ -54,7 +54,7 @@ Intel's Quartus, which is used for Synthesis, also includes an IDE if your prefe
 
 Learning Verilog takes time and effort. You can't expect a quick answer from the group. You will have to use the resources above, and then study and practice.
 
-  
+
 
 
 
