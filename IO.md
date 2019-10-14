@@ -7,9 +7,9 @@ This is the tentative IO assignment for the standard HL2 gateware. It is still p
 
 | Pin | IO | Assignment |
 | --- | -- | ---------- |
-| DB1-1 | 2.5V IO | ATU Tune Requst |
-| DB1-2 | 2.5V IO | TXD UART |
-| DB1-3 | 2.5V IO | CW Sidetone PWM |
+| DB1-1 | 2.5V IO | CW Sidetone PWM |
+| DB1-2 | 2.5V IO | ATU Tune Request |
+| DB1-3 | 2.5V IO | TXD UART |
 | DB1-4 | 2.5V IO | FAN PWM |
 | DB1-5 | 2.5V IO | TX Envelope PWM inverted |
 | DB1-6 | 2.5V IO | TX Envelope PWM |
