@@ -46,7 +46,7 @@ The free site [EDA Playground](https://www.edaplayground.com/) offers online acc
 
 There are numerous videos on YouTube that can help you learn Verilog. For HL2 gateware development, you should focus on SystemVerilog or Verilog for logic-level design. Verilog is used for other applications too such as testbenches, low-level VLSI modeling, and more. These uses are not required for the HL2 gateware. Some videos to get your started are [Verilog HDL Basics](https://www.youtube.com/watch?v=PJGvZSlsLKs) and this [IIT Lecture Series](https://www.youtube.com/watch?v=FWE0-FOoE4s&list=PLUtfVcb-iqn-EkuBs3arreilxa2UKIChl).
 
-You may also find good online courses for Verilog. Just do a google search. Stanford, MIT, CMU and other universities may be running courses that teach some Verilog.
+You may also find good online courses for Verilog. Just do a google search. Stanford, MIT, CMU and other universities may be running courses that teach some Verilog. The OpenHPSDR project has also prepared a [Verilog lecture and lab series](http://verilog.openhpsdr.org/) with special attention paid to the use and architecture of FPGA-based SDR devices and the OpenHPSDR architecture in particular.
 
 There are also many good books and documents on Verilog or SystemVerilog. Again, look for books that focus on Verilog or SystemVerilog for design (not testing), and in particular FPGA use. I particularly appreciate the resources at [Sutherland HDL](http://www.sutherland-hdl.com/index.html).
 
