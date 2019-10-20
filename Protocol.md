@@ -176,3 +176,75 @@ By default, gateware will echo the request address and data, RADDR=ADDR and RDAT
 
 To prevent starvation of the classic responses, software should only send a command with RQST set periodically. For example, every other sent command may be one that is a request. 
 
+
+
+## Configuration EEPROM
+
+U15, the MCP4662 digital rheostat used to store the PA bias settings, contains 10 9-bit words of general purpose nonvolatile memory. The HL2 will allocate this memory as shown in the table below. In most cases, the 9th bit is not used and only byte values matter.
+
+| Address | Bits | Description |
+| ------- | ---- | ----------- |
+| 0x00 | [7:0] | Volatile Wiper 0 |
+| 0x01 | [7:0] | Volatile Wiper 1 |
+| 0x02 | [7:0] | Nonvolatile Wiper 0 (PA Bias0) |
+| 0x03 | [7:0] | Nonvolatile Wiper 1 (PA Bias1) |
+| 0x04 | [8:0] | Volatile TCON Register |
+| 0x05 | [8:0] | Status Register |
+| 0x06 | [7]   | Use Fixed IP |
+|      | [6]   | Use MAC Bytes |
+|      | [5]   | 1 = Favor Fixed IP over DHCP |
+|      |       | 0 = Favor DHCP over Fixed IP |
+|      | [4:0] | Reserved |
+| 0x07 | [7:0] | Reserved |
+| 0x08 | [7:0] | W of IP W.X.Y.Z |
+| 0x09 | [7:0] | X of IP W.X.Y.Z |
+| 0x0A | [7:0] | Y of IP W.X.Y.Z |
+| 0x0B | [7:0] | Z of IP W.X.Y.Z |
+| 0x0C | [7:0] | Y of MAC U:V:W:X:Y:Z |
+| 0x0D | [7:0] | Z of MAC U:V:W:X:Y:Z |
+| 0x0E | [7:0] | Reserved |
+| 0x0E | [7:0] | Reserved |
+
+### Write EEPROM
+
+The EEPROM is written in the same way that bias values are written. A 32-bit word is written to ADDR 0x3d or 0x7d for response. This 32-bit word has the format 0x06a8A0vv where A is the address from the table above and vv is the byte to be written. For example, to set 0xEF of MAC U:V:W:X:Y:0xEF, the 32-bit word should be 0x06a8D0EF.
+
+
+## Metis Discovery Reply
+
+The [Metis](https://github.com/TAPR/OpenHPSDR-Firmware/tree/master/Protocol%201/Documentation) document describes the discovery reply packet as,
+
+<0xEFFE><Status>< Metis MAC Address><Code Version><Board_ID><49 bytes of 0x00>
+
+Some of the 49 bytes of 0x00 are repurposed to provide software with additional information as shown in the table below.
+
+| Address | Bits | Description |
+| ------- | ---- | ----------- |
+| 0x00 | [7:0] | 0xEF |
+| 0x01 | [7:0] | 0xFE |
+| 0x02 | [7:0] | 0x02 if not sending and 0x03 if sending data |
+| 0x03 | [7:0] | U of MAC U:V:W:X:Y:Z |
+| 0x04 | [7:0] | V of MAC U:V:W:X:Y:Z |
+| 0x05 | [7:0] | W of MAC U:V:W:X:Y:Z |
+| 0x06 | [7:0] | X of MAC U:V:W:X:Y:Z |
+| 0x07 | [7:0] | Y of MAC U:V:W:X:Y:Z |
+| 0x08 | [7:0] | Z of MAC U:V:W:X:Y:Z |
+| 0x09 | [7:0] | Gateware Version |
+| 0x0A | [7:0] | Board ID, 0x06 for HL2, 0x01 for Hermes Emulation |
+| 0x0B | [7:0] | MCP4662 0x02 PA Bias 0 | 
+| 0x0C | [7:0] | MCP4662 0x03 PA Bias 1 | 
+| 0x0D | [7:0] | MCP4662 0x08 Fixed IP |
+| 0x0E | [7:0] | MCP4662 0x09 Fixed IP |
+| 0x0F | [7:0] | MCP4662 0x0A Fixed IP |
+| 0x10 | [7:0] | MCP4662 0x0B Fixed IP |
+| 0x11 | [7:0] | MCP4662 0x0C MAC |
+| 0x12 | [7:0] | MCP4662 0x0D MAC |
+| 0x13 | [7:0] | Number of Hardware Receivers | 
+| 0x14 | [7:0] | MCP4662 0x06 Config Bits |
+| 0x15 | [7:0] | MCP4662 0x07 Reserved Config Bits |
+| 0x16 | [7:6] | 00 wide band data is 12-bit sign extended two's complement |
+|      |       | 01 wide band data is 16-bit two's complement |
+|      | [5:0] | Reserved |
+| 0x17-0x3B |  | Reserved |
+
+
