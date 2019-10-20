@@ -107,17 +107,18 @@ Bias voltages are set via I2C2. Bias[7:0] is an 8-bit value. A value of 0xff is 
 During experimentation or initial current measurement, set the volatile value. Once a user picks a final bias value, set the nonvolatile value. The nonvolatile value is only loaded at the next power cycle.
 
 ##### Set Bias0 Volatile Value
-I2C2 = 0x06a800vv where vv is bias0[7:0]
+I2C2 = 0x06ac00vv where vv is bias0[7:0]
 
 ##### Set Bias0 Nonvolatile Value
-I2C2 = 0x06a820vv where vv is bias0[7:0]
+I2C2 = 0x06ac20vv where vv is bias0[7:0]
 
 ##### Set Bias1 Volatile Value
-I2C2 = 0x06a810vv where vv is bias1[7:0]
+I2C2 = 0x06ac10vv where vv is bias1[7:0]
 
 ##### Set Bias1 Nonvolatile Value
-I2C2 = 0x06a830vv where vv is bias1[7:0]
+I2C2 = 0x06ac30vv where vv is bias1[7:0]
 
+Note that for the Hermes-Lite2 beta2 and earlier the 0xac byte in the values above should be replaced with 0xa8 since a different digital POT was used there. A beta2 board will report a Code Version lower than 60 (decimal).
 
 ## Data from Hermes-Lite2 to PC
 
