@@ -215,7 +215,7 @@ The EEPROM is written in the same way that bias values are written. A 32-bit wor
 
 The [Metis](https://github.com/TAPR/OpenHPSDR-Firmware/tree/master/Protocol%201/Documentation) document describes the discovery reply packet as,
 
-<0xEFFE><Status>< Metis MAC Address><Code Version><Board_ID><49 bytes of 0x00>
+<0xEFFE>< Status>< Metis MAC Address><Code Version><Board_ID><49 bytes of 0x00>
 
 Some of the 49 bytes of 0x00 are repurposed to provide software with additional information as shown in the table below.
 
