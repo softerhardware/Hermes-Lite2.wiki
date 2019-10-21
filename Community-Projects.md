@@ -2,6 +2,7 @@
 ## Hardware
 
  * [N2ADR's Companion Filter Board](http://james.ahlstrom.name/hl2filter)
+ * [DL9LJ's HL2 with 300W PA](https://github.com/dl9lj/pa)
  * [PA3GSB's Radioberry](https://github.com/pa3gsb/Radioberry-2.x) with tight Raspberry Pi integration
  * [JI1UDD's Hermes-Lite 2.0 Plus](https://github.com/ji1udd/Hermes-Lite2)
    * [Supporting group](https://groups.io/g/HermesLite2Plus)
