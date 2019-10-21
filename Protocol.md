@@ -191,8 +191,8 @@ U15, the MCP4662 digital rheostat used to store the PA bias settings, contains 1
 | 0x03 | [7:0] | Nonvolatile Wiper 1 (PA Bias1) |
 | 0x04 | [8:0] | Volatile TCON Register |
 | 0x05 | [8:0] | Status Register |
-| 0x06 | [7]   | Use Fixed IP |
-|      | [6]   | Use MAC Bytes |
+| 0x06 | [7]   | 1 = Valid IP |
+|      | [6]   | 1 = Valid MAC Bytes |
 |      | [5]   | 1 = Favor DHCP over Fixed IP |
 |      |       | 0 = Favor Fixed IP over DHCP |
 |      | [4:0] | Reserved |
