@@ -1,6 +1,6 @@
 This protocol is based on the original protocol1 from openHPSDR consisting of [USB_protocol_V document](https://github.com/TAPR/OpenHPSDR-SVN/tree/master/Documentation) and [Metis](https://github.com/TAPR/OpenHPSDR-Firmware/tree/master/Protocol%201/Documentation). It is intended to remain compatible with a core subset of the openHPSDR protocol such that the Hermes-Lite2 may operate in basic mode with standard openHPSDR software.
 
-The Hermes-Lite2 will use Board_ID 0x07. 
+The Hermes-Lite2 will use Board_ID 0x07.
 
 ## Data from PC to Hermes-Lite2
 
@@ -21,7 +21,7 @@ The Hermes-Lite2 will use Board_ID 0x07.
 
 This table shows the Hermes-Lite2 64 word memory map. These 64 addresses correspond to the first 64 addresses of the original openHPSDR's 128 address space. Since only 17 addresses are currently in use by the original openHPSDR protocol, no existing funtionality is left uncovered. Instead of the full address space, Hermes-Lite2 repurposes C0[7] to serve as a request bit, RQST. If this bit is set, the Hermes-Lite2 will respond as described later. If this bit is not set, the Hermes-Lite2 will cycle through the standard openHPSDR responses as specified in the original protocol.
 
-Please refer to the [original openHPSDR protocol](https://github.com/TAPR/OpenHPSDR-SVN/tree/master/Documentation) when adding or repurposing locations. As of version 1.58, openHPSDR defines uses for addresses from 0x00 up to and including 0x11. 
+Please refer to the [original openHPSDR protocol](https://github.com/TAPR/OpenHPSDR-SVN/tree/master/Documentation) when adding or repurposing locations. As of version 1.58, openHPSDR defines uses for addresses from 0x00 up to and including 0x11.
 
 | ADDR | DATA    | Description |
 | ---- | ------- | ----------- |
@@ -61,29 +61,29 @@ Please refer to the [original openHPSDR protocol](https://github.com/TAPR/OpenHP
 | 0x3b | [31:24] | AD9866 SPI cookie, must be 0x06 to write |
 | 0x3b | [20:16] | AD9866 SPI address |
 | 0x3b | [7:0] | AD9866 SPI data |
-| 0x3c | [31:24] | I2C1 cookie, must be 0x06 to write |
+| 0x3c | [31:24] | I2C1 cookie, must be 0x06 to write, 0x07 to read |
 | 0x3c | [23] | I2C1 stop at end (0=continue, 1=stop) |
 | 0x3c | [22:16] | I2C1 target chip address |
 | 0x3c | [15:8] | I2C1 control |
-| 0x3c | [7:0] | I2C1 data |
-| 0x3d | [31:24] | I2C2 cookie, must be 0x06 to write |
+| 0x3c | [7:0] | I2C1 data (only for write) |
+| 0x3d | [31:24] | I2C2 cookie, must be 0x06 to write, 0x07 to read |
 | 0x3d | [23] | I2C2 stop at end (0=continue, 1=stop) |
 | 0x3d | [22:16] | I2C2 target chip address |
 | 0x3d | [15:8] | I2C2 control |
-| 0x3d | [7:0] | I2C2 data |
-| 0x3f | [31:0] | Extended Write Data |
+| 0x3d | [7:0] | I2C2 data (only for write) |
+| 0x3f | [31:0] | Error for responses |
 
 
 ### LNA Gain
 
-When bit 6 at address 0x0a is set, then LNA LNA[5:0] is passed directly to the AD9866 for full -12dB (0) to +48dB (60) gain range. When bit 6 is not set, Hermes backwards compatibility is selected. Only gain levels from -12dB to +20dB are available. The value LNA[4:0] is 32 bits of attenuation to match the Hermes, where 0 is no attenuation (+19dB) and 32 is maximum attenuation (-12dB). The Hermes has +20dB of gain by default which is attenuated by the step attenuator. Address 0x0a bit 5 selects whether the step attenuator is on (1) or off (0). If the step attenuator is off, the Hermes-Lite will default to +20dB of LNA gain. 
+When bit 6 at address 0x0a is set, then LNA LNA[5:0] is passed directly to the AD9866 for full -12dB (0) to +48dB (60) gain range. When bit 6 is not set, Hermes backwards compatibility is selected. Only gain levels from -12dB to +20dB are available. The value LNA[4:0] is 32 bits of attenuation to match the Hermes, where 0 is no attenuation (+19dB) and 32 is maximum attenuation (-12dB). The Hermes has +20dB of gain by default which is attenuated by the step attenuator. Address 0x0a bit 5 selects whether the step attenuator is on (1) or off (0). If the step attenuator is off, the Hermes-Lite will default to +20dB of LNA gain.
 
 ### Additional Command and Control
 
 Since the Hermes-Lite2 does not include an audio codec, there is no use for the audio data sent to the Hermes-Lite2. The first stereo audio sample pair, <L1><L0><R1><R0>, as described in the openHPSDR specification, occurs immediately after the 32-bit DATA word in a frame. This 32-bit word is reserved for Hermes-Lite2 use as follows:
 
  * [31:24] Reserved
- * [15:0] EADDR 
+ * [15:0] EADDR
 
 The extended address, EADDR, is the location to which the extended write data, base address 0x3f, will be written. This reserves space for possible future expansion. The extended address space does not overlap with the base address space. The extended memory map will be added as needed.
 
@@ -92,11 +92,11 @@ The extended address, EADDR, is the location to which the extended write data, b
 
 The Hermes-Lite 2 uses I2C to communicate with a companion filter board. Software can always use the low-level I2C interface and write any desired I2C command to a custom companion filter board. To support some integration with PowerSDR and other software, the Hermes-Lite 2 will also translate some protocol 1 filter selection commands into appropriate I2C commands for an attached MCP23008 I2C to 8-bit parallel port bus expander at address 0x20.
 
-Standard mode is enabled when Alex manual mode enabled is off, the default. See the memory map above to identify the Alex manual mode enabled bit. In this mode, the gateware sends the 7 bits of "Open Collector Outputs on Penelope or Hermes" as specified in the above memory map. These 7 bits map to bits GP6:GP0 on the MCP23008. These bits stay the same during TX and RX. These bits are only updated when software sends a new "Open Collector Outputs on Penelope or Hermes" value. The MCP23008 GP7 will be 1 during transmit, 0 during receive. (GP7 is not yet implemented.) 
+Standard mode is enabled when Alex manual mode enabled is off, the default. See the memory map above to identify the Alex manual mode enabled bit. In this mode, the gateware sends the 7 bits of "Open Collector Outputs on Penelope or Hermes" as specified in the above memory map. These 7 bits map to bits GP6:GP0 on the MCP23008. These bits stay the same during TX and RX. These bits are only updated when software sends a new "Open Collector Outputs on Penelope or Hermes" value. The MCP23008 GP7 will be 1 during transmit, 0 during receive. (GP7 is not yet implemented.)
 
 When Alex manual mode is enabled, Alex HPF, LPF and various other Alex control bits are repurposed to create an 8-bit TX and another 8-bit RX filter selection setting. See "I2C Filter setting selection" in the above memory map. The 8-bit RX setting is sent to the MCP23008 as GP7:GP0 during RX, and the 8-bit TX setting is sent during TX. It is up to software and the companion filter board to define a meaning for each bit. Some example are described below.
 
-If a user wants bit 7 to indicate TX or RX, bit 7 must be set in the TX setting and cleared in the RX setting. 
+If a user wants bit 7 to indicate TX or RX, bit 7 must be set in the TX setting and cleared in the RX setting.
 
 If a user wants both HPF and LPF selection (instead of one hot filter selection), then a user can define bits 6:4 as a 1 of 8 HPF selection and bits 3:0 as a 1 of 16 LPF selection.
 
@@ -156,7 +156,7 @@ Only the first 3 addresses are in use and correspond to response in the original
 | 0x02 | [31:16] | Reverse Power |
 | 0x02 | [15:0] | Current |
 
-** Underflow when [15:14] == 2'b10  Overflow when [15:14] == 2'b11 
+** Underflow when [15:14] == 2'b10  Overflow when [15:14] == 2'b11
 
 
 ### Request Response when ACK==1
@@ -173,9 +173,9 @@ Only the first 3 addresses are in use and correspond to response in the original
 
 ### Base Memory Map when ACK==1
 
-By default, gateware will echo the request address and data, RADDR=ADDR and RDATA=DATA, once per each request received. Future requests may respond with specific data and will be defined here when needed. Note that historic commands such as set RX frequency are forced to respond if RQST was set.
+For writes, the default case, gateware will echo the request address and data, RADDR=ADDR and RDATA=DATA, once per each request received. Note that historic write commands such as set RX frequency are forced to respond if RQST was set. For I2C reads, the RDATA will be populated with 4 bytes of I2C data. RADDR will still match the original ADDR. If a write or read is attempted when the I2C or AD9866 subsystems are busy, an error response will returned. An RADDR of 0x3F is indicates error. RDATA will match the original request.
 
-To prevent starvation of the classic responses, software should only send a command with RQST set periodically. For example, every other sent command may be one that is a request. 
+To prevent starvation of the classic responses, software should only send a command with RQST set periodically. For example, every other sent command may be one that is a request. Also, it is expected that software never makes more than one request at a time. If a RQST is made, another RQST should not be made until after the last RQST was acknowledged with ACK.
 
 
 
@@ -204,11 +204,25 @@ U15, the MCP4662 digital rheostat used to store the PA bias settings, contains 1
 | 0x0C | [7:0] | Y of MAC U:V:W:X:Y:Z |
 | 0x0D | [7:0] | Z of MAC U:V:W:X:Y:Z |
 | 0x0E | [7:0] | Reserved |
-| 0x0E | [7:0] | Reserved |
+| 0x0F | [7:0] | Reserved |
 
 ### Write EEPROM
 
-The EEPROM is written in the same way that bias values are written. A 32-bit word is written to ADDR 0x3d or 0x7d for response. This 32-bit word has the format 0x06a8A0vv where A is the address from the table above and vv is the byte to be written. For example, to set 0xEF of MAC U:V:W:X:Y:0xEF, the 32-bit word should be 0x06a8D0EF.
+The EEPROM is written in the same way that bias values are written. A 32-bit word is written to ADDR 0x3d or 0x7d for response. This 32-bit word has the format 0x06acA0vv where A is the address from the table above and vv is the byte to be written. For example, to set 0xEF of MAC U:V:W:X:Y:0xEF, the 32-bit word should be 0x06a8D0EF.
+
+### Read EEPROM
+
+To read the EEPROM or any I2C data, the RQST flag must be set and the read data is returned as part of the ACK response. To read the EEPROM register at address A, write the 32-bit word 0x07acA0XX to register 0x7d, where XX is don't care. After a short time, less than 5 ms, a response with ACK flag set and RADDR matching the 0x7d will be seen. The 32-bits of RDATA are 4 byte reads from the I2C. Since the MCP4662 stores 9 bit data and does not increment address on reads, the EEPROM data will be as shown in the table below.
+
+| Bits | Description |
+| ---- | ----------- |
+| [31:24] | value[7:0] |
+| [16] | value[8] |
+| [15:8] | value[7:0] |
+| [0] | value[8] |
+
+
+For example, to read the EEPROM register at address 0x8 where the value 0x2 is stored, send the 32-bit word 0x07ac8000 to ADDR of 0x7d. Expect a response with ACK set and matching address, 0x7d. The 32-bit RDATA will be 0x02000200.
 
 
 ## Metis Discovery Reply
@@ -232,20 +246,18 @@ Some of the 49 bytes of 0x00 are repurposed to provide software with additional 
 | 0x08 | [7:0] | Z of MAC U:V:W:X:Y:Z |
 | 0x09 | [7:0] | Gateware Version |
 | 0x0A | [7:0] | Board ID, 0x06 for HL2, 0x01 for Hermes Emulation |
-| 0x0B | [7:0] | MCP4662 0x02 PA Bias 0 | 
-| 0x0C | [7:0] | MCP4662 0x03 PA Bias 1 | 
+| 0x0B | [7:0] | MCP4662 0x06 Config Bits |
+| 0x0C | [7:0] | MCP4662 0x07 Reserved Config Bits |
 | 0x0D | [7:0] | MCP4662 0x08 Fixed IP |
 | 0x0E | [7:0] | MCP4662 0x09 Fixed IP |
 | 0x0F | [7:0] | MCP4662 0x0A Fixed IP |
 | 0x10 | [7:0] | MCP4662 0x0B Fixed IP |
 | 0x11 | [7:0] | MCP4662 0x0C MAC |
 | 0x12 | [7:0] | MCP4662 0x0D MAC |
-| 0x13 | [7:0] | Number of Hardware Receivers | 
-| 0x14 | [7:0] | MCP4662 0x06 Config Bits |
-| 0x15 | [7:0] | MCP4662 0x07 Reserved Config Bits |
-| 0x16 | [7:6] | 00 wide band data is 12-bit sign extended two's complement |
+| 0x13 | [7:0] | Number of Hardware Receivers |
+| 0x14 | [7:6] | 00 wide band data is 12-bit sign extended two's complement |
 |      |       | 01 wide band data is 16-bit two's complement |
 |      | [5:0] | Reserved |
-| 0x17-0x3B |  | Reserved |
+| 0x15-0x3B |  | Reserved |
 
 
