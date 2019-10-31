@@ -42,6 +42,7 @@ Please refer to the [original openHPSDR protocol](https://github.com/TAPR/OpenHP
 | 0x09 | [31:24] | Hermes TX Drive Level (only [31:28] used)
 | 0x09 | [23] | VNA mode (0=off, 1=on) |
 | 0x09 | [22] | Alex manual mode (0=off, 1=on) (Not implemented yet) |
+| 0x09 | [20] | Tune request |
 | 0x09 | [19] | Onboard PA (0=off, 1=on) |
 | 0x09 | [18] | Q5 switch external PTT in low power mode |
 | 0x09 | [15:8] | I2C RX filter (Not implemented), or VNA count MSB |
