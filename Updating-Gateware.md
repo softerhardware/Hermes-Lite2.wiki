@@ -21,11 +21,11 @@ In the unlikely event that a programming session fails, the radio will need to b
 
 This [Altera USB Blaster](https://www.ebay.com/itm/altera-Mini-Usb-Blaster-Cable-For-CPLD-FPGA-NIOS-JTAG-Altera-Programmer/200943750380) programming cable may be used to update the FPGA gateware. These are available from many sources found if one searches for [Altera USB Blaster](http://lmgtfy.com/?q=altera+usb+blaster). There are a variety of units, but the least expensive ones in the $3 to $7 range work fine. There are some issues with Windows 10 and STM-based models. Please see [this thread.](https://groups.google.com/d/msg/hermes-lite/wCY4_vN7t8Y/D5_vkipYGgAJ)
 
-If using an Altera USB Blaster or clone with Quartus software please see the [HL2 Firmware Update]( https://youtu.be/5m2kUmod0yQ) video.
+If using an Altera USB Blaster or clone with Quartus software to program the Cyclone IV EP4CE22 FPGA, please see the [HL2 Firmware Update]( https://youtu.be/5m2kUmod0yQ) video. 
 
 A genuine Altera USB Blaster Rev B dates 2004 has been reported to work too as well as later Rev C units.
 
-Quartus version 14 and above are only compatible with 64 bit Windows. So if you are using 32 Bit windows then you will probably need to choose V13.1.
+Quartus Prime Version 14 and above are only compatible with 64 bit Windows. So if you are using 32 Bit windows then you will probably need to choose V13.1. If you do have 64 bit Windows, presently V19.1 Lite is the highest release number indicated for Cyclone IV E hardware on Linux (Windows version "available soon"), and V18.1 Lite is the highest indicated for Windows.
 
 ## Raspberry Pi
 
