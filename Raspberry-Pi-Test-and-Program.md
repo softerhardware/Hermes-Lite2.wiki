@@ -8,7 +8,7 @@ This page describes how to use a Raspberry Pi to test and program a new Hermes-L
 
 ## Setup Raspberry Pi
 
- 1. Insert the SD card with the custom Raspberry Pi Image into your [Raspberry Pi 3 Model B](https://www.makerfabs.com/Raspberry-Pi-3-Model-B-ARMv8-with-1G-RAM.html ). This must be a Raspberry Pi 3 Model B with black CPU, not silver CPU.
+ 1. Insert the SD card with the custom Raspberry Pi Image into your [Raspberry Pi 3 Model B](https://www.makerfabs.com/Raspberry-Pi-3-Model-B-ARMv8-with-1G-RAM.html ). An older RPi image required a Raspberry Pi 3 Model B with black CPU, not silver CPU. The current RPi image does not have this limitation, and will run on a RPi 3B+.
  1. Connect keyboard, mouse, monitor, power supply and ethernet cable to your Raspberry Pi. Leave the other end of the ethernet cable free. It will connect directly to the Hermes-Lite 2.0. No router or switch is necessary.
 
  ![](pictures/rpi/rpi1.jpg)
