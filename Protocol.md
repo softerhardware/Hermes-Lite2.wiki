@@ -59,6 +59,7 @@ Please refer to the [original openHPSDR protocol](https://github.com/TAPR/OpenHP
 | 0x16 | [31:0] | If present, RX12 NCO Frequency in Hz |
 | 0x2b | [31:24] | Predistortion subindex |
 | 0x2b | [19:16] | Predistortion |
+| 0x3a | [0] | Reset HL2 on disconnect |
 | 0x3b | [31:24] | AD9866 SPI cookie, must be 0x06 to write |
 | 0x3b | [20:16] | AD9866 SPI address |
 | 0x3b | [7:0] | AD9866 SPI data |
@@ -245,7 +246,7 @@ Some of the 49 bytes of 0x00 are repurposed to provide software with additional 
 | 0x06 | [7:0] | X of MAC U:V:W:X:Y:Z |
 | 0x07 | [7:0] | Y of MAC U:V:W:X:Y:Z |
 | 0x08 | [7:0] | Z of MAC U:V:W:X:Y:Z |
-| 0x09 | [7:0] | Gateware Version |
+| 0x09 | [7:0] | Gateware Major Version |
 | 0x0A | [7:0] | Board ID, 0x06 for HL2, 0x01 for Hermes Emulation |
 | 0x0B | [7:0] | MCP4662 0x06 Config Bits |
 | 0x0C | [7:0] | MCP4662 0x07 Reserved Config Bits |
@@ -259,6 +260,7 @@ Some of the 49 bytes of 0x00 are repurposed to provide software with additional 
 | 0x14 | [7:6] | 00 wide band data is 12-bit sign extended two's complement |
 |      |       | 01 wide band data is 16-bit two's complement |
 |      | [5:0] | Reserved |
-| 0x15-0x3B |  | Reserved |
+| 0x15 | [7:0] | Gateware Minor Version |
+| 0x16-0x3B |  | Reserved |
 
 
