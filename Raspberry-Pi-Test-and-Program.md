@@ -17,7 +17,9 @@ This page describes how to use a Raspberry Pi to test and program a new Hermes-L
 
 [YouTube Video](https://www.youtube.com/watch?v=iOxb9QwSIJU) of the connection process.
 
- 1. You will be making ten pin-to-pin connections between the Raspberry Pi (RPi) GPIO pins and the pins of CN1 adjacent to the Cyclone IV E FPGA (U2) on the Hermes-Lite 2.0 (HL2). Use 200mm or shorter dual female jumper wires meant for 2.54mm pin headers. The wiring tables below assume you will be using the triple female jumpers shown in the photographs. Jumper wire sources include [multi-wire jumper cables](https://www.elecrow.com/40-pin-male-female-splittable-jumper-wire-200mm-p-192.html), [various pin counts and lengths](https://www.adafruit.com/category/468), [3P dual female 200m long](https://www.amazon.com/uxcell-2-54mm-Female-Breadboard-Double/dp/B01M1BZHQD/), and [1P dual female 150mm long](https://www.amazon.com/EDGELEC-Breadboard-Optional-Assorted-Multicolored/dp/B07GCZVCGS/).
+ 1. You will be making ten pin-to-pin connections between the Raspberry Pi (RPi) GPIO pins and the pins of CN1 adjacent to the Cyclone IV E FPGA (U2) on the Hermes-Lite 2.0 (HL2). Use 200mm or shorter dual female jumper wires meant for 2.54mm pin headers. 
+ 2. Jumper wire sources include [multi-wire jumper cables](https://www.elecrow.com/40-pin-male-female-splittable-jumper-wire-200mm-p-192.html), [various pin counts and lengths](https://www.adafruit.com/category/468), [3P dual female 200m long](https://www.amazon.com/uxcell-2-54mm-Female-Breadboard-Double/dp/B01M1BZHQD/), and [1P dual female 150mm long](https://www.amazon.com/EDGELEC-Breadboard-Optional-Assorted-Multicolored/dp/B07GCZVCGS/).
+ 3. The wiring tables below assume you will be using the triple female jumpers shown in the photographs. For further reference, [a detailed RPi GPIO pinout diagram](https://pinout.xyz/) is available.
  * First row:
 
 | RPi GPIO Pin | HL2 CN1 Pin | 
