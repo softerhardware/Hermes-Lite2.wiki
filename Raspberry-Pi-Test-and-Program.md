@@ -17,10 +17,10 @@ This page describes how to use a Raspberry Pi to test and program a new Hermes-L
 
 [YouTube Video](https://www.youtube.com/watch?v=iOxb9QwSIJU) of the connection process.
 
- 1. Use two [5 or 6 pin jumper cables](https://www.elecrow.com/6pin-dualfemale-jumper-wire-200mm-p-463.html) to connect the Raspberry Pi to the Hermes-Lite 2.0.
+ 1. You will be making ten pin-to-pin connections between the Raspberry Pi (RPi) GPIO pins and the pins of CN1 adjacent to the Cyclone IV E FPGA (U2) on the Hermes-Lite 2.0 (HL2). Use 200mm or shorter dual female jumper wires meant for 2.54mm pin headers. The wiring tables below assume you will be using the triple female jumpers shown in the photographs. Jumper wire sources include [multi-wire jumper cables](https://www.elecrow.com/40-pin-male-female-splittable-jumper-wire-200mm-p-192.html), [various pin counts and lengths](https://www.adafruit.com/category/468), [3P dual female 200m long](https://www.amazon.com/uxcell-2-54mm-Female-Breadboard-Double/dp/B01M1BZHQD/), and [1P dual female 150mm long](https://www.amazon.com/EDGELEC-Breadboard-Optional-Assorted-Multicolored/dp/B07GCZVCGS/).
  * First row:
 
-| Raspberry Pi Header Pin | Hermes-Lite 2.0 CN1 Pin | 
+| RPi GPIO Pin | HL2 CN1 Pin | 
 | -------------:| -----:|
 | 40 | 1 |
 | 38 | 3 |
@@ -35,7 +35,7 @@ This page describes how to use a Raspberry Pi to test and program a new Hermes-L
 
  * Second row:
 
-| Raspberry Pi Header Pin | Hermes-Lite 2.0 CN1 Pin | 
+| RPi GPIO Pin | HL2 CN1 Pin | 
 | -------------:| -----:|
 | 39 | 2 |
 | 37 | 4 |
@@ -48,7 +48,7 @@ This page describes how to use a Raspberry Pi to test and program a new Hermes-L
  ![](pictures/rpi/rpiconnect6.jpg)
  ![](pictures/rpi/rpiconnect5.jpg)
 
- * Connect Ethernet and Power to Hermes-Lite 2.0 as shown below. The Hermes-Lite 2.0 can use a [barrel connector 12V power supply](https://www.elecrow.com/12v2a-acdc-power-adapter-with-cable-p-683.html) supplying at least 2A.
+ * Connect Ethernet and Power to HL2 as shown below. The HL2 can use a center positive [5.5mm x 2.1mm barrel connector 12V power supply](https://www.elecrow.com/12v2a-acdc-power-adapter-with-cable-p-683.html) supplying at least 2A.
 
  ![](pictures/rpi/rpiconnect7.jpg)
 
