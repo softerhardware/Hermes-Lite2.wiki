@@ -54,6 +54,8 @@ This page describes how to use a Raspberry Pi to test and program a new Hermes-L
 
  ![](pictures/rpi/rpiconnect7.jpg)
 
+ * If you are just programming the EEPROM, skip ahead to the **Program** section below.
+
 ## Connect Hermes-Lite 2.0 to N2ADR Filter Board
 
 Connect the Hermes-Lite 2.0 to a N2ADR filter board using the small jumper card with 20x2 connector as seen in the picture below.
@@ -72,16 +74,16 @@ Shown below is a close up picture of the cable and attenuator.
 
 [YouTube Video](https://www.youtube.com/watch?v=ZKLnnlEtApE) of similar program and test execution.
 
- 1.	Make sure the Hermes-Lite is connected to the Raspberry Pi as described previuosly.
+ 1. Make sure the Hermes-Lite is connected to the Raspberry Pi as described previously.
  1. Turn power on to the Raspberry Pi.
  1. Once the Raspberry Pi has booted, turn power on to the Hermes-Lite 2.0.
  1. Double-click on the desktop icon labeled Program.
  1. After 20 to 30 seconds, you should see a green SUCCESS message in the terminal window if all programming steps completed.
- 1. Close the terminal window by clicking on the top-right X.
+ 1. Close the terminal window by clicking on the top-right **X**.
 
  **IMPORTANT: If programming does not complete within 1 minute, remove power from Hermes-Lite 2.0 unit quickly. Do not leave powered up for a long time (>5 minutes) without proper programming.**
 
-## Test Flashed Gatware and Clock
+## Test Flashed Gateware and Clock
 
 After programming, power cycle the HL2 unit. This is to double-check that the gateware has been flashed to the EEPROM. The HL2 unit should have 2 LEDs, idle mode and link speed, IP assignment and radio HW status, solid. See the picture below to identify the LEDs as well as the [LEDs wiki page](LEDs).
 
