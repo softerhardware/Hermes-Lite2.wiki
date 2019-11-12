@@ -8,7 +8,7 @@ This page describes how to use a Raspberry Pi to test and program a new Hermes-L
 
 ## Setup Raspberry Pi
 
- 1. Insert the SD card with the custom Raspberry Pi Image into your [Raspberry Pi 3 Model B](https://www.makerfabs.com/Raspberry-Pi-3-Model-B-ARMv8-with-1G-RAM.html ). This must be a Raspberry Pi 3 Model B with black CPU, not silver CPU.
+ 1. Insert the SD card with the custom Raspberry Pi Image into your [Raspberry Pi 3 Model B](https://www.makerfabs.com/Raspberry-Pi-3-Model-B-ARMv8-with-1G-RAM.html ). An older RPi image required a Raspberry Pi 3 Model B with black CPU, not silver CPU. The current RPi image does not have this limitation, and will run on a RPi 3B+.
  1. Connect keyboard, mouse, monitor, power supply and ethernet cable to your Raspberry Pi. Leave the other end of the ethernet cable free. It will connect directly to the Hermes-Lite 2.0. No router or switch is necessary.
 
  ![](pictures/rpi/rpi1.jpg)
@@ -17,10 +17,12 @@ This page describes how to use a Raspberry Pi to test and program a new Hermes-L
 
 [YouTube Video](https://www.youtube.com/watch?v=iOxb9QwSIJU) of the connection process.
 
- 1. Use two [5 or 6 pin jumper cables](https://www.elecrow.com/6pin-dualfemale-jumper-wire-200mm-p-463.html) to connect the Raspberry Pi to the Hermes-Lite 2.0.
+ 1. You will be making ten pin-to-pin connections between the Raspberry Pi (RPi) GPIO pins and the pins of CN1 adjacent to the Cyclone IV E FPGA (U2) on the Hermes-Lite 2.0 (HL2). Use 200mm or shorter dual female jumper wires meant for 2.54mm pin headers. 
+ 2. Jumper wire sources include [multi-wire jumper cables](https://www.elecrow.com/40-pin-male-female-splittable-jumper-wire-200mm-p-192.html), [various pin counts and lengths](https://www.adafruit.com/category/468), [3P dual female 200m long](https://www.amazon.com/uxcell-2-54mm-Female-Breadboard-Double/dp/B01M1BZHQD/), and [1P dual female 150mm long](https://www.amazon.com/EDGELEC-Breadboard-Optional-Assorted-Multicolored/dp/B07GCZVCGS/).
+ 3. The wiring tables below assume you will be using the triple female jumpers shown in the photographs. For further reference, [a detailed RPi GPIO pinout diagram](https://pinout.xyz/) is available.
  * First row:
 
-| Raspberry Pi Header Pin | Hermes-Lite 2.0 CN1 Pin | 
+| RPi GPIO Pin | HL2 CN1 Pin | 
 | -------------:| -----:|
 | 40 | 1 |
 | 38 | 3 |
@@ -35,7 +37,7 @@ This page describes how to use a Raspberry Pi to test and program a new Hermes-L
 
  * Second row:
 
-| Raspberry Pi Header Pin | Hermes-Lite 2.0 CN1 Pin | 
+| RPi GPIO Pin | HL2 CN1 Pin | 
 | -------------:| -----:|
 | 39 | 2 |
 | 37 | 4 |
@@ -48,9 +50,11 @@ This page describes how to use a Raspberry Pi to test and program a new Hermes-L
  ![](pictures/rpi/rpiconnect6.jpg)
  ![](pictures/rpi/rpiconnect5.jpg)
 
- * Connect Ethernet and Power to Hermes-Lite 2.0 as shown below. The Hermes-Lite 2.0 can use a [barrel connector 12V power supply](https://www.elecrow.com/12v2a-acdc-power-adapter-with-cable-p-683.html) supplying at least 2A.
+ * Connect Ethernet and Power to HL2 as shown below. The HL2 can use a center positive [5.5mm x 2.1mm barrel connector 12V power supply](https://www.elecrow.com/12v2a-acdc-power-adapter-with-cable-p-683.html) supplying at least 2A.
 
  ![](pictures/rpi/rpiconnect7.jpg)
+
+ * If you are just programming the EEPROM, skip ahead to the **Program** section below.
 
 ## Connect Hermes-Lite 2.0 to N2ADR Filter Board
 
@@ -70,16 +74,16 @@ Shown below is a close up picture of the cable and attenuator.
 
 [YouTube Video](https://www.youtube.com/watch?v=ZKLnnlEtApE) of similar program and test execution.
 
- 1.	Make sure the Hermes-Lite is connected to the Raspberry Pi as described previuosly.
+ 1. Make sure the Hermes-Lite is connected to the Raspberry Pi as described previously.
  1. Turn power on to the Raspberry Pi.
  1. Once the Raspberry Pi has booted, turn power on to the Hermes-Lite 2.0.
  1. Double-click on the desktop icon labeled Program.
  1. After 20 to 30 seconds, you should see a green SUCCESS message in the terminal window if all programming steps completed.
- 1. Close the terminal window by clicking on the top-right X.
+ 1. Close the terminal window by clicking on the top-right **X**.
 
  **IMPORTANT: If programming does not complete within 1 minute, remove power from Hermes-Lite 2.0 unit quickly. Do not leave powered up for a long time (>5 minutes) without proper programming.**
 
-## Test Flashed Gatware and Clock
+## Test Flashed Gateware and Clock
 
 After programming, power cycle the HL2 unit. This is to double-check that the gateware has been flashed to the EEPROM. The HL2 unit should have 2 LEDs, idle mode and link speed, IP assignment and radio HW status, solid. See the picture below to identify the LEDs as well as the [LEDs wiki page](LEDs).
 
