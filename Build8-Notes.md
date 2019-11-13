@@ -97,4 +97,4 @@ In the picture below, C84 is circled in yellow on the bottom of the HL2 PCB. Pla
 
 ## Increase PA Driver
 
-In the picture above, R55 is circuled in yellow on the bottom of the HL2 PCB. Remove R55 and replace with the 100 Ohm resistor provided in the kit. 
+In the picture above, R55 is circuled in red on the bottom of the HL2 PCB. Remove R55 and replace with the 100 Ohm resistor provided in the kit. 
