@@ -46,16 +46,16 @@ DB1, near LEDs.  Schematic page 6, A2:
 
 ## IO Boards
 
-[40mm End Plate](https://github.com/softerhardware/Hermes-Lite2/tree/master/hardware/enclosure/endcaps/kf7o/hl2_40b) with notes for 40mm and 55mm
-[55mm End Plate](https://github.com/softerhardware/Hermes-Lite2/tree/master/hardware/enclosure/endcaps/kf7o/hl2_55b) use notes from above
-[DB-9 Level Shifter Board](https://github.com/softerhardware/Hermes-Lite2/tree/master/hardware/companions/db9)
-[PureSignal Feedback](https://github.com/softerhardware/Hermes-Lite2/tree/master/hardware/companions/psfeedback)
-[Small IO Expansion](https://github.com/softerhardware/Hermes-Lite2/tree/master/hardware/companions/smallio)
-[Alternate HL2/N2ADR Jumper with PureSignal Feedback and IO Expansions](https://github.com/softerhardware/Hermes-Lite2/tree/master/hardware/companions/io_jumper)
+* [40mm End Plate](https://github.com/softerhardware/Hermes-Lite2/tree/master/hardware/enclosure/endcaps/kf7o/hl2_40b) with notes for 40mm and 55mm
+* [55mm End Plate](https://github.com/softerhardware/Hermes-Lite2/tree/master/hardware/enclosure/endcaps/kf7o/hl2_55b) use notes from above
+* [DB-9 Level Shifter Board](https://github.com/softerhardware/Hermes-Lite2/tree/master/hardware/companions/db9)
+* [PureSignal Feedback](https://github.com/softerhardware/Hermes-Lite2/tree/master/hardware/companions/psfeedback)
+* [Small IO Expansion](https://github.com/softerhardware/Hermes-Lite2/tree/master/hardware/companions/smallio)
+* [Alternate HL2/N2ADR Jumper with PureSignal Feedback and IO Expansions](https://github.com/softerhardware/Hermes-Lite2/tree/master/hardware/companions/io_jumper)
 
 ## DB1 Diagram
 
-![hl2_db1](pictures/rxsim/hl2_db1.jpg)
+![hl2_db1](pictures/hl2_db1.jpg)
 
 ## Rear IO Strip Diagram
 
