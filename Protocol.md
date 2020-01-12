@@ -259,7 +259,7 @@ Some of the 49 bytes of 0x00 are repurposed to provide software with additional 
 | 0x13 | [7:0] | Number of Hardware Receivers |
 | 0x14 | [7:6] | 00 wide band data is 12-bit sign extended two's complement |
 |      |       | 01 wide band data is 16-bit two's complement |
-|      | [5:0] | Reserved |
+|      | [5:0] | Board ID: 5, 3 or 2 for build |
 | 0x15 | [7:0] | Gateware Minor Version/Patch |
 | 0x16-0x3B |  | Reserved |
 
