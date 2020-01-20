@@ -1,5 +1,3 @@
-PureSignal
-==========
 
 This underconstruction page captues how to setup and use PureSignal with a Hermes-Lite 2.
 

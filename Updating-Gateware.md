@@ -9,7 +9,7 @@ Currently the Hermes-Lite 2 gateware can be updated with either
 
 Gateware update via Ethernet is available only if the board has already gateware version 412 (20190412) or later. If the board was never programmed before, the initial gateware programming has to be done with one of the other methods below.
 
-[SparkSDR](http://www.ihopper.org/radio/) or [OpenHPSDR Protocol 1 Programmers](https://github.com/TAPR/OpenHPSDR-Protocol1-Programmers) are used to update the gateware over Ethernet. The gateware format needed is the *raw binary format* (`.rbf` file).
+[SparkSDR](http://www.ihopper.org/radio/) or [OpenHPSDR Protocol 1 Programmers](https://github.com/TAPR/OpenHPSDR-Protocol1-Programmers) are used to update the gateware over Ethernet. The gateware format needed is the *raw binary format* (`.rbf` file). For example, most current users will need the hl2b5up_main.rbf file.
 
 For the OpenHPSDR Programmers you can use one of the [pre-compiled executables](https://github.com/TAPR/OpenHPSDR-Protocol1-Programmers/releases) (HPSDRProgrammer_V2_nopcap) or compile the programmer from the source code on GitHub. Note that the HPSDR**Programmer** not the HPSDR*Bootloader* is needed.
 
