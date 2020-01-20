@@ -18,6 +18,7 @@
 * [Gateware](Updating-Gateware)
 * [Software](Software)
   * [Protocol](Protocol)
+  * [PureSignal](PureSignal)
 * [Performance Tests](Performance-Tests)
   * [Receiver Simulation](Receiver-Simulation)
   * [N2ADR Filter Board](N2ADR-Filter-Board-Plots)

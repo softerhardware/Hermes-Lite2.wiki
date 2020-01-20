@@ -22,7 +22,7 @@ Please see the [HL2 PowerSDR Setup](https://youtu.be/97UZi8qYAKM) video. This vi
  * [Openhpsdr List](http://openhpsdr.org/reflector.php)
  * [Apache Labs List](https://groups.yahoo.com/neo/groups/apache-labs/conversations/messages)
  * [Apache Labs Community](http://www.apache-labs.com/community)
-
+ * [PureSignal](PureSignal)
 
 # Calibration
 
