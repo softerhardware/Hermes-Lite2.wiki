@@ -1,6 +1,6 @@
 This protocol is based on the original protocol1 from openHPSDR consisting of [USB_protocol_V document](https://github.com/TAPR/OpenHPSDR-SVN/tree/master/Documentation) and [Metis](https://github.com/TAPR/OpenHPSDR-Firmware/tree/master/Protocol%201/Documentation). It is intended to remain compatible with a core subset of the openHPSDR protocol such that the Hermes-Lite2 may operate in basic mode with standard openHPSDR software.
 
-The Hermes-Lite2 will use Board_ID 0x07.
+The Hermes-Lite2 will use Board_ID 0x06.
 
 ## Data from PC to Hermes-Lite2
 
