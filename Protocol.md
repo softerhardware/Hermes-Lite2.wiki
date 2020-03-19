@@ -50,6 +50,9 @@ Please refer to the [original openHPSDR protocol](https://github.com/TAPR/OpenHP
 | 0x0a | [22] | PureSignal (0=disable, 1=enable) |
 | 0x0a | [6] | See LNA gain section below |
 | 0x0a | [5:0] | LNA[5:0] gain |
+| 0x0e | [7] | Enable hardware managed LNA gain for TX |
+| 0x0e | [6] | See LNA gain section below |
+| 0x0e | [5:0] | LNA[5:0] gain during TX if enabled |
 | 0x0f | [24] | Enable CWX, I[0] of IQ stream is CWX keydown |
 | 0x10 | [31:24] | CW Hang Time in ms, bits [9:2] |
 | 0x10 | [17:16] | CW Hang Time in ms, bits [1:0] |
