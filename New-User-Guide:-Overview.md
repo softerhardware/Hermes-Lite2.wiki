@@ -2,7 +2,7 @@
 ## Thinking about a HL-2?
 The Hermes Lite 2 is an excellent little rig with up to 5w output and fantastic receiver. But it is not for everyone.  You need have experience with SDR transceivers and software and be able to tinker both.  The software available is high quality but still works in progress.
 
-There a still unfinished features in the hardware and gateware software that controls it.  CW support is currently limited to a straight key or keyer input.  Most of the software that supports cw functionality is still a work in progress but is evolving rapidly by a small group of programmers. 
+There a still unfinished features in the hardware and gateware software that controls it.  CW support is currently limited to a straight key or keyer input.  Most of the software that supports cw functionality is still a work in progress but is evolving rapidly by a small group of programmers. The radio does not include a speaker, headphone or mic jack.  This is a headless radio appliance that relies on a network connection to your pc which will control your audio and mic via software.
 
 So if you have a weak stomach when it comes to configuring operating systems, soldering to a PCB or want to use this as your only rig and all functions must operate like a commercial rig then do yourself a favor and Don't proceed to the next section.
 
