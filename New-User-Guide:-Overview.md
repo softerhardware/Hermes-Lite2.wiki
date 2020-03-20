@@ -6,7 +6,7 @@ There a still unfinished features in the hardware and gateware software that con
 
 So if you have a weak stomach when it comes to configuring operating systems, soldering to a PCB or want to use this as your only rig and all functions must operate like a commercial rig then do yourself a favor and Don't proceed to the next section.
 
-## How do get one?
+## How do I get one?
 Great you are still with me, you won't be sorry, this is a great rig and a lot of fun to play with.  The rig is available in a couple of different ways.  
 
 1) You can go to the hardware section take the gerber files upload them to an online PCB manufacturer and get beautiful boards in the mail.  There are even BOM files so you can order all your parts. You will find links in the pages that follow.   
