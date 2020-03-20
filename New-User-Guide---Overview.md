@@ -1,5 +1,4 @@
-# Hermes Lite 2 - New User Guide
-# Overview
+
 ## Thinking about a HL-2?
 The Hermes Lite 2 is an excellent little rig with up to 5w output and fantastic receiver. But it is not for everyone.  You need have experience with SDR transceivers and software and be able to tinker both.  The software available is high quality but still works in progress.
 
