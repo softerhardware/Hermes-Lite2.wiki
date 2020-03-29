@@ -8,16 +8,15 @@ Currently the Hermes-Lite 2 gateware can be updated with either
 
 ## Ethernet
 
-Gateware update via Ethernet is the recommended update procedure. Gateware update uses the .rbf file format. Be sure to use the .rbf file that matches your HL2 board version. For example, most people will have a HL2build5 or later and should use hl2b5up_main.rbf. After a successful gateware update, the HL2 will automatically restart. This allows for full remote gateware updates.
+Gateware update via Ethernet is the recommended update procedure. Ethernet update uses the .rbf file format. Be sure to use the .rbf file that matches your HL2 board version. For example, most people will have a HL2build5 or later and should use hl2b5up_main.rbf. After a successful gateware update, the HL2 will automatically restart. This allows for full remote gateware updates.
 
-Gateware update via ethernet is the only mechanism to write an application image into slot2. See [Gateware Factory and Application Images](##-Gateware-Factory-and-Application-Images) for more details.
+Gateware update via ethernet is the only mechanism to write an application image to slot2. See [Gateware Factory and Application Images](#gateware-factory-and-application-images) for more details.
 
 ### SparkSDR
 
 [SparkSDR](http://www.ihopper.org/radio/) is able to update the gateware over ethernet. When disconnected to the HL2, right click on the radio you wish to update as shown below and continue to select the new .rbf gateware image file.
 
 [![sparksdr_gateware_update](pictures/sparksdr_gateware_update.png)](pictures/sparksdr_gateware_update.png)
-
 
 ### Quisk
 
@@ -41,13 +40,13 @@ To save disk space and download time, you do not need to download the entire Qua
 Linux users will likely need to add the following udev rule (suggest putting it in /etc/udev/rules.d/55-altera-blaster.rules)(also be sure to add your user account to the plugdev group, if it isn't already):
 SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTRS{idVendor}=="09fb", ATTRS{idProduct}=="6001", MODE="0660", SYMLINK+="usbblaster", GROUP="plugdev"
 
-Basic USB blaster usage will only write a factory image to slot1. You should also erase the entire EEPROM to remove any residual application images. See [Gateware Factory and Application Images](##-Gateware-Factory-and-Application-Images) for more details.
+Basic USB blaster usage will only write a factory image to slot1. You should also erase the entire EEPROM to remove any residual application images. See [Gateware Factory and Application Images](#gateware-factory-and-application-images) for more details.
 
 ## Raspberry Pi
 
 Please see the [Raspberry Pi Test](Raspberry-Pi-Test-and-Program) page for details on how to program and test a Hermes-Lite 2.0 with only a Raspberry Pi.
 
-Basic Raspberry Pi gateware programming will only write a factory image to slot1. See [Gateware Factory and Application Images](##-Gateware-Factory-and-Application-Images) for more details.
+Basic Raspberry Pi gateware programming will only write a factory image to slot1. See [Gateware Factory and Application Images](#gateware-factory-and-application-images) for more details.
 
 ## Gateware Factory and Application Images
 
