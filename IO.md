@@ -53,6 +53,8 @@ DB1, near LEDs.  Schematic page 6, A2:
 * [Small IO Expansion](https://github.com/softerhardware/Hermes-Lite2/tree/master/hardware/companions/smallio)
 * [Alternate HL2/N2ADR Jumper with PureSignal Feedback and IO Expansions](https://github.com/softerhardware/Hermes-Lite2/tree/master/hardware/companions/io_jumper)
 
+[Notes](https://docs.google.com/document/d/1lMHQjAkS-Fqw4q3H6bCMmp3k4lz7yEj2I1Ny5EJSIoU/edit?usp=sharing) from LB1HI on use of and experimentation with various IO boards.
+
 ## DB1 Diagram
 
 ![hl2_db1](pictures/hl2_db1.jpg)
