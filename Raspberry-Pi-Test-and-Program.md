@@ -2,7 +2,8 @@ This page describes how to use a Raspberry Pi to test and program a new Hermes-L
 
 ## Install Raspberry Pi Image
 
- 1. Download and unzip the [custom Raspberry Pi 20191022 Image](https://drive.google.com/open?id=1UimlMGiKsy0IfG5F0Rm1pNRtxdIMxngT)
+ 1. Download and unzip the [custom Raspberry Pi 20200425 Image](https://drive.google.com/open?id=19hzBEVFopGPrbRtYjq9Elw1D85oY0_Kj)
+
  1. Copy the Raspberry Pi Image to an SD card, size 4GB or larger. [BalenaEtcher](https://www.balena.io/etcher/) works well. See the [Raspberry Pi Documentation](https://www.raspberrypi.org/documentation/installation/installing-images/) for more details.
 
 
