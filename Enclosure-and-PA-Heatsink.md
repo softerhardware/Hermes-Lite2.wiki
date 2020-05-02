@@ -31,3 +31,13 @@ The AD9866 may run hot in some builds of the Hermes-Lite 2.0 or at some location
 
 There are other 4 mounting holes on near each corner which are for optional mounting in custom enclosures; these holes also have a 3.3mm diameter. Only M3 (or smaller) screws with smaller heads, such as [cheesehead](http://www.metrication.com/engineering/fastener.html), should be used here as there is limited clearance.
 
+## HL2 With End Plates
+
+[![hl2front](pictures/hl2front.jpg)](pictures/hl2front.jpg)
+
+Cutouts for optional IO exists on the rear end plate.
+
+[![hl2rear](pictures/hl2rear.jpg)](pictures/hl2rear.jpg)
+
+
+
