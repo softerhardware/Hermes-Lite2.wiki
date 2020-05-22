@@ -27,3 +27,8 @@ Currently 4.
 
 Since the Hermes-Lite is intended for amateur radio HF use, large bandwidths are not required. Each receiver supports a maximum of 384 kHz. Raw ADC samples are sent to the host PC periodically so that a good visualiation of the entire HF spectrum can be created. 
 
+## What does the Key/PTT jack do?
+
+The Hermes-Lite has a 3.5 mm stereo jack CN4 on the front panel. The ring connector is the push-to-talk input. Ground it to put the Hermes-Lite into transmit mode. The tip connector is the key input. Ground it to put the Hermes-Lite into transmit mode and generate a CW signal. The Hermes-Lite does not have an internal keyer, so connect your external keyer or a straight key to the CN4 tip. Starting with gateware 71p2 you can connect a foot switch to the ring to turn on transmit and then key CW using the tip. Previously the functions were separate.
+
+The ring and tip status are sent to the PC so that your SDR software can react to them. For details see the [protocol page](https://github.com/softerhardware/Hermes-Lite2/wiki/Protocol). The PC can also set transmit mode and send CW without using CN4. See the documentation for your SDR software.
