@@ -225,7 +225,7 @@ U15, the MCP4662 digital rheostat used to store the PA bias settings, contains 1
 
 ### Write EEPROM
 
-The EEPROM is written in the same way that bias values are written. A 32-bit word is written to ADDR 0x3d or 0x7d for response. This 32-bit word has the format 0x06acA0vv where A is the address from the table above and vv is the byte to be written. For example, to set 0xEF of MAC U:V:W:X:Y:0xEF, the 32-bit word should be 0x06a8D0EF.
+The EEPROM is written in the same way that bias values are written. A 32-bit word is written to ADDR 0x3d or 0x7d for response. This 32-bit word has the format 0x06acA0vv where A is the address from the table above and vv is the byte to be written. For example, to set 0xEF of MAC U:V:W:X:Y:0xEF, the 32-bit word should be 0x06acD0EF.
 
 ### Read EEPROM
 
