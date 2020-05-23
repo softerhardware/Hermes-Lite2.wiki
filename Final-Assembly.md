@@ -21,6 +21,8 @@ Below is a piture of the recommended enclosure with end plates. If you do not us
 [![enclosure_kit](pictures/enclosure_kit.jpg)](pictures/enclosure_kit.jpg)
 
 
+If you did not receive all of the pieces pictured, please e-mail service @ makerfabs.com and include your name, order number, preferred shipping address as well as a description of what is missing.
+
 # Assembly Procedure
 
 In the standard configuration, the Hermes-Lite 2.0 relies on the aluminum enclosure for proper heat dissipation during full power transmit. This requires establishing good thermal contact between the bottom edge of the Hermes-Lite 2.0 main board near the PA with the board slot of the enclosure. 
@@ -36,7 +38,7 @@ First, as shown below, position your boards within half of the enclosure. Attach
 
 Drill a hole through the enclosure large enough for your screw. On the outside of the enclosure, countersink the hole so that the bottom remains flat. A large drill bit can be used to make the countersink.
 
-[![countersink_kit](pictures/countersink_kit.jpg)](pictures/countersink_kit.jpg)
+[![countersunk_kit](pictures/countersunk_kit.jpg)](pictures/countersunk_kit.jpg)
 
 
 ## Remove Enclosure Coating
