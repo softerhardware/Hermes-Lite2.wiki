@@ -5,11 +5,13 @@ The Hermes-Lite 2.0 is an experimental project which targets homebrewers. Some p
 
 ## What frequencies does the Hermes-Lite 2.0 cover?
 
-The Hermes-Lite 2.0 covers the HF frequencies, 0 to 38.4 MHz. Due to filtering, there may be some attenuation in the 30 to 38.4 MHz range. Unlike the Hermes, there is no 6M coverage. There are [community projects](https://github.com/softerhardware/Hermes-Lite2/wiki/Community-Projects) to add 6M coverage via undersampling. 
+The Hermes-Lite 2.0 covers the HF frequencies, 0 to 38.4 MHz. Due to filtering, there may be some attenuation in the 30 to 38.4 MHz range. Unlike the Hermes, there is no 6M coverage. There are past [community projects](https://github.com/softerhardware/Hermes-Lite2/wiki/Community-Projects) to add 6M coverage via undersampling.
+
+Although the AD9866 is specified to perform down to 0Hz, alterations to the hardware or software may be required for successful use below 130kHz.
 
 ## Where is the audio jack?
 
-There is no audio out on the Hermes-Lite 2.0. In openHPSDR architectures, software running on the host PC does the final processing to audio frequencies. It can not be done on the FPGA alone. Rather than send the audio data back to the Hermes-Lite 2.0 and add a sound card on the Hermes-Lite 2.0, this audio data is sent directly to any sound card attached to the host PC. This project is not about creating a sound card.
+There is no audio out on the Hermes-Lite 2.0. In openHPSDR architectures, software running on the host PC does the final processing to audio frequencies. It can not be done on the FPGA alone. Rather than send the audio data back to the Hermes-Lite 2.0 and add a sound card on the Hermes-Lite 2.0, this audio data is sent directly to any sound card attached to the host PC. The Hermes-Lite 2.0 is more about making use of what already exists in the host PC. This also allows the Hermes-Lite 2.0 to be at a remote location.
 
 ## What is the power output?
 
@@ -21,14 +23,18 @@ The AD9866 ADC and DAC run at 12-bits. The ADC samples at 76.8MHz. The DAC runs 
 
 ## How many slice receivers are supported?
 
-Currently 4.
+Currently 4. There are gateware variants that can be loaded easily into the Hermes-Lite 2.0. One gateware variant allows for 9 slice receivers.
 
 ## What bandwidth is supported?
 
-Since the Hermes-Lite is intended for amateur radio HF use, large bandwidths are not required. Each receiver supports a maximum of 384 kHz. Raw ADC samples are sent to the host PC periodically so that a good visualiation of the entire HF spectrum can be created. 
+Since the Hermes-Lite is intended for amateur radio HF use, large bandwidths are not required. Each receiver supports a maximum of 384 kHz. Raw ADC samples are sent to the host PC periodically so that a good visualiation of the entire HF spectrum can be created.
 
 ## What does the Key/PTT jack do?
 
 The Hermes-Lite has a 3.5 mm stereo jack CN4 on the front panel. The ring connector is the push-to-talk input. Ground it to put the Hermes-Lite into transmit mode. The tip connector is the key input. Ground it to put the Hermes-Lite into transmit mode and generate a CW signal. The Hermes-Lite does not have an internal keyer, so connect your external keyer or a straight key to the CN4 tip. Starting with gateware 71p2 you can connect a foot switch to the ring to turn on transmit and then key CW using the tip. Previously the functions were separate.
 
 The ring and tip status are sent to the PC so that your SDR software can react to them. For details see the [protocol page](https://github.com/softerhardware/Hermes-Lite2/wiki/Protocol). The PC can also set transmit mode and send CW without using CN4. See the documentation for your SDR software.
+
+## Where are all specifications?
+
+There are some performance numbers on the [Performance Tests](Performance-Tests) wiki page. The Hermes-Lite 2.0 project is more about making the best use of the inexpensive commodity AD9866 part, rather than meeting various peformance targets. As such, performance numbers are largely set by the AD9866 part which is well documented in the [datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/AD9866.pdf). In general, the Hermes-Lite 2.0 provides good performance for its price range.
