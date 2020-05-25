@@ -10,7 +10,7 @@ This is a community created and maintained Wiki. Please feel free to edit and co
  1. Check out the [FAQ](FAQ) to see if this is a good project for you.
  1. Purchase a [preassembled kit](Group-Buy).
  1. Complete [final assembly](Final-Assembly) once your kit arrives.
- 1. Connect to and understand all front and back connections.
+ 1. Connect to and understand all [front and back connections](External-Connections).
  1. Run software to use the Hermes-Lite.
 
  
