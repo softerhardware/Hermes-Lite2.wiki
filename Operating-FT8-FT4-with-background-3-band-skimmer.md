@@ -8,7 +8,7 @@ The main program is SparkSDR which I run 3 receivers on 40m/20m/15m that matches
 To setup SparkSDR pick the transceiver that will be dedicated to WSJT-X.  Set it to USB, and then open up the configuration by pressing the ... button in the bottom right.  Inside pick The VB-Audio cable for both input and output, then enable Rigctl CAT.  When it's enabled remember the port for WSJT-X.  In this example the port 51111.
 
 Then setup WSJT-X to use the same port 51111 and VB-Audio cable.
-![SparkSDR virtual transceiver setup](https://photos.google.com/share/AF1QipNXbc4k8ExJyu6aEVMuuyg4siq0nqKUvWAlJklwreYgp66VJNjYEdlND7k0gNLBdw/photo/AF1QipM6SenkSiFH8aes0iOZT1N3-jpYNN-78vBjL63q?key=Wkc4MWdGaXgwMVVQZVNCOEo5LXgzdTZUZTZjWmdn)
+![SparkSDR virtual transceiver setup](https://lh3.googleusercontent.com/pw/ACtC-3dXf-datciSO86sN70XMQQA7EEq4DfjIVgsv3zi5XR1Cf38Zyi3FsC6x5IlkeIPbJ-04TaPXXy9K2U4FnbPxjpf9f5sTC6KjFiHpj_Da1BIfEMzF2I5wh-yFBoA_tuyIJAHRuwddr0Er0pCzl1Wlc7R=w377-h644-no?authuser=0)
 
 I find it helpful to use [pskreporter](https://pskreporter.info/) to visualize what is happening on the three different bands.
 
