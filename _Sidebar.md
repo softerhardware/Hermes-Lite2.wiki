@@ -4,6 +4,7 @@
   * [Purchase](Group-Buy)
   * [Final Assembly](Final-Assembly)
   * [External Connections](External-Connections)
+  * [Software](Software)
 * [Hardware](Hardware)
   * [Optional IO](IO)
   * [RPi Test and Program](Raspberry-Pi-Test-and-Program)
