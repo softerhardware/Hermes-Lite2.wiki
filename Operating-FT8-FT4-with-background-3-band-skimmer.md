@@ -3,6 +3,8 @@ Here is the setup I'm using to operate FT8/FT4 with Hermes-lite.
 
 The main program is SparkSDR which I run 3 receivers on 40m/20m/15m that matches my fan dipole.  I setup FT8/FT4/JT9/PSK skimmers on each of those three bands.  I then use the 4th receiver as the interface to WSJT-X.  With VB-Audio Cable and rigctl WSJT-X is able to control that receiver to tune any frequency or mode.
 
+![SparkSDR with WSJT-X](https://photos.app.goo.gl/KJSAP3tcR3UgkMWX6)
+
 To setup SparkSDR pick the transceiver that will be dedicated to WSJT-X.  Set it to USB, and then open up the configuration by pressing the ... button in the bottom right.  Inside pick The VB-Audio cable for both input and output, then enable Rigctl CAT.  When it's enabled remember the port for WSJT-X.  In this example the port 51111.
 
 Then setup WSJT-X to use the same port 51111 and VB-Audio cable.
@@ -10,7 +12,7 @@ Then setup WSJT-X to use the same port 51111 and VB-Audio cable.
 I find it helpful to use [pskreporter](https://pskreporter.info/) to visualize what is happening on the three different bands.
 
 Links to software used:
-https://ihopper.org/radio/index.htm
-https://physics.princeton.edu/pulsar/K1JT/wsjtx.html
-https://www.vb-audio.com/Cable/
+* [SparkSDR](https://ihopper.org/radio/index.htm)
+* [WSJT-X](https://physics.princeton.edu/pulsar/K1JT/wsjtx.html)
+* [VB-Cable](https://www.vb-audio.com/Cable/)
 
