@@ -5,7 +5,7 @@ For basic operation, the Hermes-Lite 2.0 is compatible with all software support
  * [YouTube setup video](https://youtu.be/1pPbQplSBoo)
  * Open source
  * Runs on Windows and Linux, including Rasbperry Pi
- * Written in Python for easy extension and modification, most new HL2 featurs are prototyped with Quisk
+ * Written in Python for easy extension and modification, most new HL2 features are prototyped with Quisk
  * Actively supported by N2ADR
  * Supports some unique HL2 features, such as setting a different MAC or updating the gateware
 
