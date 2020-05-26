@@ -40,6 +40,7 @@ For basic operation, the Hermes-Lite 2.0 is compatible with all software support
  * [Hermes-Lite-specific updates](https://github.com/m5evt/linhpsdr) by M5EVT
  * Open source
  * Runs on Linux
+ * Low-latency CW via MIDI to the host PC
  * Includes PureSignal support
 
 ## [PiHPSDR](https://github.com/g0orx/pihpsdr)
