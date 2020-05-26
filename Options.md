@@ -43,3 +43,16 @@ Standard vertical SMA connectors may also be used in vertical orientation with s
 The edge mount footprints are also wide enough to accommodate BNC edge mount connectors like the [031-6009](https://octopart.com/search?q=031-6009&start=0). If these are used, it is expected that only RF1 and RF2 (no RF3) and only CL1 or CL2 use this part as the BNC connectors are larger and there is not enough room for the connecting BNC cables.
 
 The optional uFL connectors on the Hermes-Lite2 are designed to use part [73412-0112](https://www.adafruit.com/product/1661). Although a surface mount part, it may be hand soldered.
+
+## Vector Network Analyzer
+
+If you have a Hermes-Lite 2.0, you can use it as a vector network analyzer by using a special program in the Quisk suite. You must have installed FPGA firmware version 64 or newer. Run the VNA program with **python quisk_vna.py** or use a shortcut. The VNA program will not work with SoftRock or other hardware. The **Help** button explains how to use it, and should get you started. This VNA program enables you to analyze your antennas without additional expense.
+
+A calibration run must be taken before any data can be obtained. The calibrations request a scan of data points every 15 kilohertz from 15 kHz to 36 MHz, or about 2400 points. The calibration data are saved so that the scan frequencies can be changed without needing to perform a new calibration. For any start and end scan frequency the user chooses, these saved calibrations are used with linear interpolation. 
+
+## Calibration
+
+The Hermes-Lite must have the proper bias current set for the PA. This is done at the factory. If you wish to reset this, please use [Quisk](http://james.ahlstrom.name/quisk), [SparkSDR](http://www.ihopper.org/radio) or this [simple standalone program](http://james.ahlstrom.name/hl2setup/). Please see the [HL2 Quisk PA Bias](https://youtu.be/mEUiqmx37L8) video for more details.
+
+The forward and reverse power sense uses a default profile. For best accuracy, calibrate the power meter against a known reference with repeated readings. In Quisk this is under Config->Your Radio->Hardware->Power meter calibration. A similar calibration table can be made and/or used in Spark SDR.
+

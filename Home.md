@@ -11,7 +11,7 @@ This is a community created and maintained Wiki. Please feel free to edit and co
  1. Purchase a [preassembled kit](Group-Buy).
  1. Complete [final assembly](Final-Assembly) once your kit arrives.
  1. Connect to and understand all [front and back connections](External-Connections).
- 1. Run software to use the Hermes-Lite.
+ 1. Run [software](Software) to use the Hermes-Lite.
 
  
 

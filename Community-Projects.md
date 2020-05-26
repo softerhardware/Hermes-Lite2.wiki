@@ -13,16 +13,6 @@
    * [Alexandrie Filter Board](https://github.com/F6ITU/Alexandrie)
    * [EER and ET](https://github.com/F6ITU/ET-EER-Project) 
 
-## Software
-
-The Hermes-Lite 2.0 is compatible with openHPSDR software for basic usage. The list below is of software that is actively developed for the Hermes-Lite 2.0.
-
- * [N2ADR's Quisk Software](http://james.ahlstrom.name/quisk)
- * [M0NNB's Spark SDR Software](http://www.ihopper.org/radio)
- * [JI1UDD's CompactTRX with piHPSDR Customization](https://github.com/ji1udd/Hermes-Lite2/tree/CompactTRX)
- * [EA4GPZ's GNU Radio Hermes-Lite Module](https://github.com/daniestevez/gr-hermeslite2)
-
-
 ## Test and Measurement
 
  * [IN3OTD's Experiments, Tests and Measurements](http://www.qsl.net/in3otd/ham_radio/Hermes-Lite/Hermes-Lite.html)

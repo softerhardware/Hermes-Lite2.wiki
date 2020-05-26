@@ -1,37 +1,150 @@
-For basic operation, the Hermes-Lite 2.0 is compatible with all software supporting the openHPSDR protocol 1; a specific configuration may be needed to enable the PA output and use the companion filter board. Please refer to the following chapters for detailed instructions.
+For basic operation, the Hermes-Lite 2.0 is compatible with all software supporting the openHPSDR protocol 1. This page lists popular software to use with the Hermes-Lite 2.0, and describes common software features to expect in each package. Some features are extensions to the basic openHPSDR protocol 1. For more details, please contact the main software developer or support page.
 
-Software with Hermes-Lite specific support:
+## [Quisk](http://james.ahlstrom.name/quisk)
 
- * [Quisk](http://james.ahlstrom.name/quisk/)
- * [SparkSDR](http://www.ihopper.org/radio/)
- * [SDR Consle](https://www.sdr-radio.com/console)
- * [linhpsdr](https://github.com/m5evt/linhpsdr)
- * [pihpsdr](https://github.com/dl1ycf/pihpsdr)
+ * [YouTube setup video](https://youtu.be/1pPbQplSBoo)
+ * Open source
+ * Runs on Windows and Linux, including Rasbperry Pi
+ * Written in Python for easy extension and modification, most new HL2 featurs are prototyped with Quisk
+ * Actively supported by N2ADR
+ * Supports some unique HL2 features, such as setting a different MAC or updating the gateware
 
-## Quisk Setup
+## [SparkSDR](http://www.ihopper.org/radio/)
 
-Please see the [HL2 Quisk Setup](https://youtu.be/1pPbQplSBoo) video.
+ * Free and easy to install
+ * Runs on Windows and Linux, including Raspberry Pi
+ * Built for multiband skimming with multiple receivers per band
+ * Low-latency CW via MIDI to the host PC
+ * Actively supported by M0NNB
+ * Supports some unique HL2 features such as updating the gaetware
 
-### Vector Network Analyzer
+## [SDR Console](https://www.sdr-radio.com/console)
 
-If you have a Hermes-Lite 2.0, you can use it as a vector network analyzer by using a special program in the Quisk suite. You must have installed FPGA firmware version 64 or newer. Run the VNA program with **python quisk_vna.py** or use a shortcut. The VNA program will not work with SoftRock or other hardware. The **Help** button explains how to use it, and should get you started. This VNA program enables you to analyze your antennas without additional expense.
+ * Free and easy to install
+ * Runs on Windows
+ * A mature, professional and slick package
+ * Actively supported by G4ELI
+ * Supports some unique features for the HL2 such as CW sidetone via the PC audio
 
-A calibration run must be taken before any data can be obtained. The calibrations request a scan of data points every 15 kilohertz from 15 kHz to 36 MHz, or about 2400 points. The calibration data are saved so that the scan frequencies can be changed without needing to perform a new calibration. For any start and end scan frequency the user chooses, these saved calibrations are used with linear interpolation. 
+## [PowerSDR](https://github.com/TAPR/OpenHPSDR-PowerSDR/releases)
 
-## PowerSDR
+ * [Hermes-Lite-specific updates](https://groups.google.com/d/msg/hermes-lite/i5SNriEviHM/l_I9o543AQAJ) in progress by GI8TME/MI0BOT
+ * [YouTube setup video](https://youtu.be/97UZi8qYAKM)
+ * Open source
+ * Runs on Windows
+ * Defacto standard for openhpsdr protocol 1
+ * Includes PureSignal support
 
-Please see the [HL2 PowerSDR Setup](https://youtu.be/97UZi8qYAKM) video. This video captures PowerSDR setup unique to the Hermes-Lite. Once setup, PowerSDR should behave very similar to use with openhpsdr radios. Please refer to other PowerSDR resources for more details on setting up audio, microphones, puresignal, etc. The Hermes-Lite 2.0 is intended to be an internet appliance so all audio must go through the host PC's sound card. Here are some helpful resources:
+## [LinHPSDR](https://github.com/g0orx/linhpsdr)
 
- * [Setting up TX audio gain](http://www.w1aex.com/anantxgain/anantxgain.html) 
- * [Setting up TX audio gain video](https://www.youtube.com/watch?v=fV_iolSf3OA)
- * [Openhpsdr](http://openhpsdr.org/)
- * [Openhpsdr List](http://openhpsdr.org/reflector.php)
- * [Apache Labs List](https://groups.yahoo.com/neo/groups/apache-labs/conversations/messages)
- * [Apache Labs Community](http://www.apache-labs.com/community)
- * [PureSignal](PureSignal)
+ * [Hermes-Lite-specific updates](https://github.com/m5evt/linhpsdr) by M5EVT
+ * Open source
+ * Runs on Linux
+ * Includes PureSignal support
 
-# Calibration
+## [PiHPSDR](https://github.com/g0orx/pihpsdr)
 
-The Hermes-Lite must have the proper bias current set for the PA. This is done at the factory. If you wish to reset this, please use [Quisk](http://james.ahlstrom.name/quisk), [SparkSDR](http://www.ihopper.org/radio) or this [simple standalone program](http://james.ahlstrom.name/hl2setup/). Please see the [HL2 Quisk PA Bias](https://youtu.be/mEUiqmx37L8) video for more details.
+ * [Hermes-Lite-specific updates](https://github.com/dl1ycf/pihpsdr) by DL1YCF
+ * Open source
+ * Runs on Linux, targets the Raspberry Pi
 
-The forward and reverse power sense uses a default profile. For best accuracy, calibrate the power meter against a known reference with repeated readings. In Quisk this is under Config->Your Radio->Hardware->Power meter calibration. A similar calibration table can be made and/or used in Spark SDR.
+## [GNURadio](https://www.gnuradio.org)
+
+ * [Hermes-Lite module](https://github.com/daniestevez/gr-hermeslite2) by EA4GPZ
+ * Open source
+ * Popular package for experimentation and DIY setups
+
+
+# Core Software Support
+
+This section lists and describes core Hermes-Lite 2.0 features supported by software. Although the specifics may change from package to package, you should expect support for these features.
+
+## Low Noise Amplifier for Receive
+
+The AD9866 integrated circuit used by the Hermes-Lite 2.0 inludes a built-in low noise amplifier in front of the analog to digital converter. This can be adjusted from -12dB to +48dB, although some software may only support a range of 0 to +20dB. It is essential to have some gain set otherwise the HL2 will not be sensitive enough. Gain settings of 10dB to 20dB are typical. If the gain is too high, then you risk overloading the ADC (clipping) as well as adding distortion. IN3OTD has made some [interesting studies](https://github.com/softerhardware/Hermes-Lite2/wiki/Performance-Tests) of the LNA.
+
+## Gain for Transmit
+
+The AD9866 also provides hardware gain of 0 to 7.5 dB for the transmit signal. Software will provide a means to change this. Note that this gain is off the maximum power output. For example, 5W is 37dBm. The hardware gain control allows us to lower this to 37-7.5=29.5dBm or just under 1W. The hardware gain adjustment is not enough to reduce the power output to 0. Software may extend the range by varying the amplitude of the signal sent to the DAC, but that is at the expense of fewer bits and lower signal resolution.
+
+Many software packages also provide a maximum power output limit per band. This is to better interface to a PA. Often the default settings for this do not work well with the Hermes-Lite 2.0 and they must be increased.
+
+## Filter Select
+
+The Hermes-Lite uses the J17 filter select method. This is essentially 7 bits, where 1 bit is on per band or pair of bands. For example, the N2ADR filter board splits these bits into 7 groups for 160M, 80M, 60/40M, 30/20M, 17/15M, 12/10M and AM blocking HPF. Software will provide a mechanism to set the J17 encoding for the N2ADR filter board.
+
+The extra 8th bit on the N2ADR filter board can be used to select between RX and TX antennas.
+
+## Number and Bandwidth of Receivers
+
+The Hermes-Lite 2.0 standard gateware allows for 4 hardware receivers. All receivers can run at bandwidths of 48,96,192 or 384kHz. There are gateware variants intended for skimming that have 9 hardware receivers but no transmit.
+
+## Full Duplex
+
+The Hermes-Lite 2.0 always runs in full-duplex, and software should show the received spectrum during transmit.
+
+## Enable or Disable the PA
+
+The Hermes-Lite 2.0 PA can be disabled. Transmit out is then via the low power RF1 connector with maximum power of 17dBm. The TR switch can also be disabled. This allows for full-duplex interfacing to a transverter.
+
+# Optional Software Support
+
+This section lists and describes optional Hermes-Lite 2.0 features supported by by some software. These features are not necessary for typical operation, but are often very nice to have.
+
+## Bandscope
+
+The Hermes-Lite 2.0 can send period sample sets direct from the 12-bit ADC. These can be used to reconstruct and waterfall and graph of the entire HF spectrum. This is not enough data to decode signals, but is enough data to provide a nice visualization of what is happening in the entire HF spectrum.
+
+## PureSignal
+
+The Hermes-Lite 2.0 supports feedback of the transmit signal to an extra receiver to facilitate predistortion of the transmit signal. This can reduce the IMD of a transmit signal, provide the software supports the necessary predistortion.
+
+## Temperature, Bias Current and FWD/REV Power Readings
+
+The Hermes-Lite 2.0 has a slow ADC for instrumentation. This monitors temperature, PA bias current as well as forward and reverse transmit power. Software can display this information in realtime.
+
+The bias current readings are used to properly set the PA bias. This is done at the factory, but can be redone by some software packages.
+
+Quisk and SparkSDR provide a way to create a calibration table for the forward and reverse power measurements. This increases the accuracy of these measurements, but requires a one-time calibration step of manually measuring transmit power into a dummy load several times.
+
+## FPGA-Generated Power Supply Switching Clock
+
+The Hermes-Lite 2.0 uses some internal switching power supplies. These can sometimes cause spurs in the 160M band when using the N2ADR filter board. The Hermes-Lite 2.0 is by default enabled to generate a switching clock that falls outside of any amateur radio band. Some software allows the user to turn this feature on or off.
+
+## Set MAC and Static IP
+
+A unique MAC for each Hermes-Lite 2.0 is required if you have multiple units on the same network. Quisk allows you to write a new MAC into an EEPROM. You may also set a static IP, but the preferred method is to have you DHCP server assign a static IP based on the MAC.
+
+## Hardware-Managed LNA Setting for Transmit
+
+During transmit, you often want the Hermes-Lite LNA set to a lower level to not overload the ADC. Some software has the ability to set a LNA value for TX. The hardware quicky changes the LNA to this value during transmit.
+
+## Icom AH-4 Compatible Tuner Support
+
+The Hermes-Lite 2.0 can be configured to send the correct tuning signals to an Icom AH-4 or compatible tuner during tune. The Hermes-Lite 2.0 will recognize successful or unsuccesul tune.
+
+## Transmit Buffer Latency
+
+Some software can tune the transmit buffer latency for lower latency.
+
+## CWX
+
+The Hermes-Lite 2.0 supports the CWX protocol, which is used by some software to send keyboard CW.
+
+## Hang Times
+
+Hang times for both CW and PTT can be set by software.
+
+## Vector Network Analyzer
+
+The Hermes-Lite 2.0 can be used as a VNA for the HF frequencies. This is useful for checking filters or antenna analysis. See Quisk VNA.
+
+## Clock Setup
+
+The Hermes-Lite 2.0 has external clock input and output connectors CL1 and CL2. Software can be used to set a clock output on CL2 at a certain frequency, or accept a high resolution clock input on CL1. This is typical for synchronized radios, or if a higher quality external clock is available.
+
+## Update the Gateware
+
+Quisk and SparkSDR can update the gateware over the network. This is the preferred gateware update mechanism. See the [gateware page](Updating-Gateware) for details.
+
+
