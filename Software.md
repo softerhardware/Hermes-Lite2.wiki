@@ -12,11 +12,11 @@ For basic operation, the Hermes-Lite 2.0 is compatible with all software support
 ## [SparkSDR](http://www.ihopper.org/radio/)
 
  * Free and easy to install
- * Runs on Windows and Linux, including Raspberry Pi
+ * Runs on Windows, Mac and Linux, including Raspberry Pi
  * Built for multiband skimming with multiple receivers per band
  * Low-latency CW via MIDI to the host PC
  * Actively supported by M0NNB
- * Supports some unique HL2 features such as updating the gaetware
+ * Supports some unique HL2 features such as updating the gateware
 
 ## [SDR Console](https://www.sdr-radio.com/console)
 
