@@ -20,6 +20,7 @@ For basic operation, the Hermes-Lite 2.0 is compatible with all software support
 
 ## [SDR Console](https://www.sdr-radio.com/console)
 
+ * [Setup document](docs/HermesLite_SDRConsole_Installation.pdf)
  * Free and easy to install
  * Runs on Windows
  * A mature, professional and slick package
