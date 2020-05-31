@@ -66,6 +66,7 @@ Please refer to the [original openHPSDR protocol](https://github.com/TAPR/OpenHP
 | 0x17 | [12:8] | PTT hang time, default is 4ms |
 | 0x2b | [31:24] | Predistortion subindex |
 | 0x2b | [19:16] | Predistortion |
+| 0x39 | [0] | Reset clock generator to align outputs |
 | 0x3a | [0] | Reset HL2 on disconnect |
 | 0x3b | [31:24] | AD9866 SPI cookie, must be 0x06 to write |
 | 0x3b | [20:16] | AD9866 SPI address |

@@ -8,6 +8,7 @@
 * [Hardware](Hardware)
   * [Optional IO](IO)
   * [RPi Test and Program](Raspberry-Pi-Test-and-Program)
+  * [External Clocks](External-Clocks)
 * [Gateware](Updating-Gateware)
 * [Software](Software)
   * [Protocol](Protocol)
