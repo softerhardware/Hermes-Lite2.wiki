@@ -1,5 +1,5 @@
 
-The Hermes-Lite 2.0 main board has two connectors for external clocks on the front panel, CL1 and CL2. CL1 is an input and accepts a clock from a master radio to synchronize two radios. It can also be used potentially as an alternate precision references. CL2 is an output and generates a master clock to synchronize a slave radio. CL2 can be configured from 1MHz to 200MHz and can potentially be used as the local oscillator for a transverter.
+The Hermes-Lite 2.0 main board has two connectors for external clocks on the front panel, CL1 and CL2. CL1 is an input and accepts a clock from a master radio to synchronize two radios. It can also be used potentially as an alternate precision reference clock input. CL2 is an output and generates a master clock to synchronize a slave radio. CL2 can be configured from 1MHz to 200MHz and can potentially be used as the local oscillator for a transverter.
 
 The clock generator in the Hermes-Lite 2.0 is the [5P49V5923](https://www.idt.com/us/en/document/dst/5p49v5923-datasheet). A detailed description of the device registers is found in the [programming guide](https://www.idt.com/us/en/document/mau/versaclock-5-family-register-descriptions-and-programming-guide).
 
@@ -7,13 +7,13 @@ The clock generator in the Hermes-Lite 2.0 is the [5P49V5923](https://www.idt.co
 
 The gateware makes the clock generator registers accessible to software via the i2c interface at protocol address 0x3a with no response expected or 0x7a with response expected. The i2c address of the clock generator is 0xd4. To write a clock generator register, software must send `0x3c,0x06,0xea,reg,data` as the 5 bytes of command and control. 0x3c is the protocol address. 0x06 is the i2c write cookie. 0xea can be written as the concatenation of 0b1,0x6a where the single set bit 0b1 enables the i2c stop bit and the value 0x6a is the i2c address shifted right by 1 bit. The `reg` byte is the clock generator register address. The `data` byte is the value to write.
 
-Likewise, to read a clock generator register, software must send `0x3c,0x07,0xea,reg,dont_care` as the 5 bytes of command and control. This is similar to the write command except 0x07 is the read cookie. Software will see the byte read as part of the response described on the [Protocol](Protocol) wiki page.
+Likewise, to read a clock generator register, software must send `0x3c,0x07,0xea,reg,dont_care` as the 5 bytes of command and control. This is similar to the write command except 0x07 is the read cookie. Software will see the byte read as part of the response described on the [protocol wiki page](Protocol).
 
 It is helpful when programming software for the Hermes-Lite 2.0 to be able to insert arbitrary command and control sequences into the stream sent to the Hermes-Lite 2.0, and to handle responses. An example of how to do this, including clock generator methods, are part of [Quisk](https://pypi.org/project/quisk/). See the download link on that page for the source code, and then the file `hermes/quisk_hardware.py`.
 
 ## Initial Configuration
 
-When the Hermes-Lite 2.0 is powered on, a state machine in the gateware does initial programming of the clock generator. This turns on clock output 1, the one connected to the AD9866, and sets the frequency to 76.8MHz. The sequence is shown below.
+When the Hermes-Lite 2.0 is powered on, a state machine in the gateware does initial programming of the clock generator. This turns on clock output 1, the one connected to the AD9866, and sets the frequency to 76.8MHz. The register write sequence is shown below.
 
 | Register | Value | Description |
 | ---------| ----- | ----------- |
@@ -23,13 +23,13 @@ When the Hermes-Lite 2.0 is powered on, a state machine in the gateware does ini
 | 0x1f | 0x80 | RC control register |
 | 0x2d | 0x01 | OD1_intdiv[11:4] |
 | 0x2e | 0x10 | OD1_intdiv[3:0] |
-| 0x60 | 0x3b | Clock1 output configuration |
+| 0x60 | 0x3b | Clock 1 output configuration |
 
-The value FB_intdiv[11:0] is a 12-bit value which multiplies the input clock to set the VCO frequency. For the current Hermes-Lite 2.0 configuration we have a 38.4 precision oscillator this multiplied by 0x044 to run the VCO at 2611.2 MHz.
+The value FB_intdiv[11:0] is a 12-bit value which multiplies the input clock to set the VCO frequency. For the current Hermes-Lite 2.0 configuration we have a 38.4MHz precision oscillator which is multiplied by 0x044 to run the VCO at 2611.2MHz.
 
-The VCO frequency then has a hardcoded divide by 2, and then is further divided by OD1_intdiv. For the Hermes-Lite 2.0, this is 2611.2/2/0x011 equals 76.8MHz. Although the clock generator is capable of fractional divisors, we are not using them to keep jitter to a minimum.
+The VCO frequency has a hardcoded divide by 2, and then is further divided by OD1_intdiv. For the Hermes-Lite 2.0, this is 2611.2/2/0x011 which equals 76.8MHz. Although the clock generator is capable of fractional division, we are not using that to keep jitter to a minimum.
 
-The other values for RC control register and Clock1 output configuration complete the configuration for a 3.3V CMOS output use of clock 1. They were determined using the [Timing Commander Software](https://www.idt.com/us/en/products/clocks-timing/timing-commander-software-download-resource-guide). This software is a good way to understand how to set various clock generator registers.
+The other values for RC control register and Clock 1 output configuration complete setup for a 3.3V CMOS output use of clock 1. They were determined using the [Timing Commander Software](https://www.idt.com/us/en/products/clocks-timing/timing-commander-software-download-resource-guide). This software is a good way to understand how to set various clock generator registers.
 
 
 ## Set CL2 to Synchronous 76.8MHz Output
@@ -48,7 +48,7 @@ CL2 can be set to generate a 76.8MHz synchronous output for a slave radio. The g
 
 This configuration is very similar to the initial clock 1 configuration. It includes integer and fractional skew values. These values were determined experimentally to best align the final clocks at the two AD9866 devices. The values may be refined in the future. If the integer skew is 0x00, it need not be written.
 
-Once clock 2 is setup and enabled, the clock generator must be reset to properly align clock 2 with clock 1. This can't be done through software as the reset process turns off the clock generator and this can't be tolerated for a long period of time. The protocol now supports this reset by writing 1 to protocol address 0x39. Internally, this writes 0x43 and then 0x63 to clock generator register 0x76.
+Once clock 2 is setup and enabled, the clock generator must be reset to properly align clock 2 with clock 1. This can't be done through software as the reset process turns off the clock generator and this can't be tolerated for a long period of time. The protocol now supports this reset by writing 1 bit[0] at protocol address 0x39. Internally, this writes 0x43 and then 0x63 to clock generator register 0x76.
 
 To turn off the CL2 clock, please program the following:
 
@@ -60,7 +60,7 @@ To turn off the CL2 clock, please program the following:
 
 ## Use CL1 at Synchronous 76.8MHz Input
 
-CL1 can be set as the source of the clock generator so that a slave radio can synchronize with a master. The general idea is to switch the input from crystal oscillator to external, and then connect clock 1 output directly to the new input from within the clock generator. The PLL is not used in this case as there is no known way to align the output clocks from two separate clock generators. The path used through clock buffer and mux directly to OUT1 mux is seen in the functional block diagram on page 2 of the [datasheet](https://www.idt.com/us/en/document/dst/5p49v5923-datasheet). The clock buffer and muxes add a small delay and is why there is a small fractional skew added to clock 2 of the master. It is untested how much jitter or phase noise is added by the extra buffer and muxes, but no evidence of increased noise is seen on any waterfall displays.
+CL1 can be set as the source of the clock generator so that a slave radio can synchronize with a master. The general idea is to switch the input from crystal oscillator to external, and then connect clock 1 output directly to the new input from within the clock generator. The PLL is not used in this case as there is no known way to align the output clocks from two separate clock generators. The path used through clock buffer and mux directly to OUT1 mux is seen in the functional block diagram on page 2 of the [datasheet](https://www.idt.com/us/en/document/dst/5p49v5923-datasheet). The clock buffer and muxes add a small delay. This is why there is a small fractional skew added to clock 2 of the master. It is untested how much jitter or phase noise is added by the extra buffer and muxes, but no evidence of increased noise is seen on any waterfall displays.
 
 To switch to the CL1 input, please program:
 
@@ -68,9 +68,9 @@ To switch to the CL1 input, please program:
 | ---------| ----- | ----------- |
 | 0x17 | 0x02 | FB_intdiv[11:4] Adjust multiplication for new 76.8MHz reference |
 | 0x18 | 0x20 | FB_intdiv[3:0] |
-| 0x10 | 0xc0 | Enable both xtal and clock inputs |
+| 0x10 | 0xc0 | Enable both local oscillator and external clock inputs |
 | 0x13 | 0x03 | Switch to external clock |
-| 0x10 | 0x44 | Enable clock input only and refmode |
+| 0x10 | 0x44 | Enable external clock input only plus refmode |
 | 0x21 | 0x0c | Use previous channel, bypass divider |
 
 
@@ -78,10 +78,10 @@ To switch back to the local crystal oscillator, please program:
 
 | Register | Value | Description |
 | ---------| ----- | ----------- |
-| 0x10 | 0xc4 | Enable xtal, clock and refmod |
-| 0x21 | 0x81 | Use and enable dividier |
-| 0x13 | 0x00 | Switch to local crystal oscillator |
-| 0x10 | 0x80 | Enable xtal only, no external clock and refmod |
+| 0x10 | 0xc4 | Enable both local oscillator and external clock inputs plus refmod |
+| 0x21 | 0x81 | Enable divider |
+| 0x13 | 0x00 | Switch to local oscillator |
+| 0x10 | 0x80 | Enable local oscillator, no external clock and refmod |
 | 0x17 | 0x04 | FB_intdiv[11:4] Adjust multiplication for new 38.4MHz reference |
 | 0x18 | 0x40 | FB_intdiv[3:0] |
 
