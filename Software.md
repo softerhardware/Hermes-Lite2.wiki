@@ -29,7 +29,7 @@ For basic operation, the Hermes-Lite 2.0 is compatible with all software support
 
 ## [PowerSDR](https://github.com/TAPR/OpenHPSDR-PowerSDR/releases)
 
- * [Hermes-Lite-specific updates](https://groups.google.com/d/msg/hermes-lite/i5SNriEviHM/l_I9o543AQAJ) in progress by GI8TME/MI0BOT
+ * [Hermes-Lite-specific updates](https://groups.google.com/forum/#!topic/hermes-lite/dGGOPgxM0is) in progress by GI8TME/MI0BOT
  * [YouTube setup video](https://youtu.be/97UZi8qYAKM)
  * Open source
  * Runs on Windows
