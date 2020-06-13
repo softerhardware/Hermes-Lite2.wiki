@@ -4,14 +4,25 @@
  * [N2ADR's Companion Filter Board](http://james.ahlstrom.name/hl2filter)
  * [DL9LJ's HL2 with 300W PA](https://github.com/dl9lj/pa)
  * [PA3GSB's Radioberry](https://github.com/pa3gsb/Radioberry-2.x) with tight Raspberry Pi integration
- * [JI1UDD's Hermes-Lite 2.0 Plus](https://github.com/ji1udd/Hermes-Lite2)
-   * [Supporting group](https://groups.io/g/HermesLite2Plus)
-   * [VU2ZAZ's updates for hl2b5 and later Hermes-Lite](https://github.com/bnamnaidu/HL2-Companion-board-codec-and-Filter-)
  * [ZL2APV's Diode-Switched Filter Board](https://github.com/radi8/HL_TX-RX_Filters)
  * [EA4GPZ's Hardrock-50 Amp Setup](http://destevez.net/2018/01/interfacing-the-hardrock-50-hf-amplifier-to-the-hermes-lite-2)
  * [Various Efforts at Electrolab in France](https://wiki.electrolab.fr/Projets:Lab:2017:Peripheriques_Angelia)
    * [Alexandrie Filter Board](https://github.com/F6ITU/Alexandrie)
    * [EER and ET](https://github.com/F6ITU/ET-EER-Project) 
+
+## CW Resources
+
+ * [LinHPSDR CW and Logging Setup Document](docs/CW_and_Logging_on_linHPSDR.pdf)]
+ * [Teensy as CW Interface](https://dl3lsm.blogspot.com/2020/06/using-teensy-as-cw-keying-interface.html)
+ * [A SW Keyer for remote operation](https://iw7dmh.jimdofree.com/utilities-for-remote-operations/sw-keyer-for-remote-operations/) with [video](https://youtu.be/MDRA8T2AY0E)
+ * [N2ADR's Quisk Notes](http://james.ahlstrom.name/serialports/index.html)
+ * Group Threads [KF7O's Notes and CWX/Keyboard Thread](https://groups.google.com/d/msg/hermes-lite/Cq7dyiBru6U/JGGd6fwuAAAJ) [2](https://groups.google.com/d/msg/hermes-lite/piaMumbt06Y/mPvSbwLBAgAJ) [3](https://groups.google.com/d/msg/hermes-lite/jT4w6PVKwLM/4-hbbvvNAQAJ) [4](https://groups.google.com/d/msg/hermes-lite/jT4w6PVKwLM/4-hbbvvNAQAJ) [5](https://groups.google.com/d/msg/hermes-lite/tsgccbr-ovE/D-9mMa15CAAJ) [6](https://groups.google.com/d/msg/hermes-lite/QEYSaA_GwVw/OE1c0Ss3AwAJ)
+ * SparkSDR Threads [1](https://groups.google.com/d/msg/sparksdr/_ZT_IVs6C4c/v5ghxNOqBQAJ) [2](https://groups.google.com/d/msg/sparksdr/iWb5npsepnQ/T8B_7chkCgAJ)
+ * [SDR Console with sidetone](https://groups.google.com/d/msg/hermes-lite/5-0vgbaaWPo/51iGQzBXAgAJ)
+ * [JI1UDD's Expansion Boards and Gateware Forks](https://github.com/ji1udd/Hermes-Lite2)
+   * [Supporting group](https://groups.io/g/HermesLite2Plus)
+   * [VU2ZAZ's updates for hl2b5 and later Hermes-Lite](https://github.com/bnamnaidu/
+
 
 ## Test and Measurement
 
