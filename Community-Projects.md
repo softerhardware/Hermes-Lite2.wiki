@@ -21,8 +21,7 @@
  * [SDR Console with sidetone](https://groups.google.com/d/msg/hermes-lite/5-0vgbaaWPo/51iGQzBXAgAJ)
  * [JI1UDD's Expansion Boards and Gateware Forks](https://github.com/ji1udd/Hermes-Lite2)
    * [Supporting group](https://groups.io/g/HermesLite2Plus)
-   * [VU2ZAZ's updates for hl2b5 and later Hermes-Lite](https://github.com/bnamnaidu/
-
+   * [VU2ZAZ's updates for hl2b5 and later Hermes-Lite](https://github.com/bnamnaidu/HL2-Companion-board-codec-and-Filter-)
 
 ## Test and Measurement
 
