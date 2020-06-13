@@ -9,7 +9,7 @@ For basic operation, the Hermes-Lite 2.0 is compatible with all software support
  * Actively supported by N2ADR
  * Supports some unique HL2 features, such as setting a different MAC or updating the gateware
 
-## [SparkSDR](http://www.ihopper.org/radio/)
+## [SparkSDR](http://www.ihopper.org/radio/) and Group(https://groups.google.com/forum/#!forum/sparksdr)
 
  * Free and easy to install
  * Runs on Windows, Mac and Linux, including Raspberry Pi
