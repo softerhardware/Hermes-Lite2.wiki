@@ -12,11 +12,11 @@
 
 ## CW Resources
 
- * [LinHPSDR CW and Logging Setup Document](docs/CW_and_Logging_on_linHPSDR.pdf)]
+ * [LinHPSDR CW and Logging Setup Document](docs/CW_and_Logging_on_linHPSDR.pdf)
  * [Teensy as CW Interface](https://dl3lsm.blogspot.com/2020/06/using-teensy-as-cw-keying-interface.html)
  * [A SW Keyer for remote operation](https://iw7dmh.jimdofree.com/utilities-for-remote-operations/sw-keyer-for-remote-operations/) with [video](https://youtu.be/MDRA8T2AY0E)
  * [N2ADR's Quisk Notes](http://james.ahlstrom.name/serialports/index.html)
- * Group Threads [KF7O's Notes and CWX/Keyboard Thread](https://groups.google.com/d/msg/hermes-lite/Cq7dyiBru6U/JGGd6fwuAAAJ) [2](https://groups.google.com/d/msg/hermes-lite/piaMumbt06Y/mPvSbwLBAgAJ) [3](https://groups.google.com/d/msg/hermes-lite/jT4w6PVKwLM/4-hbbvvNAQAJ) [4](https://groups.google.com/d/msg/hermes-lite/jT4w6PVKwLM/4-hbbvvNAQAJ) [5](https://groups.google.com/d/msg/hermes-lite/tsgccbr-ovE/D-9mMa15CAAJ) [6](https://groups.google.com/d/msg/hermes-lite/QEYSaA_GwVw/OE1c0Ss3AwAJ)
+ * Group Threads [1](https://groups.google.com/d/msg/hermes-lite/Cq7dyiBru6U/JGGd6fwuAAAJ) [2](https://groups.google.com/d/msg/hermes-lite/piaMumbt06Y/mPvSbwLBAgAJ) [3](https://groups.google.com/d/msg/hermes-lite/jT4w6PVKwLM/4-hbbvvNAQAJ) [4](https://groups.google.com/d/msg/hermes-lite/jT4w6PVKwLM/4-hbbvvNAQAJ) [5](https://groups.google.com/d/msg/hermes-lite/tsgccbr-ovE/D-9mMa15CAAJ) [6](https://groups.google.com/d/msg/hermes-lite/QEYSaA_GwVw/OE1c0Ss3AwAJ)
  * SparkSDR Threads [1](https://groups.google.com/d/msg/sparksdr/_ZT_IVs6C4c/v5ghxNOqBQAJ) [2](https://groups.google.com/d/msg/sparksdr/iWb5npsepnQ/T8B_7chkCgAJ)
  * [SDR Console with sidetone](https://groups.google.com/d/msg/hermes-lite/5-0vgbaaWPo/51iGQzBXAgAJ)
  * [JI1UDD's Expansion Boards and Gateware Forks](https://github.com/ji1udd/Hermes-Lite2)
