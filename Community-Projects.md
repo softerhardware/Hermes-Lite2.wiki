@@ -19,8 +19,7 @@
  * Group Threads [1](https://groups.google.com/d/msg/hermes-lite/Cq7dyiBru6U/JGGd6fwuAAAJ) [2](https://groups.google.com/d/msg/hermes-lite/piaMumbt06Y/mPvSbwLBAgAJ) [3](https://groups.google.com/d/msg/hermes-lite/jT4w6PVKwLM/4-hbbvvNAQAJ) [4](https://groups.google.com/d/msg/hermes-lite/jT4w6PVKwLM/4-hbbvvNAQAJ) [5](https://groups.google.com/d/msg/hermes-lite/tsgccbr-ovE/D-9mMa15CAAJ) [6](https://groups.google.com/d/msg/hermes-lite/QEYSaA_GwVw/OE1c0Ss3AwAJ)
  * SparkSDR Threads [1](https://groups.google.com/d/msg/sparksdr/_ZT_IVs6C4c/v5ghxNOqBQAJ) [2](https://groups.google.com/d/msg/sparksdr/iWb5npsepnQ/T8B_7chkCgAJ)
  * [SDR Console with sidetone](https://groups.google.com/d/msg/hermes-lite/5-0vgbaaWPo/51iGQzBXAgAJ)
- * [JI1UDD's Expansion Boards and Gateware Forks](https://github.com/ji1udd/Hermes-Lite2)
-   * [Supporting group](https://groups.io/g/HermesLite2Plus)
+ * JI1UDD's Expansion Boards and Gateware Forks [1](https://github.com/ji1udd/Hermes-Lite2/tree/ATU) [2](https://github.com/ji1udd/Hermes-Lite2/tree/CTRX_HL2b5) [3](https://github.com/ji1udd/Hermes-Lite2/tree/CompactTRX) [4](https://github.com/ji1udd/Hermes-Lite2/tree/V3_Companion)
    * [VU2ZAZ's updates for hl2b5 and later Hermes-Lite](https://github.com/bnamnaidu/HL2-Companion-board-codec-and-Filter-)
 
 ## Test and Measurement
