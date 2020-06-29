@@ -1,4 +1,7 @@
 
+
+# Clock Generator Synchronization
+
 The Hermes-Lite 2.0 main board has two connectors for external clocks on the front panel, CL1 and CL2. CL1 is an input and accepts a clock from a master radio to synchronize two radios. It can also be used potentially as an alternate precision reference clock input. CL2 is an output and generates a master clock to synchronize a slave radio. CL2 can be configured from 1MHz to 200MHz and can potentially be used as the local oscillator for a transverter.
 
 The clock generator in the Hermes-Lite 2.0 is the [5P49V5923](https://www.idt.com/us/en/document/dst/5p49v5923-datasheet). A detailed description of the device registers is found in the [programming guide](https://www.idt.com/us/en/document/mau/versaclock-5-family-register-descriptions-and-programming-guide).
@@ -84,4 +87,42 @@ To switch back to the local crystal oscillator, please program:
 | 0x10 | 0x80 | Enable local oscillator, no external clock and refmod |
 | 0x17 | 0x04 | FB_intdiv[11:4] Adjust multiplication for new 38.4MHz reference |
 | 0x18 | 0x40 | FB_intdiv[3:0] |
+
+
+
+# Gateware RX Synchronization
+
+Besides synchronizing clocks, all delay elements in the gateware receive path as well as numerical oscillators must be synchronized.
+
+## HL2 Link
+
+Two HL2s must be linked as shown below. Note that on one HL2 the red wire of the 6-pin ribbon cable is on the right and the other HL2 has it on the left. The red wire must be on opposite sides for each HL2.
+
+[![hl2link](pictures/hl2link.jpg)](pictures/hl2link.jpg)
+
+Enable the HL2 link by setting bit 31 at address 0x39.
+
+## Synchronous Clock
+
+Designate one radio as the master producing a clock on CL2 and the other a slave accepting a clock on CL1. Synchronize the clocks as described in the previous sections. Clocks must be synchronized for the next steps to work properly.
+
+## Reset All Receive Elements
+
+There are two resets associated with synchronized RX. Reseting all receive elements will flush all RX buffers, stall the UDP upstream to PC very briefly (should not be noticeable by software), clear the EP4 sequence number, and clear all filter and decimation counters. This guarantees that receive samples at the same offset within UDP packets with the same EP4 sequence number should be coherent. This more costly reset all should only be required once after clocks are synchronized and the hl2 link enabled.
+
+Reset all is bit 25 at address 0x39. Reset occurs every time the HL2 receives a command word with this bit set. Do not disable the hl2 link which is enabled by bit 31 at address 0x39 when sending this reset.
+
+## Reset NCOs
+
+The phase angle of each receiver NCO is not aligned by default. Resetting NCOs causes all NCOs phase accumulators to be reset to 0 in a synchronous fasion. The current use model is to set receivers in the master and slave to the same frequency, and then do the less costly reset NCOs. Note that all NCOs are reset so any two receivers can be synchronized.
+
+Reset NCOs is bit 24 at address 0x39. Reset occurs every time the HL2 receives a command word with this bit set. Do not disable the hl2 link which is enabled by bit 31 at address 0x39 when sending this reset. You can't send both Reset All and Reset NCOs in the same packet. The HL2 will currently ignore a command with both bits 24 and 25 set.
+
+
+
+
+
+
+
+
 
