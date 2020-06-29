@@ -98,9 +98,9 @@ Besides synchronizing clocks, all delay elements in the gateware receive path as
 
 Two HL2s must be linked as shown below. Note that on one HL2 the red wire of the 6-pin ribbon cable is on the right and the other HL2 has it on the left. The red wire must be on opposite sides for each HL2.
 
-[![hl2link](pictures/hl2link.jpg)](pictures/hl2link.jpg)
+Enable the HL2 link by setting bit 31 at address 0x39. The link must be enabled before any resets can be called.
 
-Enable the HL2 link by setting bit 31 at address 0x39.
+[![hl2link](pictures/hl2link.jpg)](pictures/hl2link.jpg)
 
 ## Synchronous Clock
 
@@ -108,15 +108,15 @@ Designate one radio as the master producing a clock on CL2 and the other a slave
 
 ## Reset All Receive Elements
 
-There are two resets associated with synchronized RX. Reseting all receive elements will flush all RX buffers, stall the UDP upstream to PC very briefly (should not be noticeable by software), clear the EP4 sequence number, and clear all filter and decimation counters. This guarantees that receive samples at the same offset within UDP packets with the same EP4 sequence number should be coherent. This more costly reset all should only be required once after clocks are synchronized and the hl2 link enabled.
+There are two resets associated with synchronized RX. Reseting all receive elements will flush all RX buffers, stall the UDP upstream to PC very briefly (should not be noticeable by software), clear the EP4 sequence number, and clear all filter and decimation counters. This guarantees that receive samples at the same offset within UDP packets with the same EP4 sequence number should be coherent. This more costly Reset All should only be required once after clocks are synchronized and the HL2 link enabled.
 
-Reset all is bit 25 at address 0x39. Reset occurs every time the HL2 receives a command word with this bit set. Do not disable the hl2 link which is enabled by bit 31 at address 0x39 when sending this reset.
+Reset all is bit 25 at address 0x39. Reset occurs every time the HL2 receives a command word with this bit set. Do not disable the HL2 link which is enabled by bit 31 at address 0x39 when sending this reset. Reset All may be sent to either the master or slave HL2. It must only be sent to one radio.
 
 ## Reset NCOs
 
 The phase angle of each receiver NCO is not aligned by default. Resetting NCOs causes all NCOs phase accumulators to be reset to 0 in a synchronous fasion. The current use model is to set receivers in the master and slave to the same frequency, and then do the less costly reset NCOs. Note that all NCOs are reset so any two receivers can be synchronized.
 
-Reset NCOs is bit 24 at address 0x39. Reset occurs every time the HL2 receives a command word with this bit set. Do not disable the hl2 link which is enabled by bit 31 at address 0x39 when sending this reset. You can't send both Reset All and Reset NCOs in the same packet. The HL2 will currently ignore a command with both bits 24 and 25 set.
+Reset NCOs is bit 24 at address 0x39. Reset occurs every time the HL2 receives a command word with this bit set. Do not disable the HL2 link which is enabled by bit 31 at address 0x39 when sending this reset. You can't send both Reset All and Reset NCOs in the same packet. The HL2 will currently ignore a command with both bits 24 and 25 set. Reset NCO may be sent to either the master of slave HL2. It must only be sent to one radio.
 
 
 
