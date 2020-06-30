@@ -108,7 +108,7 @@ Designate one radio as the master producing a clock on CL2 and the other a slave
 
 ## Reset All Receive Elements
 
-There are two resets associated with synchronized RX. Reseting all receive elements will flush all RX buffers, stall the UDP upstream to PC very briefly (should not be noticeable by software), clear the EP4 sequence number, and clear all filter and decimation counters. This guarantees that receive samples at the same offset within UDP packets with the same EP4 sequence number should be coherent. This more costly Reset All should only be required once after clocks are synchronized and the HL2 link enabled.
+There are two resets associated with synchronized RX. Reseting all receive elements will flush all RX buffers, stall the UDP upstream to PC very briefly (should not be noticeable by software), clear the EP6 sequence number, and clear all filter and decimation counters. This guarantees that receive samples at the same offset within UDP packets with the same EP4 sequence number should be coherent. This more costly Reset All should only be required once after clocks are synchronized and the HL2 link enabled.
 
 Reset all is bit 25 at address 0x39. Reset occurs every time the HL2 receives a command word with this bit set. Do not disable the HL2 link which is enabled by bit 31 at address 0x39 when sending this reset. Reset All may be sent to either the master or slave HL2. It must only be sent to one radio.
 
