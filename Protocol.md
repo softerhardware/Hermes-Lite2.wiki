@@ -280,6 +280,27 @@ Some of the 49 bytes of 0x00 are repurposed to provide software with additional 
 |      |       | 01 wide band data is 16-bit two's complement |
 |      | [5:0] | Board ID: 5, 3 or 2 for build |
 | 0x15 | [7:0] | Gateware Minor Version/Patch |
-| 0x16-0x3B |  | Reserved |
+| 0x16 | [5:0] | Response Address |
+| 0x17 | [7:0] | Response Data [31:24] |
+| 0x18 | [7:0] | Response Data [23:16] |
+| 0x19 | [7:0] | Response Data [15:8] |
+| 0x1A | [7:0] | Response Data [7:0] |
+| 0x1B | [7]   | External CW Key |
+| 0x1B | [6]   | PTT (TX is on) |
+| 0x1B | [1:0] | ADC clip count |
+| 0x1C | [3:0] | Temperature msb |
+| 0x1D | [7:0] | Temperature lsb |
+| 0x1E | [3:0] | Forward power msb |
+| 0x1F | [7:0] | Forward power lsb |
+| 0x20 | [3:0] | Reverse power msb |
+| 0x21 | [7:0] | Reverse power lsb |
+| 0x22 | [3:0] | Bias current msb |
+| 0x23 | [7:0] | Bias current lsb |
+| 0x24 | [7]   | Under/overflow recovery flag |
+| 0x25 | [6:0] | TX IQ FIFO count most significant bits |
+| 0x26-0x3B | | Reserved |
+
+
+
 
 
