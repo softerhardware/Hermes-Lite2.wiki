@@ -5,10 +5,12 @@ The main program is SparkSDR which I run 3 receivers on 40m/20m/15m that matches
 
 ![SparkSDR with WSJT-X](https://lh3.googleusercontent.com/pw/ACtC-3fM9VbeffLQ9-wLJ8v0Bpq514nw5ESuX0x-oeZGfylIsb3aATYxmbMRt4oDOuxcAhpUHGeM_zMfTDktWG1z00WojCl4mb56XJBlJZ_z-hMDVdVjbOmQkzdQliwoQSKLuD-qHhW_cMjKBDa-HV_Jb5cC=w1858-h1045-no?authuser=0)
 
-To setup SparkSDR pick the transceiver that will be dedicated to WSJT-X.  Set it to USB, and then open up the configuration by pressing the ... button in the bottom right.  Inside pick The VB-Audio cable for both input and output, then enable Rigctl CAT.  When it's enabled remember the port for WSJT-X.  In this example the port 51111.
+To setup SparkSDR pick the transceiver that will be dedicated to WSJT-X.  Set it to DigiU, and then open up the configuration by pressing the ... button in the bottom right.  Inside pick The VB-Audio cable for both input and output, then enable Rigctl CAT.  When it's enabled remember the port for WSJT-X.  In this example the port 51111.
+
+![SparkSDR virtual transceiver DigiU setup](https://lh3.googleusercontent.com/pw/ACtC-3fFaXePMnrx8vE0WDGEr8ChNGCB6mJJk-3dWvta2s2nsP_T74pXgUdSlQbLfSjiSYrYtIssjcwDlfRuZZm7Xg8Yxetm6GDntRD5SrEY84PWUcJIRZIvtyInicm6W7eNvqYjycm2ulLfgR38Z4ThsA_q=w1759-h887-no?authuser=0)
 
 Then setup WSJT-X to use the same port 51111 and VB-Audio cable.
-![SparkSDR virtual transceiver setup](https://lh3.googleusercontent.com/pw/ACtC-3dXf-datciSO86sN70XMQQA7EEq4DfjIVgsv3zi5XR1Cf38Zyi3FsC6x5IlkeIPbJ-04TaPXXy9K2U4FnbPxjpf9f5sTC6KjFiHpj_Da1BIfEMzF2I5wh-yFBoA_tuyIJAHRuwddr0Er0pCzl1Wlc7R=w377-h644-no?authuser=0)
+![SparkSDR virtual transceiver setup](https://lh3.googleusercontent.com/pw/ACtC-3fc8wDR5763sJRxGSuDPPijRfsSHnW4faTPyR4pr0Xg55zjlO46Tgf0DCJUP-WySol8eJSWa5GRr-AzxPzJOn-olkcl0BDzPnKRbTYElthGGP5xsAEExiHZazggxjE1C9ASyuL2BwFgxP1iCBgl3gzR=w359-h773-no?authuser=0)
 
 I find it helpful to use [pskreporter](https://pskreporter.info/) to visualize what is happening on the three different bands.
 
