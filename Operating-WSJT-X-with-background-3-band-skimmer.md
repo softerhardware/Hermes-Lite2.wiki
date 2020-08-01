@@ -9,6 +9,9 @@ To setup SparkSDR pick the transceiver that will be dedicated to WSJT-X.  Set it
 
 ![SparkSDR virtual transceiver DigiU setup](https://lh3.googleusercontent.com/pw/ACtC-3fFaXePMnrx8vE0WDGEr8ChNGCB6mJJk-3dWvta2s2nsP_T74pXgUdSlQbLfSjiSYrYtIssjcwDlfRuZZm7Xg8Yxetm6GDntRD5SrEY84PWUcJIRZIvtyInicm6W7eNvqYjycm2ulLfgR38Z4ThsA_q=w1759-h887-no?authuser=0)
 
+
+![SparkSDR virtual transceiver setup](https://lh3.googleusercontent.com/pw/ACtC-3fc8wDR5763sJRxGSuDPPijRfsSHnW4faTPyR4pr0Xg55zjlO46Tgf0DCJUP-WySol8eJSWa5GRr-AzxPzJOn-olkcl0BDzPnKRbTYElthGGP5xsAEExiHZazggxjE1C9ASyuL2BwFgxP1iCBgl3gzR=w359-h773-no?authuser=0)
+
 Then setup WSJT-X
 * Hamlib NET rigctl
 * IP Adress of the machine where SparkSDR is running
@@ -16,8 +19,6 @@ Then setup WSJT-X
 * VB-Audio cable.
 
 ![WSJT settings](https://user-images.githubusercontent.com/62115413/89099918-22a56600-d3f3-11ea-9aa4-537f8b9cf1d6.jpg)
-
-![SparkSDR virtual transceiver setup](https://lh3.googleusercontent.com/pw/ACtC-3fc8wDR5763sJRxGSuDPPijRfsSHnW4faTPyR4pr0Xg55zjlO46Tgf0DCJUP-WySol8eJSWa5GRr-AzxPzJOn-olkcl0BDzPnKRbTYElthGGP5xsAEExiHZazggxjE1C9ASyuL2BwFgxP1iCBgl3gzR=w359-h773-no?authuser=0)
 
 I find it helpful to use [pskreporter](https://pskreporter.info/) to visualize what is happening on the three different bands.
 
