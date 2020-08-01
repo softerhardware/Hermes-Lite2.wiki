@@ -2,6 +2,8 @@
 ## Hardware
 
  * [N2ADR's Companion Filter Board](http://james.ahlstrom.name/hl2filter)
+ * [DB9MAT's HL2-MRF101](https://github.com/mathisschmieder/HL2-MRF101)
+   * [M5EVT's fork with enhancments](https://github.com/m5evt/HL2-MRF101)
  * [DL9LJ's HL2 with 300W PA](https://github.com/dl9lj/pa)
  * [PA3GSB's Radioberry](https://github.com/pa3gsb/Radioberry-2.x) with tight Raspberry Pi integration
  * [ZL2APV's Diode-Switched Filter Board](https://github.com/radi8/HL_TX-RX_Filters)
@@ -10,7 +12,7 @@
  * [Alex Pressl's HL2 I2C Extender](https://github.com/pressla/I2C-Bus-extender)
  * [Various Efforts at Electrolab in France](https://wiki.electrolab.fr/Projets:Lab:2017:Peripheriques_Angelia)
    * [Alexandrie Filter Board](https://github.com/F6ITU/Alexandrie)
-   * [EER and ET](https://github.com/F6ITU/ET-EER-Project) 
+   * [EER and ET](https://github.com/F6ITU/ET-EER-Project)
 
 ## CW Resources
 
@@ -27,7 +29,8 @@
 ## Test and Measurement
 
  * [IN3OTD's Experiments, Tests and Measurements](http://www.qsl.net/in3otd/ham_radio/Hermes-Lite/Hermes-Lite.html)
- * Also see the [Performance Tests](Performance-Test) page 
+ * Also see the [Performance Tests](Performance-Test) page
+ * [DL1YCF web page](http://dl1ycf.darc.de) with additional Hermes-Lite 2 reports]
 
 
 

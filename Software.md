@@ -49,6 +49,7 @@ For basic operation, the Hermes-Lite 2.0 is compatible with all software support
 ## [PiHPSDR](https://github.com/g0orx/pihpsdr)
 
  * [Hermes-Lite-specific updates](https://github.com/dl1ycf/pihpsdr) by DL1YCF
+ * [DL1YCF web page](http://dl1ycf.darc.de) with additional Hermes-Lite reports
  * Open source
  * Runs on Linux, targets the Raspberry Pi
 
