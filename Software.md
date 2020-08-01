@@ -45,11 +45,13 @@ For basic operation, the Hermes-Lite 2.0 is compatible with all software support
  * Runs on Linux
  * Low-latency CW via MIDI to the host PC
  * Includes PureSignal support
+ * Software and system configuration tips [1](https://groups.google.com/d/msg/hermes-lite/9DF7bcdvdDQ/fyeXLFYABwAJ)[2](https://groups.google.com/d/msg/hermes-lite/9DF7bcdvdDQ/FxqmRm-NAAAJ)
 
 ## [PiHPSDR](https://github.com/g0orx/pihpsdr)
 
  * [Hermes-Lite-specific updates](https://github.com/dl1ycf/pihpsdr) by DL1YCF
  * [DL1YCF web page](http://dl1ycf.darc.de) with additional Hermes-Lite reports
+   * [Full report](docs/dl1ycf_hl2.pdf)
  * Open source
  * Runs on Linux, targets the Raspberry Pi
 
