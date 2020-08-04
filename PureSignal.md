@@ -18,7 +18,7 @@ A very complete document from Christoph DL1YCF is available [here](https://githu
 
 ## Some results from applying Pure Signal
 
-![](pictures/ps/5W with feedback.png)
+![](pictures/ps/5W_with_feedback.png)
 
 ![](pictures/ps/100W HL2 and Linear with feedback.png)
 
