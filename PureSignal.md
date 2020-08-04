@@ -18,15 +18,5 @@ A very complete document from Christoph DL1YCF is available [here](https://githu
 
 ## Some results from applying Pure Signal
 
-![Testing](pictures/rpi/rpi1.jpg)
-
-![](https://raw.githubusercontent.com/wiki/softerhardware/Hermes-Lite2/pictures/ps/5W_with_feedback.png)
-
-![](https://raw.githubusercontent.com/wiki/softerhardware/Hermes-Lite2/pictures/ps/5W_with_feedback.png)
-
-![](pictures/ps/100W HL2 and Linear with feedback.png)
-
-![](pictures/ps/100W HL2 plus Lin - no PS.png)
-
 A barefoot HL2 with pure signal feedback applied from a 30 dB power tap.
 
