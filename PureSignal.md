@@ -18,6 +18,7 @@ A very complete document from Christoph DL1YCF is available [here](https://githu
 
 ## Some results from applying Pure Signal
 
+![Testing](pictures/rpi/rpi1.jpg)
 
 ![](https://raw.githubusercontent.com/wiki/softerhardware/Hermes-Lite2/pictures/ps/5W_with_feedback.png)
 
