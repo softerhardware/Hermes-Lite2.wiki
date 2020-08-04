@@ -21,6 +21,8 @@ A very complete document from Christoph DL1YCF is available [here](https://githu
 
 ![](https://raw.githubusercontent.com/wiki/softerhardware/Hermes-Lite2/pictures/ps/5W_with_feedback.png)
 
+![](pictures/ps/5W_with_feedback.png))
+
 ![](pictures/ps/100W HL2 and Linear with feedback.png)
 
 ![](pictures/ps/100W HL2 plus Lin - no PS.png)
