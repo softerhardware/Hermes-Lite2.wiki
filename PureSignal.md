@@ -20,9 +20,9 @@ A very complete document from Christoph DL1YCF is available [here](https://githu
 
 ![](pictures/ps/5W_with_feedback.png)
 
-![](pictures/ps/100W HL2 and Linear with feedback.png)
+![](pictures/ps/100W_HL2_and_Linear_with_feedback.png)
 
-![](pictures/ps/100W HL2 plus Lin - no PS.png)
+![](pictures/ps/100W_HL2_plus_Lin-no_PS.png)
 
 A barefoot HL2 with pure signal feedback applied from a 30 dB power tap.
 
