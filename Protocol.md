@@ -62,7 +62,7 @@ Please refer to the [original openHPSDR protocol](https://github.com/TAPR/OpenHP
 | 0x14 | [31:0] | If present, RX10 NCO Frequency in Hz |
 | 0x15 | [31:0] | If present, RX11 NCO Frequency in Hz |
 | 0x16 | [31:0] | If present, RX12 NCO Frequency in Hz |
-| 0x17 | [4:0]  | TX buffer latency in ms, default is 10ms |
+| 0x17 | [6:0]  | TX buffer latency in ms, default is 10ms |
 | 0x17 | [12:8] | PTT hang time, default is 4ms |
 | 0x2b | [31:24] | Predistortion subindex |
 | 0x2b | [19:16] | Predistortion |
@@ -280,7 +280,7 @@ Some of the 49 bytes of 0x00 are repurposed to provide software with additional 
 |      |       | 01 wide band data is 16-bit two's complement |
 |      | [5:0] | Board ID: 5, 3 or 2 for build |
 | 0x15 | [7:0] | Gateware Minor Version/Patch |
-| 0x16 | [5:0] | Response Address |
+| 0x16 | [5:0] | Reserved |
 | 0x17 | [7:0] | Response Data [31:24] |
 | 0x18 | [7:0] | Response Data [23:16] |
 | 0x19 | [7:0] | Response Data [15:8] |
@@ -297,7 +297,7 @@ Some of the 49 bytes of 0x00 are repurposed to provide software with additional 
 | 0x22 | [3:0] | Bias current msb |
 | 0x23 | [7:0] | Bias current lsb |
 | 0x24 | [7]   | Under/overflow recovery flag |
-| 0x25 | [6:0] | TX IQ FIFO count most significant bits |
+| 0x24 | [6:0] | TX IQ FIFO count most significant bits |
 | 0x26-0x3B | | Reserved |
 
 
