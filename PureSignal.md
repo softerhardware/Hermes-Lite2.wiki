@@ -18,6 +18,11 @@ A very complete document from Christoph DL1YCF is available [here](https://githu
 
 ## Some results from applying Pure Signal
 
-![5W with feedback](https://user-images.githubusercontent.com/860806/89115737-c1a78c00-d4df-11ea-9dcc-4a41fbb669f3.png)
+![](pictures/ps/5W with feedback.png)
+
+![](pictures/ps/100W HL2 and Linear with feedback.png)
+
+![](pictures/ps/100W HL2 plus Lin - no PS.png)
 
 A barefoot HL2 with pure signal feedback applied from a 30 dB power tap.
+
