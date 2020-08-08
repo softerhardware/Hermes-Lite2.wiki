@@ -38,9 +38,9 @@ Interestingly the tap does introduce some return loss although it is not signifi
 
 ## Some results from applying Pure Signal
 
- ![](pictures/ps/5W_with_feedback.png)
+![](pictures/ps/5W_No_feedback_applied_1.png) ![](pictures/ps/5W_with_feedback.png)
 
-A barefoot HL2 with pure signal feedback applied from a 36 dB power tap. Note that the TX ATT is set automatically to 22.
+A barefoot HL2 with pure signal feedback applied from a 36 dB power tap. On the left pure signal is disconnected but there is sufficient feedthrough from the changeover relay leakage and strays to get sufficient signal to activate the pure signal. On the right hand picture the signal has improved very little but note that the TX ATT is has been set automatically from 17 to 22 due to the extra input signal from the power tap.
 
 ![](pictures/ps/100W_HL2_plus_Lin-no_PS.png) ![](pictures/ps/100W_HL2_and_Linear_with_feedback.png)
 
