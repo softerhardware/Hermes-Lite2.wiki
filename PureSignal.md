@@ -7,6 +7,7 @@ This under construction page captures how to setup and use Pure Signal with a He
 A very complete document from Christoph DL1YCF is available [here](https://github.com/softerhardware/Hermes-Lite2/wiki/docs/dl1ycf_hl2.pdf) and should be read in conjunction with the information in this wiki.
 
 ## Collecting a reference signal
+Assuming a fairly standard 100 Watt Linear amplifier, it is necessary to feed some of the output signal back into the Hermes-Lite so it can sample it to calculate the adjustment to the transmitted signal for the pure signal correction. 
 
 ## Building a power tap
 A simple way of getting a sample of the output signal which is reasonably constant over the frequency range is to build a power tap utilizing one section of a Stockton Bridge. It is easily constructed in an evening and cheap. It is simply a toroid with 30 or so turns threaded over a piece of coax. A very full treatment of directional couplers is given by [Jeff Anderson K6JCA](http://k6jca.blogspot.com/2015/01/building-hf-directional-coupler.html) and there is a lot more information on his site in his directional coupler series.
