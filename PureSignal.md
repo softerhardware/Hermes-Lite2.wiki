@@ -34,6 +34,16 @@ Interestingly the tap does introduce some return loss although it is not signifi
 
 ## Setting up piHPSDR for Pure Signal
 
+In piHPSDR simply choose Menu/PS and you will be presented with the following screen
+
+![](pictures/ps/PS_Menu.png)
+
+On the upper left, check the "Enable PS" and "Auto Attenuate" check boxes and turn "MON button" on (Button text goes red).
+On "PS Feedback ANT" there is a choice of Internal, EXT1 or ByPass. These are chosen on the basis of the amount of feedback from the transmitter and will vary with the level from the power tap used. In the example used here the level presented to the Rx for pure signal monitoring is about +8 dBm from a 100 watt signal so the High attenuation input is selected by choosing EXT1. If you are running the HL2 barefoot you probably will need the Internal checkbox to get enough signal. Try to get the TX ATT reading to be in the range of 10 to 20 but it will work beyond these values. At TX ATT value 33 you will be Rx clipping and PS will be distorted.
+PS is turned off by clicking the "OFF Button" and you will note that the "feedback", "cor.cnt" etc. stztus boxes freeze. It is turned back on again by clicking the "Restart Button"
+In MON mode, you are observing the actual output of your transmitter which Christoph DL1YCF has checked against a spectrum analyser and finds good agreement. With MON off you are observing the correcting signal and if you turn off PS it will disappear.
+Again I urge you to read the document referenced at the beginning of this wiki and also visit [his web page](http://dl1ycf.darc.de/hl2.htm) where he has tabulated a lot of experimental beyond the scope of this wiki. Christoph wrote the PS routines and developed the piHPSDR algorithms so his information is 100% relevant.
+
 ## Expected levels and operating procedure
 
 ## Some results from applying Pure Signal
@@ -44,5 +54,5 @@ A barefoot HL2 with pure signal feedback applied from a 36 dB power tap. On the 
 
 ![](pictures/ps/100W_HL2_plus_Lin-no_PS.png) ![](pictures/ps/100W_HL2_and_Linear_with_feedback.png)
 
-Here the signal is compared with and without PS applied. Due to the extra 95 watts applied from the 5 Watt barefoot HL2 the TX ATTN has adjusted to 31 to keep the signal in the required range for the HL2 monitoring receiver. The unwanted products have dropped from -35 dBc to -46 dBc with the application of pure signal, an improvement of 11 dB. Not bad for $10 worth of parts and an evening's fun.
+Here the signal is compared with and without PS applied. Due to the extra 95 watts above the 5 Watt barefoot HL2 (100 W out) it was necessary to use the EXT1 levels to avoid Rx clipping and the TX ATTN has adjusted to 16 to keep the signal in the required range for the HL2 monitoring receiver. The unwanted products have dropped from -30 dBc to -45 dBc with the application of pure signal, an improvement of 15 dB. Not bad for $10 worth of parts and an evening's fun.
 
