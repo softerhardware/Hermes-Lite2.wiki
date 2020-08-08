@@ -48,7 +48,7 @@ PS is turned off by clicking the "OFF" button and you will note that the "feedba
 
 In MON mode, you are observing the actual output of your transmitter which Christoph DL1YCF has checked against a spectrum analyser and finds good agreement. With MON off you are observing the correcting signal and if you turn off PS it will disappear.
 
-Again I urge you to read the document referenced at the beginning of this wiki and also visit [his web page](http://dl1ycf.darc.de/hl2.htm) where he has tabulated a lot of experimental beyond the scope of this wiki. Christoph wrote the PS routines and developed the piHPSDR algorithms so his information is 100% relevant.
+Again I urge you to read the document referenced at the beginning of this wiki and also visit [his web page](http://dl1ycf.darc.de/hl2.htm) where he has tabulated a lot of experimental data beyond the scope of this wiki. Christoph wrote the PS routines and developed the piHPSDR algorithms so his information is 100% relevant.
 
 ## Expected levels and operating procedure
 
