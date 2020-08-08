@@ -17,7 +17,7 @@ Most HF ferites are suitable for the toroid and as it handles little power anyth
 
 The tap is terminated in a 50 ohm resistor earthed at the BNC socket and a short length of RG174 runs to an sma connector on the end of the box. VNA sweeps of the tap performance are shown below
 
-![S21 sweep](pictures/ps/S21.png)    ![S11 sweep](pictures/ps/S11.png)
+![S21 sweep](pictures/ps/S21.png)        ![S11 sweep](pictures/ps/S11.png)
 
 The values obtained from the coupler are:
 |              |  1 MHz  | 30 MHz  | 60 MHz |
