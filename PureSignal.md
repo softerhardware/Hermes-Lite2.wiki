@@ -19,6 +19,12 @@ The tap is terminated in a 50 ohm resistor earthed at the BNC socket and a short
 
 ![S21 sweep](pictures/ps/S21.png) ![S11 sweep](pictures/ps/S11.png)
 
+The values obtained from the coupler are:
+            1 MHz,  30 MHz, 60 MHz
+S21 gain    -36.182 -36.516 -36.923
+S11 Ret Loss 46.078  25.381  20.981
+
+Interestingly the tap does introduce some return loss although it is not significant and the S21 loss varies only 0.33 dB over the range of 3 to 30 MHz.
 ## Connecting the power tap to your HL2
 
 ## Setting up piHPSDR for Pure Signal
