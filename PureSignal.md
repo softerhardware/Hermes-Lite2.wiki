@@ -42,3 +42,5 @@ Interestingly the tap does introduce some return loss although it is not signifi
 
 A barefoot HL2 with pure signal feedback applied from a 30 dB power tap.
 
+![](pictures/ps/100W_HL2_plus_Lin-no_PS.png) ![](pictures/ps/100W_HL2_plus_Lin-no_PS.png)
+
