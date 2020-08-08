@@ -25,7 +25,8 @@ The values obtained from the coupler are:
 | S21 gain     | -36.182 | -36.516 |-36.923 |
 | S11 Ret Loss |  46.078 |  25.381 | 20.981 |
 
-Interestingly the tap does introduce some return loss although it is not significant and the S21 loss varies only 0.33 dB over the range of 3 to 30 MHz.
+Interestingly the tap does introduce some return loss although it is not significant and the S21 coupling loss of around 36 dB varies only 0.33 dB over the range of 3 to 30 MHz.
+
 ## Connecting the power tap to your HL2
 
 ## Setting up piHPSDR for Pure Signal
