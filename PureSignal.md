@@ -19,6 +19,8 @@ The tap is terminated in a 50 ohm resistor earthed at the BNC socket and a short
 
 ![S21 sweep](pictures/ps/S21.png)        ![S11 sweep](pictures/ps/S11.png)
 
+The bronze trace is with the RF applied from port 1 to the cable side of the coupler and the BNC connector terminated on 50 ohms while the blue trace is with the connections reversed. In both cases port 2 of the VNA connects to the sma connector.
+
 The values obtained from the coupler are:
 |              |  1 MHz  | 30 MHz  | 60 MHz |
 | -------------| ------- | ------- | ------ |
