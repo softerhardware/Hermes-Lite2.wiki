@@ -9,6 +9,15 @@ A very complete document from Christoph DL1YCF is available [here](https://githu
 ## Collecting a reference signal
 
 ## Building a power tap
+A simple way of getting a sample of the output signal which is reasonably constant over the frequency range is to build a power tap utilizing one section of a Stockton Bridge. It is easily constructed in an evening and cheap. It is simply a toroid with 30 or so turns threaded over a piece of coax. A very full treatment of directional couplers is given by [Jeff Anderson K6JCA](http://k6jca.blogspot.com/2015/01/building-hf-directional-coupler.html) and there is a lot more information on his site in his directional coupler series.
+
+Most HF ferites are suitable for the toroid and as it handles little power anything that will fit over the coax and hold the turns will do. I used an 18 mm L8 toroid from Jaycar but an FT50-43 would have done just as well. I wound on 30 turns and made a box from paxolin PCB board. I stripped the covering off the braid and soldered it directly onto the box and terminated the other side in a BNC socket as shown below
+
+![The Power Tap mounted in its box](pictures/ps/PS_Tap1a.jpg)
+
+The tap is terminated in a 50 ohm resistor earthed at the BNC socket and a short length of RG174 runs to an sma connector on the end of the box. VNA sweeps of the tap performance are shown below
+
+![S21 sweep](pictures/ps/S21.jpg) ![S11 sweep](pictures/ps/S11.jpg)
 
 ## Connecting the power tap to your HL2
 
