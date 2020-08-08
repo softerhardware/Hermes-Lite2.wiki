@@ -40,7 +40,7 @@ Interestingly the tap does introduce some return loss although it is not signifi
 
  ![](pictures/ps/5W_with_feedback.png)
 
-A barefoot HL2 with pure signal feedback applied from a 30 dB power tap. Note that the TX ATT is set automatically to 22.
+A barefoot HL2 with pure signal feedback applied from a 36 dB power tap. Note that the TX ATT is set automatically to 22.
 
 ![](pictures/ps/100W_HL2_plus_Lin-no_PS.png) ![](pictures/ps/100W_HL2_and_Linear_with_feedback.png)
 
