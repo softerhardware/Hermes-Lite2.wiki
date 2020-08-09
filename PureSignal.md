@@ -32,6 +32,8 @@ Interestingly the tap does introduce some return loss although it is not signifi
 
 ## Connecting the power tap to your HL2
 
+Under Construction
+
 ## Setting up piHPSDR for Pure Signal
 
 In piHPSDR simply choose Menu/PS and you will be presented with the following screen
@@ -52,6 +54,8 @@ Again I urge you to read the document referenced at the beginning of this wiki a
 
 ## Expected levels and operating procedure
 
+Under Construction
+
 ## Some results from applying Pure Signal
 
 ![](pictures/ps/5W_No_feedback_applied_1.png) ![](pictures/ps/5W_with_feedback.png)
@@ -60,5 +64,5 @@ A barefoot HL2 with pure signal feedback applied from a 36 dB power tap. On the 
 
 ![](pictures/ps/100W_HL2_plus_Lin-no_PS.png) ![](pictures/ps/100W_HL2_and_Linear_with_feedback.png)
 
-Here the signal is compared with and without PS applied. Due to the extra 95 watts above the 5 Watt barefoot HL2 (100 W out) it was necessary to use the EXT1 levels to avoid Rx clipping and the TX ATTN has adjusted to 16 to keep the signal in the required range for the HL2 monitoring receiver. The unwanted products have dropped from -30 dBc to -45 dBc with the application of pure signal, an improvement of 15 dB. Not bad for $10 worth of parts and an evening's fun.
+Here the signal is compared with and without PS applied. Due to the extra 95 watts above the 5 Watt barefoot HL2 (100 W out) it was necessary to use the EXT1 levels to avoid Rx clipping and the TX ATT has adjusted to 16 to keep the signal in the required range for the HL2 monitoring receiver. The unwanted products have dropped from -30 dBc to -45 dBc with the application of pure signal, an improvement of 15 dB. Not bad for $10 worth of parts and an evening's fun.
 
