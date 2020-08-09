@@ -42,7 +42,7 @@ On the upper left, check the "Enable PS" and "Auto Attenuate" check boxes and tu
 
 On "PS Feedback ANT" there is a choice of Internal, EXT1 or ByPass (EXT1 and ByPass appear to be the same currently). These are chosen on the basis of the amount of feedback from the transmitter and will vary with the level from the power tap used. In the example used here the level presented to the Rx for pure signal monitoring is about +8 dBm from a 100 watt signal so the High attenuation input is selected by choosing EXT1. If you are running the HL2 barefoot you probably will need the Internal checkbox to get enough signal.
 
-Try to get the TX ATT reading to be in the range of 10 to 20 but it will work beyond these values. At TX ATT value 33 you will be Rx clipping and PS will be distorted.
+Try to get the TX ATT reading to be in the range of 10 to 20 but it will work beyond these values. At TX ATT value 33 you will be Rx clipping and PS will be distorted. If your TX ATT reading is over 25 I suggest that you add some more attenuation to your Power Tap feedback path.
 
 PS is turned off by clicking the "OFF" button and you will note that the "feedback", "cor.cnt" etc. status boxes freeze. It is turned back on again by clicking the "Restart" button.
 
