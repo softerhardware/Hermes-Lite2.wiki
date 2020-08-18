@@ -10,6 +10,7 @@
  * [EA4GPZ's Hardrock-50 Amp Setup](http://destevez.net/2018/01/interfacing-the-hardrock-50-hf-amplifier-to-the-hermes-lite-2)
  * [Alex Pressl's HL2 Breadboard](https://github.com/pressla/HL2_Extension_Jumper)
  * [Alex Pressl's HL2 I2C Extender](https://github.com/pressla/I2C-Bus-extender)
+ * [5B4AMO's HL2 to EB300/EB500 Interface](https://easyeda.com/martyn.osborn/eb103_interface)
  * [Various Efforts at Electrolab in France](https://wiki.electrolab.fr/Projets:Lab:2017:Peripheriques_Angelia)
    * [Alexandrie Filter Board](https://github.com/F6ITU/Alexandrie)
    * [EER and ET](https://github.com/F6ITU/ET-EER-Project)
