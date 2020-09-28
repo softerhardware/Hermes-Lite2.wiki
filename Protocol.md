@@ -62,14 +62,32 @@ Please refer to the [original openHPSDR protocol](https://github.com/TAPR/OpenHP
 | 0x14 | [31:0] | If present, RX10 NCO Frequency in Hz |
 | 0x15 | [31:0] | If present, RX11 NCO Frequency in Hz |
 | 0x16 | [31:0] | If present, RX12 NCO Frequency in Hz |
-| 0x17 | [6:0]  | TX buffer latency in ms, default is 10ms |
 | 0x17 | [12:8] | PTT hang time, default is 4ms |
+| 0x17 | [6:0]  | TX buffer latency in ms, default is 10ms |
 | 0x2b | [31:24] | Predistortion subindex |
 | 0x2b | [19:16] | Predistortion |
-| 0x39 | [0] | Reset clock generator to align outputs |
-| 0x39 | [24] | Reset all NCOs, sync link must be connected and on |
-| 0x39 | [25] | Reset all receive buffers and DSP, sync link must be connected and on |
-| 0x39 | [31] | Enable sync link |
+| 0x39 | [23]    | Enable update of locked receivers |
+| 0x39 | [21]    | Lock RX12 to RX 11 |
+| 0x39 | [20]    | Lock RX10 to RX 9 |
+| 0x39 | [19]    | Lock RX8  to RX7 |
+| 0x39 | [18]    | Lock RX6  to RX5 |
+| 0x39 | [17]    | Lock RX4  to RX3 |
+| 0x39 | [16]    | Lock RX2  to RX1 |
+| 0x39 | [11:8]  | Master Commands |
+|      |         | 0x0 No command
+|      |         | 0x8 Disable Master |
+|      |         | 0x9 Enable Master |
+| 0x39 | [7:4]   | Synchronization Commands |
+|      |         | 0x0 No command
+|      |         | 0x8 Reset all filter pipelines |
+|      |         | 0x9 Reset and align all NCOs |
+| 0x39 | [3:0]   | Clock Generator Commands |
+|      |         | 0x0 No command
+|      |         | 0x8 Synchronize clock outputs |
+|      |         | 0xA Disable CL2 clock output |
+|      |         | 0xB Enable CL2 clock output |
+|      |         | 0xC Disable CL1 clock input |
+|      |         | 0XD Enable CL1 clock input |
 | 0x3a | [0] | Reset HL2 on disconnect |
 | 0x3b | [31:24] | AD9866 SPI cookie, must be 0x06 to write |
 | 0x3b | [20:16] | AD9866 SPI address |
