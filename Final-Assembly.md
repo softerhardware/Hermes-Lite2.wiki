@@ -57,6 +57,9 @@ Finally, apply a thin layer of thermal grease/paste/compound between the Hermes-
 
 [![internal_kit](pictures/internal_kit.jpg)](pictures/internal_kit.jpg)
 
+## Heat Shim
+
+Newer enclosure kits from Makerfabs also inlude a small aluminum heat shim for improved heat dissipation. Please see [this post with a picture](https://groups.google.com/d/msg/hermes-lite/ePG9rzab3BM/zbiPYw2ACAAJ) and [this post with attached documents](https://groups.google.com/d/msg/hermes-lite/3WUkvbyEECM/vkalOQyxCAAJ) for more details.
 
 ## Attach End Plates
 
