@@ -98,6 +98,8 @@ Besides synchronizing clocks, all delay elements in the gateware receive path as
 
 Two HL2s must be linked as shown below. Note that on one HL2 the red wire of the 6-pin ribbon cable is on the right and the other HL2 has it on the left. The red wire must be on opposite sides for each HL2.
 
+One HL2 is designated as the master and must have an ethernet connection. The master HL2 sends a clock signal to the secondary HL2. This requires a 50Ohm SMA short coax connection from CL2 on the master to CL1 on the secondary HL2. The secondary HL2 may or may not be connected to ethernet.
+
 [![hl2link](pictures/hl2link.jpg)](pictures/hl2link.jpg)
 
 ## Synchronization Process

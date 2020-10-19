@@ -4,6 +4,13 @@ The Hermes-Lite2 will use Board_ID 0x06.
 
 ## Data from PC to Hermes-Lite2
 
+## Discovery Packet
+
+The Hermes-Lite2 makes the following changes to the discovery packet. For the run stop commands,
+    <0xEFFE><0x02><Command>< 60 bytes of 0x00>
+    <0xEFFE><0x04><Command>< 60 bytes of 0x00>
+The HL2 responds to bit[0], radio run/stop, and bit[1] wideband run/stop, as in protocol 1. The HL2 also uses bit[1] to disable the internal watchdog timer. The watchdog timer requires that the host computer send regular commands to keep the HL2 running. This ensures that the HL2 doesn't continue sending data if the host computer program crashes. Setting bit[7] disables this feature. It is useful for some receive-only programs such as CW skimmer.
+
 ### Interpretation of Original Protocol Command & Control
 
 | Command & Control | Bits | Description |
@@ -66,6 +73,9 @@ Please refer to the [original openHPSDR protocol](https://github.com/TAPR/OpenHP
 | 0x17 | [6:0]  | TX buffer latency in ms, default is 10ms |
 | 0x2b | [31:24] | Predistortion subindex |
 | 0x2b | [19:16] | Predistortion |
+| 0x39 | [27:24] | Misc Commands |
+|      |         | 0x0 No command |
+|      |         | 0x9 Disable watchdog timer |
 | 0x39 | [23]    | Enable update of locked receivers |
 | 0x39 | [21]    | Lock RX12 to RX 11 |
 | 0x39 | [20]    | Lock RX10 to RX 9 |
@@ -74,7 +84,7 @@ Please refer to the [original openHPSDR protocol](https://github.com/TAPR/OpenHP
 | 0x39 | [17]    | Lock RX4  to RX3 |
 | 0x39 | [16]    | Lock RX2  to RX1 |
 | 0x39 | [11:8]  | Master Commands |
-|      |         | 0x0 No command
+|      |         | 0x0 No command |
 |      |         | 0x8 Disable Master |
 |      |         | 0x9 Enable Master |
 | 0x39 | [7:4]   | Synchronization Commands |
