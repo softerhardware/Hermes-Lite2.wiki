@@ -5,7 +5,7 @@ Do not be concerned if a release name includes the word beta. The Hermes-Lite 2.
 
 ## Group Buys
 
-From time to time, group buys are organized. To express interest in a future group buy and add your name to the list, please send mail to hermeslite at gmail.coim. Also, check or post to the [Hermes-Lite Google Group](https://groups.google.com/forum/#!forum/hermes-lite).
+From time to time, group buys are organized. To express interest in a future group buy and add your name to the list, please send mail to hermeslite at gmail.com. Also, check or post to the [Hermes-Lite Google Group](https://groups.google.com/forum/#!forum/hermes-lite).
 
 Group buys are typically for at least 25 units. Recent group buys have had most of the Hermes-Lite 2.0 assembled and include an option to add on the N2ADR companion filter board. This is not a boxed unit and you are still expected to do a little through hole soldering and final assembly with a separate enclosure. 
 
