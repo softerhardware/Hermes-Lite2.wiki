@@ -37,4 +37,11 @@ The ring and tip status are sent to the PC so that your SDR software can react t
 
 ## Where are all specifications?
 
-There are some performance numbers on the [Performance Tests](Performance-Tests) wiki page. The Hermes-Lite 2.0 project is more about making the best use of the inexpensive commodity AD9866 part, rather than meeting various peformance targets. As such, performance numbers are largely set by the AD9866 part which is well documented in the [datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/AD9866.pdf). In general, the Hermes-Lite 2.0 provides good performance for its price range.
+There are some performance numbers on the [Performance Tests](Performance-Tests) wiki page. The Hermes-Lite 2.0 project is more about making the best use of the inexpensive commodity AD9866 part, rather than meeting various performance targets. As such, performance numbers are largely set by the AD9866 part which is well documented in the [datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/AD9866.pdf). In general, the Hermes-Lite 2.0 provides good performance for its price range.
+
+
+## I am experiencing problems using a WiFi connection. Any tips?
+
+Some users may find that their WiFi connection causes problems with either; their SDR software reporting errors or the sound of relays clicking at a fast rate. This could be one of many problems, but a poor WiFi connection is a likely reason. If possible, use a wired connection to the Hermes-Lite to understand if the problem is related to WiFi connection. Next, try increasing the size of the TX IQ buffers in the Hermes-Lite. This can be done using the Hermes-Lite [python module](https://github.com/softerhardware/Hermes-Lite2/blob/master/software/hermeslite/hermeslite.py). If problems are still experienced, there is [experimental gateware](https://github.com/softerhardware/Hermes-Lite2/tree/master/gateware/bitfiles/testing/20200803_72p3) that expands the size of the buffer even further.
+
+User experience has shown that using 5 GHz WiFi can [improve]( https://groups.google.com/d/msg/hermes-lite/4Iagw7nhLpY/GZd4PEgdCAAJ) the quality of service. [Others](https://groups.google.com/d/msg/hermes-lite/Q2A2H6eDSXQ/zapx5GeUAgAJ) have not been so successful. Problems are likely to be a complex mix of WiFi environment, network traffic and WiFi hardware. Searching the [forum](https://groups.google.com/forum/#!forum/hermes-lite) may provide some clues if others have experienced problems and have a solution.
