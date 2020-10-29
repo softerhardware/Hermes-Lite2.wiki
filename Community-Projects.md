@@ -5,7 +5,6 @@
    * [Production Release](https://github.com/softerhardware/Hermes-Lite2/tree/master/hardware/companions/releases/n2adr_e5b9)
    * [KiCAD Design Files](https://github.com/softerhardware/Hermes-Lite2/tree/master/hardware/companions/n2adr)
  * [DB9MAT's HL2-MRF101](https://github.com/mathisschmieder/HL2-MRF101)
-   * [M5EVT's fork with enhancements](https://github.com/m5evt/HL2-MRF101)
  * [DL9LJ's HL2 with 300W PA](https://github.com/dl9lj/pa)
  * [PA3GSB's Radioberry](https://github.com/pa3gsb/Radioberry-2.x) with tight Raspberry Pi integration
  * [ZL2APV's Diode-Switched Filter Board](https://github.com/radi8/HL_TX-RX_Filters)
