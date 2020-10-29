@@ -16,6 +16,7 @@
  * [Various Efforts at Electrolab in France](https://wiki.electrolab.fr/Projets:Lab:2017:Peripheriques_Angelia)
    * [Alexandrie Filter Board](https://github.com/F6ITU/Alexandrie)
    * [EER and ET](https://github.com/F6ITU/ET-EER-Project)
+ * [N6QW's blog](http://n6qw.blogspot.com/) with Hermes-Lite review and enhancements
 
 ## CW Resources
 
@@ -33,7 +34,7 @@
 
  * [IN3OTD's Experiments, Tests and Measurements](http://www.qsl.net/in3otd/ham_radio/Hermes-Lite/Hermes-Lite.html)
  * Also see the [Performance Tests](Performance-Test) page
- * [DL1YCF web page](http://dl1ycf.darc.de) with additional Hermes-Lite 2 reports]
+ * [DL1YCF web page](http://dl1ycf.darc.de) with additional Hermes-Lite 2 reports
 
 
 
