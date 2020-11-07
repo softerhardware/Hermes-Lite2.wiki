@@ -12,7 +12,7 @@ DB1, near LEDs.  Schematic page 6, A2:
 |  1 | 2.5V IO | TX Envelope PWM | GW |
 |  2 | 2.5V IO | RXD UART | GW |
 |  3 | 2.5V IO | TXD UART | GW |
-|  4 | 2.5V IO | FAN or Band Volts PWM  | GW |
+|  4 | 2.5V IO | FAN or BAND VOLTS PWM  | GW |
 |  5 | 2.5V IO | ATU ACK  | GW |
 |  6 | 2.5V IO | ATU RQST | GW |
 |  7 |  - | VLDS | |
