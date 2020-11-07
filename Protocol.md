@@ -35,6 +35,7 @@ Please refer to the [original openHPSDR protocol](https://github.com/TAPR/OpenHP
 | 0x00 | [25:24] | Speed (00=48kHz, 01=96kHz, 10=192kHz, 11=384kHz) |
 | 0x00 | [23:17] | Open Collector Outputs on Penelope or Hermes |
 | 0x00 | [13] | Control MCP23008 GP7 (I2C device on N2ADR filter board) (0=TX antenna, 1=RX antenna) |
+| 0x00 | [11] | Fan or Band Volts PWM (0=Fan, 1=Band Volts) |
 | 0x00 | [12] | FPGA-generated power supply switching clock (0=on, 1=off) |
 | 0x00 | [10] | VNA fixed RX Gain (0=-6dB, 1=+6dB) |
 | 0x00 | [6:3] | Number of Receivers (0000=1 to max 1011=12) |
