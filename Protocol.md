@@ -9,7 +9,7 @@ The Hermes-Lite2 will use Board_ID 0x06.
 The Hermes-Lite2 makes the following changes to the discovery packet. For the run stop commands,
     <0xEFFE><0x02><Command>< 60 bytes of 0x00>
     <0xEFFE><0x04><Command>< 60 bytes of 0x00>
-The HL2 responds to bit[0], radio run/stop, and bit[1] wideband run/stop, as in protocol 1. The HL2 also uses bit[1] to disable the internal watchdog timer. The watchdog timer requires that the host computer send regular commands to keep the HL2 running. This ensures that the HL2 doesn't continue sending data if the host computer program crashes. Setting bit[7] disables this feature. It is useful for some receive-only programs such as CW skimmer.
+The HL2 responds to bit[0], radio run/stop, and bit[1] wideband run/stop, as in protocol 1. The HL2 also uses bit[7] to disable the internal watchdog timer. The watchdog timer requires that the host computer send regular commands to keep the HL2 running. This ensures that the HL2 doesn't continue sending data if the host computer program crashes. Setting bit[7] disables this feature. It is useful for some receive-only programs such as CW skimmer.
 
 ### Interpretation of Original Protocol Command & Control
 
