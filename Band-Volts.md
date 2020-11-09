@@ -2,7 +2,7 @@ The Fan PWM output of the Hermes-Lite can be re-purposed to provide a DC voltage
 
 ![](pictures/BVCircuit.jpg) 
 
-Two additional resistors have been added to the circuit and C4 has been increased in value. The original circuit layout has been utilised but one output pad needs to be cut.
+Two additional resistors have been added to the circuit and C4 has been increased in value. The original circuit layout has been utilised but one output pad needs to be cut. This can be done with a sharp blade carefully scraped across the track.
 
 ![](pictures/BVCutTrack.jpg)
 
@@ -13,3 +13,10 @@ The position of C4 has moved and its original pads are now used for R18. R19 str
 The pick-up point for the Band Volts PWM is on Pin 4 of DB1 and Pin 20 supplies the 3v3 which is connected to VSUP on the end plate.
 
 ![](pictures/BVConnect.jpg)
+
+The output voltage for a particular band is given in the the following table:
+
+|  Band   | Level(mV) |  Band  |
+| 1.8 MHz |    230    |        |
+| 3.8 MHz |    460    |        |
+| 5.0 MHz |    690    |        |
