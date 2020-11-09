@@ -47,6 +47,7 @@ DB1, near LEDs.  Schematic page 6, A2:
 ## IO Boards
 
 * [40mm End Plate](https://github.com/softerhardware/Hermes-Lite2/tree/master/hardware/enclosure/endcaps/kf7o/hl2_40b) with notes for 40mm and 55mm
+  * [Band Volts] (https://github.com/softerhardware/Hermes-Lite2/wiki/Band-Volts)
 * [55mm End Plate](https://github.com/softerhardware/Hermes-Lite2/tree/master/hardware/enclosure/endcaps/kf7o/hl2_55b) use notes from above
 * [DB-9 Level Shifter Board](https://github.com/softerhardware/Hermes-Lite2/tree/master/hardware/companions/db9)
   * [HR50 Interface Notes](docs/HL2HR50.pdf)
