@@ -2,6 +2,10 @@ The Fan PWM output of the Hermes-Lite can be re-purposed to provide a DC voltage
 
 ![](pictures/BVCircuit.jpg) 
 
-Two additional resistors have been added to the circuit and C4 has been increased in value. The orginal circuit layout has been utilised but one output pad need to be cut in half.
+Two additional resistors have been added to the circuit and C4 has been increased in value. The original circuit layout has been utilised but one output pad needs to be cut.
 
 ![](pictures/BVCutTrack.jpg)
+
+The position of C4 has moved and its original pads are now used for R18. R19 straddles the new cut track and C4 is placed across the output pads, after R19.
+
+![](pictures/BVBackPlane.jpg)
