@@ -16,7 +16,10 @@ The pick-up point for the Band Volts PWM is on Pin 4 of DB1 and Pin 20 supplies 
 
 The output voltage for a particular band is given in the the following table:
 
-|  Band   | Level(mV) |  Band  |
-| 1.8 MHz |    230    |        |
-| 3.8 MHz |    460    |        |
-| 5.0 MHz |    690    |        |
+|  Band   | Level(mV) | 
+|---------|-----------|
+| 1.8 MHz |    230    |
+| 3.8 MHz |    460    |
+| 5.0 MHz |    690    |
+
+
