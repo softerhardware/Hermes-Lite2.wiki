@@ -15,7 +15,7 @@ Two additional resistors have been added to the circuit and C4 has been increase
 | R1 | 1 | [10K 0805](https://www.digikey.com/product-detail/en/yageo/RC0805FR-0710KL/311-10.0KCRCT-ND/730482) |
 | R18 | 1 | [1K 0805](https://www.digikey.com/product-detail/en/yageo/RC0805FR-071KL/311-1.00KCRCT-ND/730391) |
 | R19 | 1 | [5k1 0805](https://www.digikey.com/en/products/detail/yageo/RC0805FR-075K1L/311-5.10KCRCT-ND/727988) |
-| R20 | 1 | [511 0805](https://www.digikey.com/product-detail/en/yageo/RC0805FR-07511RL/311-511CRCT-ND/731048) |
+| R20 | 1 | [511 0805](https://www.digikey.com/en/products/detail/yageo/RC0805FR-07511RL/728018) |
 | C2 | 1 | [0.1uF 0805](https://www.digikey.com/product-detail/en/kemet/C0805C104Z5VACTU/399-1177-1-ND/411452) |
 | C4 | 1 | [10uF 1206](https://www.digikey.com/en/products/detail/kemet/T491A106M016AT/818548) |
 | C5 | 1 | [0.01uF 0805](https://www.digikey.com/product-detail/en/kemet/C0805C104Z5VACTU/399-1177-1-ND/411452) 
