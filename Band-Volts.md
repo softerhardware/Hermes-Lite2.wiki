@@ -1,18 +1,44 @@
 The Fan PWM output of the Hermes-Lite can be re-purposed to provide a DC voltage which represents the current transmission band. The output circuitry of the Fan PWM has also been re-purposed to provide a filtered DC voltage. 
 
+# Circuit
+
 ![](pictures/BVCircuit.jpg) 
 
-Two additional resistors have been added to the circuit and C4 has been increased in value. The original circuit layout has been utilised but one output pad needs to be cut. This can be done with a sharp blade carefully scraped across the track.
+Two additional resistors have been added to the circuit and C4 has been increased in value. 
+
+# BOM
+
+| Reference | Quantity | Component |
+| --------- | -------- | --------- |
+| Q1 | 1 | [DTC144E](https://www.digikey.com/products/en?keywords=ddtc144tuadict-nd) |
+| Q2 | 1 | [IRLM6402](https://www.digikey.com/products/en?keywords=irlml6402pbfct-nd) |
+| R1 | 1 | [10K 0805](https://www.digikey.com/product-detail/en/yageo/RC0805FR-0710KL/311-10.0KCRCT-ND/730482) |
+| R18 | 1 | [1K 0805](https://www.digikey.com/product-detail/en/yageo/RC0805FR-071KL/311-1.00KCRCT-ND/730391) |
+| R19 | 1 | [5k1 0805](https://www.digikey.com/en/products/detail/yageo/RC0805FR-075K1L/311-5.10KCRCT-ND/727988) |
+| R20 | 1 | [511 0805](https://www.digikey.com/en/products/detail/yageo/RC0805FR-07511RL/728018) |
+| C2 | 1 | [0.1uF 0805](https://www.digikey.com/product-detail/en/kemet/C0805C104Z5VACTU/399-1177-1-ND/411452) |
+| C4 | 1 | [10uF 1206](https://www.digikey.com/en/products/detail/kemet/T491A106M016AT/818548) |
+| C5 | 1 | [0.01uF 0805](https://www.digikey.com/en/products/detail/kemet/C0805F103M5RACAUTO/10232836) 
+
+# Track Mod
+
+The original circuit layout has been utilised but one output pad needs to be cut. This can be done with a sharp blade carefully scraped across the track.
 
 ![](pictures/BVCutTrack.jpg)
 
-The position of C4 has moved and its original pads are now used for R18. R19 straddles the new cut track and C4 is placed across the output pads, after R19.
+# Layout
+
+The position of C4 has moved and its original pads are now used for R20. R19 straddles the new cut track and C4 is placed across the output pads, after R19.
 
 ![](pictures/BVBackPlane.jpg)
+
+# Connections
 
 The pick-up point for the Band Volts PWM is on Pin 4 of DB1 and Pin 20 supplies the 3v3 which is connected to VSUP on the end plate.
 
 ![](pictures/BVConnect.jpg)
+
+# Voltage Output
 
 The output voltage for a particular band is given in the the following table, with the actual recorded output from the prototype:
 
