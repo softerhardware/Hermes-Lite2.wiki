@@ -40,7 +40,7 @@ The pick-up point for the Band Volts PWM is on Pin 4 of DB1 and Pin 20 supplies 
 
 # Voltage Output
 
-The output voltage for a particular band is given in the the following table, with the actual recorded output from the prototype:
+The output voltage for a particular band is given in the following table, with the actual recorded output from the prototype:
 
 |   Band   | Level(mV) | Actual |
 |----------|-----------|--------|
