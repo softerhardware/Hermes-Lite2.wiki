@@ -206,6 +206,8 @@ Only the first 3 addresses are in use and correspond to response in the original
 | 0x02 | [31:16] | Reverse Power |
 | 0x02 | [15:0] | Current |
 
+An explanation of the TX IQ FIFO Count can be found [here](https://groups.google.com/g/hermes-lite/c/WFxM4AAk-8M/m/YXzHjCgTHgAJ).
+
 ** Underflow when [15:14] == 2'b10  Overflow when [15:14] == 2'b11
 
 
