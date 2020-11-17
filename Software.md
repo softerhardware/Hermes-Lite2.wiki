@@ -54,6 +54,7 @@ For basic operation, the Hermes-Lite 2.0 is compatible with all software support
    * [Full report](docs/dl1ycf_hl2.pdf)
    * [piHPSDR + WSJTX CAT connection](https://groups.google.com/d/msg/hermes-lite/Bs0YN_5e6aw/y8gzi1JOCQAJ)
    * [How to build from source](https://groups.google.com/d/msg/hermes-lite/7u5et77cins/Vd_4EJzoAQAJ)
+   * [How to build complete setup from scratch](https://groups.google.com/g/hermes-lite/c/4Bnf2p0C1S4/m/AlGdB8tiAwAJ)
  * Open source
  * Runs on Linux, targets the Raspberry Pi
 

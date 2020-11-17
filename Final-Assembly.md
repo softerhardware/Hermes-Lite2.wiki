@@ -59,6 +59,8 @@ Finally, apply a thin layer of thermal grease/paste/compound between the Hermes-
 
 ## Heat Shim
 
+**Be very careful when installing the heat shim as incorrect installation may cause shorts and destroy your Hermes-Lite 2.0! Look closely at the picture linked below. Don't use conductive thermal paste. If you have any doubts, do not use the heat shim and instead rely on the rail only for thermal dissipation.**
+
 Newer enclosure kits from Makerfabs also inlude a small aluminum heat shim for improved heat dissipation. Please see [this post with a picture](https://groups.google.com/d/msg/hermes-lite/ePG9rzab3BM/zbiPYw2ACAAJ) and [this post with attached documents](https://groups.google.com/d/msg/hermes-lite/3WUkvbyEECM/vkalOQyxCAAJ) for more details.
 
 ## Attach End Plates
