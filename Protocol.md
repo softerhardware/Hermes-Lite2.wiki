@@ -53,7 +53,7 @@ Please refer to the [original openHPSDR protocol](https://github.com/TAPR/OpenHP
 | 0x09 | [22] | Alex manual mode (0=off, 1=on) (Not implemented yet) |
 | 0x09 | [20] | Tune request: Set during TX spot or tune to initiate an ATU tune request |
 | 0x09 | [19] | Onboard power amplifier PA (0=off, 1=on) |
-| 0x09 | [18] | PA Off: Disable T/R relay ; PA On: Use Bypass mode during an ATU tune request |
+| 0x09 | [18] | PA Off: Disable T/R relay ; PA On: Use Bypass mode for ATU tune |
 | 0x09 | [15:8] | I2C RX filter (Not implemented), or VNA count MSB |
 | 0x09 | [7:0]  | I2C TX filter (Not implemented), or VNA count LSB |
 | 0x0a | [22] | PureSignal (0=disable, 1=enable) |
