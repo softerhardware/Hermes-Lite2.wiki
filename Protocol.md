@@ -4,12 +4,12 @@ The Hermes-Lite2 will use Board_ID 0x06.
 
 ## Data from PC to Hermes-Lite2
 
-## Discovery Packet
+## Discovery, Start, Stop
 
-The Hermes-Lite2 makes the following changes to the discovery packet. For the run stop commands,
-    <0xEFFE><0x02><Command>< 60 bytes of 0x00>
-    <0xEFFE><0x04><Command>< 60 bytes of 0x00>
-The HL2 responds to bit[0], radio run/stop, and bit[1] wideband run/stop, as in protocol 1. The HL2 also uses bit[7] to disable the internal watchdog timer. The watchdog timer requires that the host computer send regular commands to keep the HL2 running. This ensures that the HL2 doesn't continue sending data if the host computer program crashes. Setting bit[7] disables this feature. It is useful for some receive-only programs such as CW skimmer.
+There is no change to the Metis Discovery packet <0xEFFE><0x02><60 bytes of 0x00>, but the Reply packet is extended. See below. The Metis Start packet is <0xEFFE><0x04>< Command><60 bytes of 0x00> where Command
+bit[0] starts the radio and bit[1] starts the wideband data as in protocol 1. The HL2 also uses bit[7] to disable the internal watchdog timer. The watchdog timer requires that the host computer send regular commands to keep the HL2 running. This ensures that the HL2 doesn't continue sending data if the host computer program crashes. Setting bit[7] disables this feature. It is useful for some receive-only programs such as CW skimmer.
+The Metis Stop packet is <0xEFFE><0x04>< Command><60 bytes of 0x00> where Command bit[0] clear stops
+the radio, bit[1] clear stops the wideband data and bit[7] is as above.
 
 ### Interpretation of Original Protocol Command & Control
 
@@ -281,9 +281,10 @@ For example, to read the EEPROM register at address 0x8 where the value 0x2 is s
 
 The [Metis](https://github.com/TAPR/OpenHPSDR-Firmware/tree/master/Protocol%201/Documentation) document describes the discovery reply packet as,
 
-<0xEFFE>< Status>< Metis MAC Address><Code Version><Board_ID><49 bytes of 0x00>
+<0xEFFE>< Status>< Metis MAC Address>< Code Version>< Board_ID>< 49 bytes of 0x00>
 
-Some of the 49 bytes of 0x00 are repurposed to provide software with additional information as shown in the table below.
+Some of the 49 bytes of 0x00 are repurposed to provide software with additional information.
+The Hermes-Lite2 Reply packet is as follows:
 
 | Address | Bits | Description |
 | ------- | ---- | ----------- |
