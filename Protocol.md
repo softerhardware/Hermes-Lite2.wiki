@@ -33,8 +33,8 @@ Please refer to the [original openHPSDR protocol](https://github.com/TAPR/OpenHP
 | ADDR | DATA    | Description |
 | ---- | ------- | ----------- |
 | 0x00 | [25:24] | Speed (00=48kHz, 01=96kHz, 10=192kHz, 11=384kHz) |
-| 0x00 | [23:17] | Open Collector Outputs on Penelope or Hermes |
-| 0x00 | [13] | Control MCP23008 GP7 (I2C device on N2ADR filter board) (0=TX antenna, 1=RX antenna) |
+| 0x00 | [23:17] | openHPSDR Open Collector Outputs; see Filter Selection below |
+| 0x00 | [13] | openHPSDR Rx Antenna; see Filter Selection below |
 | 0x00 | [12] | FPGA-generated power supply switching clock (0=on, 1=off) |
 | 0x00 | [11] | Fan or Band Volts PWM (0=Fan, 1=Band Volts) |
 | 0x00 | [10] | VNA fixed RX Gain (0=-6dB, 1=+6dB) |
@@ -50,12 +50,12 @@ Please refer to the [original openHPSDR protocol](https://github.com/TAPR/OpenHP
 | 0x08 | [31:0] | If present, RX7 NCO Frequency in Hz |
 | 0x09 | [31:24] | Hermes TX Drive Level (only [31:28] used)
 | 0x09 | [23] | VNA mode (0=off, 1=on) |
-| 0x09 | [22] | Alex manual mode (0=off, 1=on) (Not implemented yet) |
+| 0x09 | [22] | Alex manual mode (see Filter Selection below) |
 | 0x09 | [20] | Tune request: Set during TX spot or tune to initiate an ATU tune request |
 | 0x09 | [19] | Onboard power amplifier PA (0=off, 1=on) |
 | 0x09 | [18] | PA Off: Disable T/R relay ; PA On: Use Bypass mode for ATU tune |
-| 0x09 | [15:8] | I2C RX filter (Not implemented), or VNA count MSB |
-| 0x09 | [7:0]  | I2C TX filter (Not implemented), or VNA count LSB |
+| 0x09 | [15:8] | Alex Rx filter (see Filter Selection below); or VNA count MSB |
+| 0x09 | [7:0]  | Alex Tx filter (see Filter Selection below); or VNA count LSB |
 | 0x0a | [22] | PureSignal (0=disable, 1=enable) |
 | 0x0a | [6] | See LNA gain section below |
 | 0x0a | [5:0] | LNA[5:0] gain |
@@ -132,17 +132,13 @@ The extended address, EADDR, is the location to which the extended write data, b
 
 ### Filter Selection
 
-The Hermes-Lite 2 uses I2C to communicate with a companion filter board. Software can always use the low-level I2C interface and write any desired I2C command to a custom companion filter board. To support some integration with PowerSDR and other software, the Hermes-Lite 2 will also translate some protocol 1 filter selection commands into appropriate I2C commands for an attached MCP23008 I2C to 8-bit parallel port bus expander at address 0x20.
+The Hermes-Lite 2 sends one byte of data to the I2C bus address 0x20 to communicate with a companion filter board. Software can use this bus to write any data it wants. To support some integration with PowerSDR and other software, the Hermes-Lite 2 will translate some openHPSDR protocol 1 filter selection commands into the appropriate I2C byte.
 
-Standard mode is enabled when Alex manual mode enabled is off, the default. See the memory map above to identify the Alex manual mode enabled bit. In this mode, the gateware sends the 7 bits of "Open Collector Outputs on Penelope or Hermes" as specified in the above memory map. These 7 bits map to bits GP6:GP0 on the MCP23008. These bits stay the same during TX and RX. These bits are only updated when software sends a new "Open Collector Outputs on Penelope or Hermes" value. 
+See the memory map above to identify the "Alex manual mode" bit. When this bit is zero (the default) the gateware sends the 7 bits of "openHPSDR Open Collector Outputs" as bits 6 to 0 of the data byte, and it sends "openHPSDR Rx Antenna" as bit 7. These bits stay the same for Rx and Tx. When the "Alex manual mode" bit is one the gateware sends the eight bits "Alex Rx Filter" to the same I2C address 0x20 when in receive mode, and it sends the eight bits "Alex Tx Filter" when in transmit mode.
 
-The MCP23008 GP7 provides a boolean control signal. This is mapped to HPSDR Protocol 1 Alex RX antenna. This is for companion boards that want to provision optional RX switching.
+SDR software will typically provide controls to set all these filter bits separately for each band, and it will provide a global setting for "openHPSDR Rx Antenna" to provide a choice of antenna. The original Alex used "Rx Antenna" to choose the Tx antenna for Rx, or a separate Rx-only antenna. It is up to the SDR software and the filter board in use to define a meaning for each of these bits.
 
-When Alex manual mode is enabled, Alex HPF, LPF and various other Alex control bits are repurposed to create an 8-bit TX and another 8-bit RX filter selection setting. See "I2C Filter setting selection" in the above memory map. The 8-bit RX setting is sent to the MCP23008 as GP7:GP0 during RX, and the 8-bit TX setting is sent during TX. It is up to software and the companion filter board to define a meaning for each bit. Some example are described below.
-
-If a user wants bit 7 to indicate TX or RX, bit 7 must be set in the TX setting and cleared in the RX setting.
-
-If a user wants both HPF and LPF selection (instead of one hot filter selection), then a user can define bits 6:4 as a 1 of 8 HPF selection and bits 3:0 as a 1 of 16 LPF selection.
+The N2ADR filter board uses the I2C bus chip MCP23008 to receive the data byte. Bits 6 to 0 are used for one-hot control of six low pass filters and one high pass filter. Bit 7 is not used, but is available at a pad for other hardware. Bit 7 could be used to choose between two antennas. Other schemes are possible. If a user wants bit 7 to indicate Tx or Rx, bit 7 can be set in all the Alex Tx filters, and cleared in all the Alex Rx filters. If a user wants both HPF and LPF selection (instead of one-hot filter selection), then a user can define bits 6:4 as a 1 of 8 HPF selection and bits 3:0 as a 1 of 16 LPF selection.
 
 #### Bias
 
