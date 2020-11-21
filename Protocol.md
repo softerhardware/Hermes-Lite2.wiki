@@ -53,7 +53,7 @@ Please refer to the [original openHPSDR protocol](https://github.com/TAPR/OpenHP
 | 0x09 | [22] | Alex manual mode (see Filter Selection below) |
 | 0x09 | [20] | Tune request: Set during TX spot or tune to initiate an ATU tune request |
 | 0x09 | [19] | Onboard power amplifier PA (0=off, 1=on) |
-| 0x09 | [18] | PA Off: Disable T/R relay ; PA On: Use Bypass mode for ATU tune |
+| 0x09 | [18] | If the PA is Off, disable the T/R relay (0=T/R operates, 1=antenna connector always Rx)|
 | 0x09 | [15:8] | Alex Rx filter (see Filter Selection below); or VNA count MSB |
 | 0x09 | [7:0]  | Alex Tx filter (see Filter Selection below); or VNA count LSB |
 | 0x0a | [22] | PureSignal (0=disable, 1=enable) |
@@ -76,6 +76,7 @@ Please refer to the [original openHPSDR protocol](https://github.com/TAPR/OpenHP
 | 0x2b | [19:16] | Predistortion |
 | 0x39 | [27:24] | Misc Commands |
 |      |         | 0x0 No command |
+|      |         | 0x8 Enable watchdog timer |
 |      |         | 0x9 Disable watchdog timer |
 | 0x39 | [23]    | Enable update of locked receivers |
 | 0x39 | [21]    | Lock RX12 to RX 11 |
@@ -99,7 +100,7 @@ Please refer to the [original openHPSDR protocol](https://github.com/TAPR/OpenHP
 |      |         | 0xB Enable CL2 clock output |
 |      |         | 0xC Disable CL1 clock input |
 |      |         | 0XD Enable CL1 clock input |
-| 0x3a | [0] | Reset HL2 on disconnect |
+| 0x3a | [0] | Reset HL2 on disconnect (0=no reset, 1=reset)|
 | 0x3b | [31:24] | AD9866 SPI cookie, must be 0x06 to write |
 | 0x3b | [20:16] | AD9866 SPI address |
 | 0x3b | [7:0] | AD9866 SPI data |
