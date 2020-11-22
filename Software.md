@@ -58,6 +58,14 @@ For basic operation, the Hermes-Lite 2.0 is compatible with all software support
  * Open source
  * Runs on Linux, targets the Raspberry Pi
 
+## [hl2_tcp](https://github.com/hotpaw2/hl2_tcp)
+
+ * Server for [rtl_tcp](http://www.hotpaw.com/rhn/hotpaw/), an iOS SDR app by N6YWU
+
+## [openwebrx](https://www.openwebrx.de)
+
+ * [Hermes-Lite support](https://github.com/jketterl/openwebrx/wiki/HPSDR-%28including-Hermes-Lite-2%29-device-notes) by N1ADJ[1](https://groups.google.com/g/hermes-lite/c/crdGo9YIK9U/m/bOG5l7thAgAJ)
+
 ## [GNURadio](https://www.gnuradio.org)
 
  * [Hermes-Lite module](https://github.com/daniestevez/gr-hermeslite2) by EA4GPZ
