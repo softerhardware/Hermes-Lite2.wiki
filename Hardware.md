@@ -24,3 +24,9 @@ With an Ohm meter, it is recommended to check that there are no shorts (should m
 As an initial test, you can connect your Hermes-Lite 2.0 directly to a long wire antenna and check out receive. Use the 6th pin from the end on the companion card connector for the long wire antenna. A picture without the male header is shown below.
 
 [![hl2justrx](pictures/hl2justrx.jpg)](pictures/hl2justrx.jpg)
+
+# Heat Shim
+
+[40mm enclosure heat shim](https://github.com/softerhardware/Hermes-Lite2/tree/master/hardware/enclosure/heatshim/enclosure_40mm)
+
+
