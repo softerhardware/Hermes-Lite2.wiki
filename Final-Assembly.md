@@ -61,16 +61,16 @@ Finally, apply a thin layer of thermal grease/paste/compound between the Hermes-
 
 **Be very careful when installing the heat shim as incorrect installation may cause shorts and destroy your Hermes-Lite 2.0! Look closely at the orientation pictures below. Don't use conductive thermal paste. If you have any doubts, do not use the heat shim and instead rely on the rail only for thermal dissipation.**
 
-Below are two pictures showing heat shim installation. Carefully note the shim orientation. A small amount of nonconductive thermal paste applied between shim and HL2 board contact as well as shim and enclosure contact is helpful. Slight sanding to remove the black coating on the inside of the enclosure where the shim will contact also improves heat transfer to the enclosure. Slide the heat shim and the Hermes-Lite 2 board into the enclosure at the same time. Use a small screwdirver as seen in the picture below to keep the PCB board hole aligned with the shim hole. Once enclosure, shim and PCB holes are aligned, use a M3 screw and nut to hole all in position and provide some pressure to all contacts.
+Below are two pictures showing heat shim installation. Carefully note the shim orientation. A small amount of nonconductive thermal paste applied between shim and HL2 board contact as well as shim and enclosure contact is helpful. Slight sanding to remove the black coating on the inside of the enclosure where the shim will contact also improves heat transfer to the enclosure. Slide the heat shim and the Hermes-Lite 2 board into the enclosure at the same time. Use a small screwdriver as seen in the picture below to keep the PCB board hole aligned with the shim hole. Once enclosure, shim and PCB holes are aligned, use a M3 screw and nut to hold all in position and provide some pressure to all contacts.
 
 [![shim1](pictures/shim1.jpg)](pictures/shim1.jpg) 
 [![shim2](pictures/shim2.jpg)](pictures/shim2.jpg)
 
-The bevel on the heat shim provides extra clearance for components on the bottom side of the HL2 board near the heat shim. In particular, J31 and J32 as seen in the picture below may be shorted or stripped of the HL2 board if the heat shim is installed incorrectly or askew. Please check that J31 and J32 are not affected by the heat shim installation.
+The bevel on the heat shim provides extra clearance for components on the bottom side of the HL2 board near the heat shim. In particular, J31 and J32 as seen in the picture below may be shorted or stripped off the HL2 board if the heat shim is installed incorrectly or askew. Please check that J31 and J32 are not affected by the heat shim installation.
 
 [![j31j32](pictures/j31j32.jpg)](pictures/j31j32.jpg)
 
-If most cases, a properly oriented heat shim is an easy fit with the standard 40mm tall enclosure. In some cases due to tolerance variations of the enclosure and/or heat shim, you may need to sand inside areas of the enclosure and the heat shim itself for a better fit. The heat shim design is [here](https://github.com/softerhardware/Hermes-Lite2/tree/master/hardware/enclosure/heatshim/enclosure_40mm).
+If most cases, a properly oriented heat shim is an easy fit with the standard 40mm tall enclosure. In some cases due to tolerance variations of the enclosure and/or heat shim, you may need to sand inside areas of the enclosure and the heat shim itself for a better fit. The heat shim design is [here](https://github.com/softerhardware/Hermes-Lite2/tree/master/hardware/enclosure/heatshim/enclosure_40mm). This heat shim design only works with the 40mm tall enclosures.
 
 
 ## Attach End Plates
