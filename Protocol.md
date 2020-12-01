@@ -50,7 +50,7 @@ Please refer to the [original openHPSDR protocol](https://github.com/TAPR/OpenHP
 | 0x08 | [31:0] | If present, RX7 NCO Frequency in Hz |
 | 0x09 | [31:24] | Hermes TX Drive Level (only [31:28] used)
 | 0x09 | [23] | VNA mode (0=off, 1=on) |
-| 0x09 | [22] | Alex manual mode (see Filter Selection below) |
+| 0x09 | [22] | Alex manual mode (see Filter Selection below - Not Yet Implemented) |
 | 0x09 | [20] | Tune request: Set during TX spot or tune to initiate an ATU tune request |
 | 0x09 | [19] | Onboard power amplifier PA (0=off, 1=on) |
 | 0x09 | [18] | If the PA is Off, disable the T/R relay (1=antenna connector always Rx)|
@@ -135,7 +135,7 @@ The extended address, EADDR, is the location to which the extended write data, b
 
 The Hermes-Lite 2 sends one byte of data to the I2C bus address 0x20 to communicate with a companion filter board. Software can use this bus to write any data it wants. To support some integration with PowerSDR and other software, the Hermes-Lite 2 will translate some openHPSDR protocol 1 filter selection commands into the appropriate I2C byte.
 
-See the memory map above to identify the "Alex manual mode" bit. When this bit is zero (the default) the gateware sends the 7 bits of "openHPSDR Open Collector Outputs" as bits 6 to 0 of the data byte, and it sends "openHPSDR Rx Antenna" as bit 7. The original Alex used "Rx Antenna" to choose between the Tx antenna for Rx, or a separate Rx-only antenna. These bits stay the same for Rx and Tx. When the "Alex manual mode" bit is one the gateware sends the eight bits "Alex Rx Filter" to the same I2C address 0x20 when in receive mode, and it sends the eight bits "Alex Tx Filter" when in transmit mode.
+See the memory map above to identify the "Alex manual mode" bit. When this bit is zero (the default) the gateware sends the 7 bits of "openHPSDR Open Collector Outputs" as bits 6 to 0 of the data byte, and it sends "openHPSDR Rx Antenna" as bit 7. The original Alex used "Rx Antenna" to choose between the Tx antenna for Rx, or a separate Rx-only antenna. These bits stay the same for Rx and Tx. When the "Alex manual mode" bit is one, the gateware sends the eight bits "Alex Rx Filter" to the same I2C address 0x20 when in receive mode, and it sends the eight bits "Alex Tx Filter" when in transmit mode. Note: The behavior when "Alex manual mode" is one is not yet implemented by the gateware, and the feature is under discussion.
 
 The N2ADR filter board uses the I2C bus chip MCP23008 to receive the data byte. Bits 6 to 0 are used for one-hot control of six low pass filters and one high pass filter. Bit 7 is not used, but is available at a pad for other hardware. Bit 7 could be used to choose between two antennas.
 
