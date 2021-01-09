@@ -38,6 +38,12 @@ The pick-up point for the Band Volts PWM is on Pin 4 of DB1 and Pin 20 supplies 
 
 ![](pictures/BVConnect.jpg)
 
+# Software Prerequisites
+
+* You need an up to date Gateware on your HL2 (Band Volt Feature where added at Gateware 72p5)
+* SDR Software shoud have enabled the "Dither" Feature to activate the Band Voltage output in the gateware. (in piHPSDR you will find the setting at "Menu - RX")
+
+
 # Voltage Output
 
 The output voltage for a particular band is given in the following table, with the actual recorded output from the prototype:
