@@ -70,12 +70,12 @@ The bevel on the heat shim provides extra clearance for components on the bottom
 
 [![j31j32](pictures/j31j32.jpg)](pictures/j31j32.jpg)
 
-If most cases, a properly oriented heat shim is an easy fit with the standard 40mm tall enclosure. In some cases due to tolerance variations of the enclosure and/or heat shim, you may need to sand inside areas of the enclosure and the heat shim itself for a better fit. The heat shim design is [here](https://github.com/softerhardware/Hermes-Lite2/tree/master/hardware/enclosure/heatshim/enclosure_40mm). This heat shim design only works with the 40mm tall enclosures.
+In most cases, a properly oriented heat shim is an easy fit with the standard 40mm tall enclosure. In some cases due to tolerance variations of the enclosure and/or heat shim, you may need to sand inside areas of the enclosure and the heat shim itself for a better fit. The heat shim design is [here](https://github.com/softerhardware/Hermes-Lite2/tree/master/hardware/enclosure/heatshim/enclosure_40mm). This heat shim design only works with the 40mm tall enclosures.
 
 
 ## Attach End Plates
 
-Now you can complete the unit and attach the front and rear end plates. The provided screws are intended to be countersunk and can be screwed in tight enough to deform the end plates. Some people choose to substitute other screws.
+Now you can complete the unit and attach the front and rear end plates. The provided screws are intended to be countersunk and can be screwed in too tight to deform the end plates. Some people choose to substitute other screws.
 
 
 [![hl2front](pictures/hl2front.jpg)](pictures/hl2front.jpg)
