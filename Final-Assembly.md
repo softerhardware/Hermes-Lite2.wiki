@@ -7,7 +7,7 @@ Below is a picture of what is included with the Hermes-Lite 2.0 main board purch
 
 [![hl2_kit](pictures/hl2_kit.jpg)](pictures/hl2_kit.jpg)
 
-## N2ADR Filter Comapnion Board
+## N2ADR Filter Companion Board
 
 In order to meet spurious emissions standards, the Hermes-Lite 2.0 must be used with adequate transmit filters. The N2ADR filter companion board fills this requirement. It attaches to the Hermes-Lite 2.0 with the included small 20x2 jumper board as seen in later pictures.
 
@@ -16,7 +16,7 @@ In order to meet spurious emissions standards, the Hermes-Lite 2.0 must be used 
 
 ## Recommend Enclosure and End Plates
 
-Below is a piture of the recommended enclosure with end plates. If you do not use the recommended enclosure, then you must find some other means of adequately dissipating heat during transmit. The Hermes-Lite 2.0 main board can be used standalone for receive but must have additional heat sinking for full 5W transmit.
+Below is a picture of the recommended enclosure with end plates. If you do not use the recommended enclosure, then you must find some other means of adequately dissipating heat during transmit. The Hermes-Lite 2.0 main board can be used standalone for receive but must have additional heat sinking for full 5W transmit.
 
 [![enclosure_kit](pictures/enclosure_kit.jpg)](pictures/enclosure_kit.jpg)
 
@@ -43,7 +43,7 @@ Drill a hole through the enclosure large enough for your screw. On the outside o
 
 ## Remove Enclosure Coating
 
-The black coating on the enclosure is not a thermal conductor. For best results, sand or grind the slot near the PA slightly to remove this coating. Usually a few strokes of finer 100 to 200 grit sand paper is enough. It helps to use a thin metal ruler to support the sand paper. Also, a dremel tool with a sanding disc will make quick work of this. 
+The black coating on the enclosure is not a thermal conductor. For best results, sand or grind the slot near the PA slightly to remove this coating. Usually a few strokes of finer 100 to 200 grit sand paper is enough. It helps to use a thin metal ruler to support the sand paper. Also, a Dremel tool with a sanding disc will make quick work of this. 
 
 [![sanded_kit](pictures/sanded_kit.jpg)](pictures/sanded_kit.jpg)
 
