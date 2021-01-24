@@ -261,7 +261,7 @@ The EEPROM is written in the same way that bias values are written. A 32-bit wor
 
 ### Read EEPROM
 
-To read the EEPROM or any I2C data, the RQST flag must be set and the read data is returned as part of the ACK response. To read the EEPROM register at address A, write the 32-bit word 0x07acA0XX to register 0x7d, where XX is don't care. After a short time, less than 5 ms, a response with ACK flag set and RADDR matching the 0x7d will be seen. The 32-bits of RDATA are 4 byte reads from the I2C. Since the MCP4662 stores 9 bit data and does not increment address on reads, the EEPROM data will be as shown in the table below.
+To read the EEPROM or any I2C data, the RQST flag must be set and the read data is returned as part of the ACK response. To read the EEPROM register at address A, write the 32-bit word 0x07acACXX to register 0x7d, where XX is don't care. After a short time, less than 5 ms, a response with ACK flag set and RADDR matching the 0x7d will be seen. The 32-bits of RDATA are 4 byte reads from the I2C. Since the MCP4662 stores 9 bit data and does not increment address on reads, the EEPROM data will be as shown in the table below.
 
 | Bits | Description |
 | ---- | ----------- |
@@ -271,7 +271,7 @@ To read the EEPROM or any I2C data, the RQST flag must be set and the read data 
 | [0] | value[8] |
 
 
-For example, to read the EEPROM register at address 0x8 where the value 0x2 is stored, send the 32-bit word 0x07ac8000 to ADDR of 0x7d. Expect a response with ACK set and matching address, 0x7d. The 32-bit RDATA will be 0x02000200.
+For example, to read the EEPROM register at address 0x8 where the value 0x2 is stored, send the 32-bit word 0x07ac8c00 to ADDR of 0x7d. Expect a response with ACK set and matching address, 0x7d. The 32-bit RDATA will be 0x02000200.
 
 
 ## Metis Discovery Reply
