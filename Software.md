@@ -12,6 +12,7 @@ For basic operation, the Hermes-Lite 2.0 is compatible with all software support
 ## [SparkSDR](http://www.ihopper.org/radio/) and [Group](https://groups.google.com/forum/#!forum/sparksdr)
 
  * Free and easy to install
+ * [Arduino UNO MIDI amnd SparkSDR](docs/Arduino_UNO_MIDI_and_SparkSDR.pdf)
  * Runs on Windows, Mac and Linux, including Raspberry Pi
  * Built for multiband skimming with multiple receivers per band
  * Low-latency CW via MIDI to the host PC
