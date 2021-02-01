@@ -72,6 +72,13 @@ For basic operation, the Hermes-Lite 2.0 is compatible with all software support
  * Open source
  * Popular package for experimentation and DIY setups
 
+## [CW Skimmer](http://www.dxatlas.com/cwskimmer/)
+
+ * [M1GEO's blog entry and instructions](http://www.george-smart.co.uk/2020/12/using-cw-skimmer-with-hermes-lite-2-sdr/)
+ * [Latest Hermes-Lite DLL](https://github.com/KV4TT/HermesIntf/releases/tag/V2.0)
+ * [Group thread with more information](https://groups.google.com/g/hermes-lite/c/dR17sr206_0/m/ypcrOAeECAAJ)
+
+
 
 # Core Software Support
 
