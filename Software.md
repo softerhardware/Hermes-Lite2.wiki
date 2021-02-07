@@ -40,6 +40,7 @@ For basic operation, the Hermes-Lite 2.0 is compatible with all software support
 ## [LinHPSDR](https://github.com/g0orx/linhpsdr)
 
  * [Hermes-Lite-specific updates](https://github.com/m5evt/linhpsdr) by M5EVT
+ * [Hermes-Lite linHPSDR user guide](https://raw.githubusercontent.com/m5evt/linhpsdr/master/documentation/linhpsdr_hl2.pdf)
  * [CW and Logging Setup Document](docs/CW_and_Logging_on_linHPSDR.pdf)
  * Free and easy to install
  * Open source
