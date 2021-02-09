@@ -51,9 +51,10 @@ Please refer to the [original openHPSDR protocol](https://github.com/TAPR/OpenHP
 | 0x09 | [31:24] | Hermes TX Drive Level (only [31:28] used)
 | 0x09 | [23] | VNA mode (0=off, 1=on) |
 | 0x09 | [22] | Alex manual mode (see Filter Selection below - Not Yet Implemented) |
-| 0x09 | [20] | Tune request: Set during TX spot or tune to initiate an ATU tune request |
+| 0x09 | [20] | Tune request: Set during TX spot or tune to initiate an ATU tune or bypass request |
 | 0x09 | [19] | Onboard power amplifier PA (0=off, 1=on) |
 | 0x09 | [18] | If the PA is Off, disable the T/R relay (1=antenna connector always Rx)|
+| 0x09 | [17] | For tune request: 1=send the bypass command; 0=send the normal tune request |
 | 0x09 | [15:8] | Alex Rx filter (see Filter Selection below); or VNA count MSB |
 | 0x09 | [7:0]  | Alex Tx filter (see Filter Selection below); or VNA count LSB |
 | 0x0a | [22] | PureSignal (0=disable, 1=enable) |
