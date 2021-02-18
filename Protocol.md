@@ -71,8 +71,8 @@ Please refer to the [original openHPSDR protocol](https://github.com/TAPR/OpenHP
 | 0x14 | [31:0] | If present, RX10 NCO Frequency in Hz |
 | 0x15 | [31:0] | If present, RX11 NCO Frequency in Hz |
 | 0x16 | [31:0] | If present, RX12 NCO Frequency in Hz |
-| 0x17 | [12:8] | PTT hang time, default is 4ms |
-| 0x17 | [6:0]  | TX buffer latency in ms, default is 10ms |
+| 0x17 | [12:8] | PTT hang time, default is 12ms |
+| 0x17 | [6:0]  | TX buffer latency in ms, default is 20ms |
 | 0x2b | [31:24] | Predistortion subindex |
 | 0x2b | [19:16] | Predistortion |
 | 0x39 | [27:24] | Misc Commands |
