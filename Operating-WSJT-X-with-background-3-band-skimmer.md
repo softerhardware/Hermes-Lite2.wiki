@@ -18,7 +18,7 @@ Then setup WSJT-X
 * same port as in Spark configured 51111
 * VB-Audio cable.
 
-![WSJT settings](https://user-images.githubusercontent.com/62115413/89099918-22a56600-d3f3-11ea-9aa4-537f8b9cf1d6.jpg)
+![WSJT settings](https://lh3.googleusercontent.com/pw/ACtC-3fVrz3zGEwspr6d2Yvr3erZXBeK28__tbt1lkxO9y2p2SJbk1eabvsaWsGtm6hw0ZNrXk0xl27IJmISyvQt5efXTfiIq8wD7Z8Y7qfjANvLA-zMpN-aIjhhmAyVa8CA-sN3HdHdaIaRPW9DR8-GKRcO=w649-h595-no?authuser=0)
 
 I find it helpful to use [pskreporter](https://pskreporter.info/) to visualize what is happening on the three different bands.
 
