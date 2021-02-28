@@ -9,35 +9,57 @@ The openHPSDR Thetis program now supports protocol 1 and so can be used with the
 
 # Setup|General|F/W Set
 
+![](pictures/thetis/setup-general-firmware.jpg) 
+
 * Select RX1 Sample Rate of 384000
 * Hermes Lite Options allows for hardware specific changes to be made
-
-![](pictures/thetis/setup-general-firmware.jpg) 
 
 # Setup|General|Options|Options 1
 
 ![](pictures/thetis/setup-general-options-options1.jpg)
 
+* Hermes Lite Step Attenuator should be on
+* Auto Att allows the full rage of the ADC to be utilised. The Auto Delay determines how often the software tests for changes in the band conditions to determine if more gain can be used. 
+
 # Setup|General|OC Control
 
 ![](pictures/thetis/setup-general-occontrol-hf.jpg)
+
+* If the correct pattern is not already setup, press the N2ADR Filter button. This will select the correct sequence for the N2ADR board. 
 
 # Setup|General|PA Control|PA
 
 ![](pictures/thetis/setup-general-pacontrol-pa.jpg)
 
+* Enable Full Duplex should be ticked
+* Enable PA should be ticked 
+
 # Setup|Audio|VAC 1
 
 ![](pictures/thetis/setup-audio-vac1.jpg)
+
+* Eanble VAC 1 should be ticked
 
 # Setup|Display
 
 ![](pictures/thetis/setup-display.jpg)
 
+* Show Temp/Current should be ticked
+* Show Decimal should be ticked
+
 # Setup|Transmit
 
 ![](pictures/thetis/setup-transmit.jpg)
 
+* Save the default profile by pressing the Save button. Press the OK for the Default profile in the pop up box. Select Yes to allow the default profile to be over written. This will ensure that the VAC is still selected when Thetis is restarted. 
+
 # Setup|PA Settings
 
 ![](pictures/thetis/setup-pasettings-pagain.jpg)
+
+* The gain setting should all be 38.8. If not press the reset button to reset them.
+
+
+
+
+
