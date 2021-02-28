@@ -2,12 +2,12 @@ The openHPSDR Thetis program now supports protocol 1 and so can be used with the
 
 # Setup%General%H/W Select
 
-![](pictures/thetis/setup-general-hardware.png) 
+![](pictures/thetis/setup-general-hardware.jpg) 
 
 # Setup%General%F/W Set
 
-![](pictures/thetis/setup-general-firmware.png) 
+![](pictures/thetis/setup-general-firmware.jpg) 
 
 # Setup%General%Options
 
-![](pictures/thetis/setup-general-options.png) 
+![](pictures/thetis/setup-general-options.jpg) 
