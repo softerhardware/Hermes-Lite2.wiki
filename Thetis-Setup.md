@@ -10,15 +10,15 @@ The openHPSDR Thetis program now supports protocol 1 and so can be used with the
 
 # Setup|General|Options|Options 1
 
-![](pictures/thetis/setup-general-options-option1.jpg)
+![](pictures/thetis/setup-general-options-options1.jpg)
 
 # Setup|General|OC Control
 
-![](pictures/thetis/setup-general-occontrol.jpg)
+![](pictures/thetis/setup-general-occontrol-hf.jpg)
 
 # Setup|General|PA Control|PA
 
-![](pictures/thetis/setup-general-pacontrol.jpg)
+![](pictures/thetis/setup-general-pacontrol-pa.jpg)
 
 # Setup|Audio|VAC 1
 
