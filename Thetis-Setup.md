@@ -34,4 +34,4 @@ The openHPSDR Thetis program now supports protocol 1 and so can be used with the
 
 # Setup|PA Settings
 
-![](pictures/thetis/setup-pasettings.jpg)
+![](pictures/thetis/setup-pasettings-pagain.jpg)
