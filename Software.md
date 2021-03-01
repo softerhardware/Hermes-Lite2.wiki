@@ -41,6 +41,8 @@ For basic operation, the Hermes-Lite 2.0 is compatible with all software support
 
  * Experimental support by MI0BOT. See [this thread](https://groups.google.com/g/hermes-lite/c/dGGOPgxM0is/m/3ju6toNKBwAJ)
 
+* [Thetis set-up details](Thetis-Setup)
+
 ## [LinHPSDR](https://github.com/g0orx/linhpsdr)
 
  * [Hermes-Lite-specific updates](https://github.com/m5evt/linhpsdr) by M5EVT
@@ -92,7 +94,7 @@ This section lists and describes core Hermes-Lite 2.0 features supported by soft
 
 ## Low Noise Amplifier for Receive
 
-The AD9866 integrated circuit used by the Hermes-Lite 2.0 inludes a built-in low noise amplifier in front of the analog to digital converter. This can be adjusted from -12dB to +48dB, although some software may only support a range of 0 to +20dB. It is essential to have some gain set otherwise the HL2 will not be sensitive enough. Gain settings of 10dB to 20dB are typical. If the gain is too high, then you risk overloading the ADC (clipping) as well as adding distortion. IN3OTD has made some [interesting studies](https://github.com/softerhardware/Hermes-Lite2/wiki/Performance-Tests) of the LNA.
+The AD9866 integrated circuit used by the Hermes-Lite 2.0 includes a built-in low noise amplifier in front of the analog to digital converter. This can be adjusted from -12dB to +48dB, although some software may only support a range of 0 to +20dB. It is essential to have some gain set otherwise the HL2 will not be sensitive enough. Gain settings of 10dB to 20dB are typical. If the gain is too high, then you risk overloading the ADC (clipping) as well as adding distortion. IN3OTD has made some [interesting studies](https://github.com/softerhardware/Hermes-Lite2/wiki/Performance-Tests) of the LNA.
 
 ## Gain for Transmit
 
@@ -148,11 +150,11 @@ A unique MAC for each Hermes-Lite 2.0 is required if you have multiple units on 
 
 ## Hardware-Managed LNA Setting for Transmit
 
-During transmit, you often want the Hermes-Lite LNA set to a lower level to not overload the ADC. Some software has the ability to set a LNA value for TX. The hardware quicky changes the LNA to this value during transmit.
+During transmit, you often want the Hermes-Lite LNA set to a lower level to not overload the ADC. Some software has the ability to set a LNA value for TX. The hardware quickly changes the LNA to this value during transmit.
 
 ## Icom AH-4 Compatible Tuner Support
 
-The Hermes-Lite 2.0 can be configured to send the correct tuning signals to an Icom AH-4 or compatible tuner during tune. The Hermes-Lite 2.0 will recognize successful or unsuccesul tune.
+The Hermes-Lite 2.0 can be configured to send the correct tuning signals to an Icom AH-4 or compatible tuner during tune. The Hermes-Lite 2.0 will recognize successful or unsuccessful tune.
 
 ## Transmit Buffer Latency
 
