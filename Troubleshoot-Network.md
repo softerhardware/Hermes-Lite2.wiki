@@ -82,15 +82,15 @@ There have been several reported cases where fixed IP addresses have been assign
 
 ### How do I perform address management using the Hermes Lite Python Module?
 
-Please see [this page](Address-Management-Python/Address-Management-Python.md)
+Please see [this page](Address-Management-Python/Address-Management-Python)
 
 ### How do I perform address management using the Quisk Application?
 
-Please see [this page](Address-Management-Quisk/Address-Management-Quisk.md)
+Please see [this page](Address-Management-Quisk/Address-Management-Quisk)
 
 ### How do I perform address management using the SparkSDR Application?
 
-Please see [this page](Address-Management-SparkSDR/Address-Management-SparkSDR.md)
+Please see [this page](Address-Management-SparkSDR/Address-Management-SparkSDR)
 
 ## Issues after the initial out-of-the-box network connection is working
 
