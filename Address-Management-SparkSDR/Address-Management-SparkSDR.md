@@ -19,7 +19,7 @@
   
   ## Installing SparkSDR
 
-The [SparkSDR Downloads Page](https://www.sparksdr.com/downloads) shows the various software downloads available for different operating systems.  I chose [SparkSDR2_0_3_6_win32.zip](http://www.ihopper.org/radio/download.aspx?file=SparkSDR2_0_3_6_win32.zip) which was the newest version available that supports Windows 7+ at the time this page was written.
+The [SparkSDR Downloads Page](https://www.sparksdr.com/Home/Downloads) shows the various software downloads available for different operating systems.  I chose [SparkSDR2_0_3_6_win32.zip](http://www.ihopper.org/radio/download.aspx?file=SparkSDR2_0_3_6_win32.zip) which was the newest version available that supports Windows 7+ at the time this page was written.
 
 I downloaded the zip file to my Downloads folder (despite a few complaints from Chrome about malware), copied this file to a new folder, used right click -> Expand to unzip this into a new folder, then double-clicked on the 'SparkSDR' application.
 
