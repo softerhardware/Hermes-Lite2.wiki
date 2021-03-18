@@ -33,6 +33,6 @@ The '?' icon on the upper left can be used to open a help page, which has some t
 
 Once the main screen opens, you can click on the 'three dots' icon in the upper right to get the Radio Settings menu.  The user interface appears as follows:
 
-[![sparksdr radio options](Capture01.PNG)](Capture01.PNG)
+[![sparksdr radio options](Address-Management-SparkSDR/Capture01.PNG)](Address-Management-SparkSDR/Capture01.PNG)
 
 We can see selecting the General tab (which is the default) allows us to store MAC and/or IP addresses in EEPROM, and allows us to set the flag to favor DHCP.  My configuration shows none of these are set because I am defaulting to DHCP address management.
