@@ -12,7 +12,7 @@ The newest supported Python **for Windows 7** at the time of this writing is ava
 
 The 'Advanced Options' I selected looks like:
 
-[![python advanced options](Capture00.PNG)](Capture00.PNG)
+[![python advanced options](Address-Management-Python/Capture00.PNG)](Address-Management-Python/Capture00.PNG)
 
 ## Install the Hermes Lite Python Module
 
@@ -20,7 +20,7 @@ If you click on [this link](https://downgit.github.io/#/home?url=https://github.
 
 In my case I use Windows Explorer to navigate to 'Downloads -> hermeslite -> hermeslight' so I see the following:
 
-[![finding hermeslite.py file](Capture01.PNG)](Capture01.PNG)
+[![finding hermeslite.py file](Address-Management-Python/Capture01.PNG)](Address-Management-Python/Capture01.PNG)
 
 To make things simple for now, let's copy (right click -> Copy) on the highlighted 'hermeslite' Python file and paste it onto the Desktop (move mouse to Desktop, right click -> Paste).
 
@@ -34,7 +34,7 @@ Since we are going to work with this module interactively, click on the Start Me
 
 Now that IDLE is running, you should use its 'File -> Open' menu to navigate to the Desktop and open the 'hermeslite' file from the Desktop:
 
-[![starting hermeslite.py file](Capture02.PNG)](Capture02.PNG)
+[![starting hermeslite.py file](Address-Management-Python/Capture02.PNG)](Address-Management-Python/Capture02.PNG)
 
 ##  Troubleshooting an IP Address Assignment Issue using the Hermes Lite Python Module
 
@@ -48,17 +48,17 @@ This configuration corresponds to what one might do if one chooses to directly c
 
 To do this configuration, select 'Start Menu -> Control Panel -> Network and Internet -> Network and Sharing Center' then select the Local Area Connection to bring up its Status.  This will let you select Properties.  
 
-[![configure network](Capture03.PNG)](Capture03.PNG)
+[![configure network](Address-Management-Python/Capture03.PNG)](Address-Management-Python/Capture03.PNG)
 
 Then we use Properties to get to the screen to configure its Internet Protocol V4 Properties:
 
-[![configure lan](Capture04.PNG)](Capture04.PNG)
+[![configure lan](Address-Management-Python/Capture04.PNG)](Address-Management-Python/Capture04.PNG)
 
 As shown, we can configure the PC's Local Area Connection (LAN) to use address 169.254.1.1. with netmask 255.255.0.0 then hit 'OK' in the three dropdowns so the new address is put into use.
 
 Now, in the IDLE window containing the hermeslite.py code we can use the 'Run -> Run Module' menu entry (or just use the F5 key) to see if the hermeslight.py module can discover the HL2 when it is in this state.
 
-[![run hermeslite module](Capture05.PNG)](Capture05.PNG)
+[![run hermeslite module](Address-Management-Python/Capture05.PNG)](Address-Management-Python/Capture05.PNG)
 
 We see the output in the 'IDLE Shell' window has the output in blue:
 
@@ -68,7 +68,7 @@ This means the hermeslite.py module has discovered the device at the IP address 
 
 We can confirm this is true using 'Start Menu -> Command Prompt' to ping this address.
 
-[![command output](Capture08.PNG)](Capture08.PNG)
+[![command output](Address-Management-Python/Capture08.PNG)](Address-Management-Python/Capture08.PNG)
 
 Note also that the output of 'arp -a' shows:
 
@@ -82,7 +82,7 @@ We can use the 'IDLE Shell' to issue Hermes Lite Python Module commands.
 
 This is an example of what the output looks like:
 
-[![run hermeslite commands ](Capture06.PNG)](Capture06.PNG)
+[![run hermeslite commands ](Address-Management-Python/Capture06.PNG)](Address-Management-Python/Capture06.PNG)
 
 Let's go through the output.
 
