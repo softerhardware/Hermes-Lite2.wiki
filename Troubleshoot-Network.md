@@ -2,9 +2,9 @@
 
 In most cases the HL2 makes network connections with no issues at all. When there is a problem, troubleshooting may be more difficult than one might think initially, for many different reasons.
 
-The HL2 user community uses many different SDR applications running on all the major operating system, and presumably even some 'applications' implemented in hardware with no operating system.  The users have a lot of different network configurations, from directly attaching the HL2 to a computer, to attaching it via another network element (bridge, switch, router) and over different amounts of distance (local or remote operation). This makes it impossible to come up with a "one size fits all" approach.  
+The HL2 user community uses many different SDR applications running on all the major operating system, and presumably even some 'applications' implemented in hardware with no operating system.  The users have a lot of different network configurations, from directly attaching the HL2 to a computer, to attaching it via another network element (bridge, switch, router) and over different distances (local or remote operation). This makes it impossible to come up with a "one size fits all" approach.  
 
-As mentioned elsewhere, the HL2 is FPGA-based, so it has no general purpose processor on board.  This means it can do signal processing at a high rate of speed but it does not have a general purpose network stack on board, nor can it buffer a large number of network packets.  The fact that it can do DHCP is a pretty impressive accomplishment.
+As mentioned elsewhere, the HL2 is FPGA-based, so it has no general purpose processor on board.  This means it can do signal processing at high speed but it does not have a general purpose network stack on board, nor can it buffer a large number of network packets.  The fact that it can do DHCP is a pretty impressive accomplishment.
 
 Please keep in mind the first answer to the first FAQ question: "The Hermes-Lite 2.0 is an experimental project which targets homebrewers".  This means it is expected that you will be OK if you need to tinker a bit to get it working.  Given it is a software defined radio, a lot of the tinkering is going to be with software.  In this section we deal with network issues, so a working knowledge of networking topics is very helpful.  I have provided a glossary section below that defines many of the terms I use and provides links to the most relevant Wikipedia pages.
 
@@ -110,7 +110,7 @@ Unlike other network gear which may have a dedicated processor and lots of proce
 
 WiFi connections often cause problems for low latency UDP connections, and these are the kind required by the Hermes Lite 2. Often faster WiFi routers are worse, as they "bunch up" the data for higher speed data bursts, and do "smart" spectrum sharing, which can cause large gaps in the UDP data streams.
 
-Given these problems exist, it may be worthwile to avoid using WiFi anywhere in the path between the HL2 and the SDR application.
+Given these problems exist, it may be worthwhile to avoid using WiFi anywhere in the path between the HL2 and the SDR application.
 
 ## Glossary
 
