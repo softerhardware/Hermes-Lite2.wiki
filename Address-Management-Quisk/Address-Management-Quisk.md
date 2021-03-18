@@ -14,15 +14,15 @@ The newest supported Python **for Windows 7** at the time of this writing is ava
 
 The 'Advanced Options' I selected looks like:
 
-[![python advanced options](Address-Management-Python/Capture00.PNG)](Address-Management-Python/Capture00.PNG)
+[![python advanced options](Address-Management-Quisk/Capture00.PNG)](Address-Management-Quisk/Capture00.PNG)
 
-[Click here](Address-Management-Python/Capture01.PNG) to see the versions of Python and Pip that were installed on my PC.
+[Click here](Address-Management-Quisk/Capture01.PNG) to see the versions of Python and Pip that were installed on my PC.
 
 ## Install Quisk
 
 The [Quisk Documentation Page](https://james.ahlstrom.name/quisk/docs.html) section 'Windows Initial Installation' contains all the required steps.
 
-[Click here](Address-Management-Python/Capture02.PNG) to see the steps I followed to install Quisk.  Note I used 'notepad' to make a file called 'pipper.bat' to run the commands to install all the required dependencies along with quisk.  Note also there is an error message when upgrading 'pip' itself.  This error message can be safely ignored.
+[Click here](Address-Management-Quisk/Capture02.PNG) to see the steps I followed to install Quisk.  Note I used 'notepad' to make a file called 'pipper.bat' to run the commands to install all the required dependencies along with quisk.  Note also there is an error message when upgrading 'pip' itself.  This error message can be safely ignored.
 
 The Quisk Documentation gives several ways to run the 'quisk' code.  
 
@@ -46,7 +46,7 @@ There are ways to run these files via shortcuts and/or file associations, but th
 
 The address management information can be modified using Quisk by using the Config button to bring up the configuration screen.  It has tabs for each radio you have defined.  In my case I have defined a radio I called 'HL2' so I click on this tab.  The following is what I see:
 
-[![quisk hl2 options](Address-Management-Python/Capture04.PNG)](Address-Management-Python/Capture04.PNG)
+[![quisk hl2 options](Address-Management-Quisk/Capture04.PNG)](Address-Management-Quisk/Capture04.PNG)
 
 We can see in the title bar that it reports the HL2 is using MAC address '00:1c:c0:a2:13:dd', code version 72, board ID 6, and IP address '192.168.1.30'.  The front panel LEDs indicate I am using DCHP, which is correct.  
 
