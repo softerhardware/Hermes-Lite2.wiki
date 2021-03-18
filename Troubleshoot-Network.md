@@ -56,7 +56,7 @@ To get an address, the client is expected to select an address in the range 169.
 
 Typically the HL2 will be connected to a computer or a network device that hosts a DHCP (dynamic host configuration protocol) server.   Pretty much every home WiFi router has a built-in DHCP server that is already set up to provide new IP addresses as new devices are discovered on its network.  This behavior makes it easy to move the HL2 to different IP networks.
 
-Note that SDR applications that support HL2 typically support network discovery of HL2 devices regardless of what their IP addresses are, so the HL2 should not require a known address.  The hermeslite2.py script supports the HL2's network discovery protocol, as does Quisk and SparkSDR. 
+Note that SDR applications that support HL2 typically support network discovery of HL2 devices regardless of what their IP addresses are, so the HL2 should not require a known address. 
 
 If you want an IP address that does not change, typically the DHCP server inside most routers can be configured to provide the same IP address for the HL2, given that you know the MAC address that the HL2 will use.  Pretty much every home WiFi router has a web-based configuration screen with a way to manage this built-in DHCP server it uses to assign IP addresses based on the MAC addresses presented by clients on its networks.  The HL2's default MAC address is determined by the FPGA code we call "gateware".
 
