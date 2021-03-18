@@ -1,6 +1,6 @@
 ## Introduction
 
-[SparkSDR](https://ihopper.org/radio/sparksdr2.htm) is a SDR application with a number of features:
+[SparkSDR](https://www.sparksdr.com) is a SDR application with a number of features:
   * You can connect to multiple radios at a time each with as many receivers as they support.
   * wspr, JT9-65 & FT8 decoding and encoding are built in using WSJTX, this avoids all vac & cat configuration issues .
   * low latency audio using linear interpolation to match the radio clock to the audio clock, this consumes very little cpu and seems fine for listening to audio, it may not be ideal for digital modes over vac but this is not an issue with the built in digital modes.
@@ -13,13 +13,13 @@
   * With a CVA9 fpga board and Hermes Lite it is no problem to simultaneously decode wspr, JT65/9, FT8 & psk on all bands below 30Mhz.
   * Radio frequency correction using network time protocol.
   * PSK31 decoder.
-  * SparkSDR runs on windows 7,8 and 10 and linux x64.
+  * SparkSDR runs on windows 7,8 and 10, linux x64, linux arm(rpi) and mac.
 
   SparkSDR has a [Google Group](https://groups.google.com/forum/#!forum/sparksdr) that may be used to address any issues you may encounter.
   
   ## Installing SparkSDR
 
-The [SparkSDR Downloads Page](https://ihopper.org/radio/sparksdr2.htm) shows the various software downloads available for different operating systems.  I chose [SparkSDR2_0_3_6_win32.zip](http://www.ihopper.org/radio/download.aspx?file=SparkSDR2_0_3_6_win32.zip) which was the newest version available that supports Windows 7+ at the time this page was written.
+The [SparkSDR Downloads Page](https://www.sparksdr.com/downloads) shows the various software downloads available for different operating systems.  I chose [SparkSDR2_0_3_6_win32.zip](http://www.ihopper.org/radio/download.aspx?file=SparkSDR2_0_3_6_win32.zip) which was the newest version available that supports Windows 7+ at the time this page was written.
 
 I downloaded the zip file to my Downloads folder (despite a few complaints from Chrome about malware), copied this file to a new folder, used right click -> Expand to unzip this into a new folder, then double-clicked on the 'SparkSDR' application.
 
