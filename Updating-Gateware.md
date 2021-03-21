@@ -25,6 +25,39 @@ Gateware update via ethernet is the only mechanism to write an application image
 [![quisk_gateware_update](pictures/quisk_gateware_update.png)](pictures/quisk_gateware_update.png)
 
 
+## Hermes Lite Python Module
+
+The [Hermes-Lite Python Module](https://github.com/softerhardware/Hermes-Lite2/tree/master/software/hermeslite) can be used to update the gateware by those comfortable with software development and command line tools.
+
+Once the Python environment and the Hermes Lite Python Module are installed (one example of doing this is [here](Address-Management-Python/Address-Management-Python), then you can use IDLE to load the module.  Then you can run the following commands in the IDLE Shell Window to install the **newest version** of gateware directly from GitHub:
+
+    import hermeslite
+    x = hermeslite.discover_first()
+    x.update_gateware_github()
+
+Make sure the output of the 'discover_first()' method indicates a HL2 device has been discovered.  If not, follow the troubleshooting section of this wiki.
+
+If you prefer to load a specific version of gateware from GitHub, run the following commands in the IDLE Shell Window instead:
+
+    import hermeslite
+    x = hermeslite.discover_first()
+    v = 'stable/20200529_71p3/hl2b5up_main/hl2b5up_main.rbf'
+    x.update_gateware_github(v)
+
+Note that the variable 'v' needs to be set to a file path relative to https://github.com/softerhardware/Hermes-Lite2/raw/master/gateware/bitfiles i.e. the 'bitfiles' folder in the master branch of the online HL2 github repo.
+
+
+If you prefer to load a specific version of gateware from a file you've created or downloaded, run the following commands in the IDLE Shell Window instead:
+
+    import hermeslite
+    x = hermeslite.discover_first()
+    f = 'hl2b5up_main/hl2b5up_main.rbf'
+    x.update_gateware(f)
+
+Note that the variable 'f' needs to be set to a file path relative to the current directory/folder containing a valid '.rbf' file.
+
+Again, please make sure the output of the 'discover_first()' method indicates a HL2 device has been discovered. 
+
 ## USB Blaster Clone
 
 This [Altera USB Blaster](https://www.ebay.com/itm/altera-Mini-Usb-Blaster-Cable-For-CPLD-FPGA-NIOS-JTAG-Altera-Programmer/200943750380) programming cable may be used to update the FPGA gateware. These are available from many sources found if one searches for [Altera USB Blaster](http://lmgtfy.com/?q=altera+usb+blaster). There are a variety of units, but the least expensive ones in the $3 to $7 range work fine. There are some issues with Windows 10 and STM-based models. Please see [this thread](https://groups.google.com/d/msg/hermes-lite/wCY4_vN7t8Y/D5_vkipYGgAJ) and [this thread](https://groups.google.com/d/msg/hermes-lite/g9vzzf84PGQ/g5xdpH5oAgAJ).

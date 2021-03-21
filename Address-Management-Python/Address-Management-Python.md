@@ -174,48 +174,6 @@ Use the instructions above to install Python and the Hermes Lite Python Module. 
 
 Make sure the output of the 'discover_first()' method indicates a HL2 device has been discovered.  If not, follow the troubleshooting section of this wiki.
 
-##  How do you update your firmware to the newest version from GitHub?
-
-TODO: Move this info to [Updating Gateware](Updating-Gateware)
-
-Use the instructions above to install Python and the Hermes Lite Python Module.  Then, use IDLE to load the module, then run the following commands in the IDLE Shell Window:
-
-    import hermeslite
-    x = hermeslite.discover_first()
-    x.update_gateware_github()
-
-Make sure the output of the 'discover_first()' method indicates a HL2 device has been discovered.  If not, follow the troubleshooting section of this wiki.
-
-##  How do you update your firmware to a specific version from GitHub?
-
-TODO: Move this info to [Updating Gateware](Updating-Gateware)
-
-Use the instructions above to install Python and the Hermes Lite Python Module.  Then, use IDLE to load the module, then run the following commands in the IDLE Shell Window:
-
-    import hermeslite
-    x = hermeslite.discover_first()
-    v = 'stable/20200529_71p3/hl2b5up_main/hl2b5up_main.rbf'
-    x.update_gateware_github(v)
-
-Note that the variable 'v' needs to be set to a file path relative to https://github.com/softerhardware/Hermes-Lite2/raw/master/gateware/bitfiles i.e. the 'bitfiles' folder in the master branch of the online HL2 github repo.
-
-Make sure the output of the 'discover_first()' method indicates a HL2 device has been discovered.  If not, follow the troubleshooting section of this wiki.
-
-##  How do you update your firmware using a file you've created or downloaded?
-
-TODO: Move this info to [Updating Gateware](Updating-Gateware)
-
-Use the instructions above to install Python and the Hermes Lite Python Module.  Then, use IDLE to load the module, then run the following commands in the IDLE Shell Window:
-
-    import hermeslite
-    x = hermeslite.discover_first()
-    f = 'hl2b5up_main/hl2b5up_main.rbf'
-    x.update_gateware(f)
-
-Note that the variable 'f' needs to be set to a file path relative to the current directory/folder containing a valid '.rbf' file.
-
-Make sure the output of the 'discover_first()' method indicates a HL2 device has been discovered.  If not, follow the troubleshooting section of this wiki.
-
 ##  What is the full help output for the Hermes Lite Python Module Discovery Object?
 
 Here it is, as of the time of this writing, March 2021.
