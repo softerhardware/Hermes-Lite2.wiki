@@ -86,6 +86,10 @@ For basic operation, the Hermes-Lite 2.0 is compatible with all software support
  * [Latest Hermes-Lite DLL](https://github.com/KV4TT/HermesIntf/releases/tag/V2.0)
  * [Group thread with more information](https://groups.google.com/g/hermes-lite/c/dR17sr206_0/m/ypcrOAeECAAJ)
 
+## [Hermes-Lite Python Module](software/hermeslite) 
+ * Should only be used by those comfortable with software development and command line tools
+ * Implements the discovery protocol used by Hermes-Lite
+ * Has methods for getting and setting various properties, updating gateware, etc.
 
 
 # Core Software Support
