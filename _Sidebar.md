@@ -14,6 +14,8 @@
   * [Protocol](Protocol)
   * [PureSignal](PureSignal)
   * [WSJT-X](Operating-WSJT-X-with-background-3-band-skimmer)
+* [Troubleshoot](Troubleshoot)
+  * [Troubleshoot Network](Troubleshoot-Network)
 * [Community Projects](Community-Projects)
   * [Contributor Guidelines](Contributor-Guidelines)
   * [Enabling EER PWM](Enabling-EER-PWM-Output)
