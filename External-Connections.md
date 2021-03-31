@@ -70,6 +70,39 @@ A summary of the LEDs meaning is in the picture below:
 
 [![hl2b8leds](pictures/hl2b8leds.jpg)](pictures/hl2b8leds.jpg)
 
+## ADC LED Operation During Transmission
+
+As above, two LEDs are used in Run Mode to show AGC operation:
+  * D4, labeled ADC-75/spd: ADC Level OK
+  * D5, labeled ADC-100/hw: ADC Clipping 
+
+The HL2 always operates in full duplex mode whether or not software is
+making use of that mode.  This means the receive path does pick up the
+transmitted signal and D4 (ADC-75) and D5 (ADC-100) LEDs can indicate RX
+clipping even during transmission.
+
+If the LNA gain is at the default +14 to +20 dB range, then you will
+usually see clipping during transmit.  
+
+Some SDR applications reduce the receive LNA gain during transmission.
+This impacts if clipping occurs and thus whether the ADC LEDs activate
+during transmission.
+
+PowerSDR, piHPSDR, LinHPSDR and perhaps other SDR applications have a
+separate setting for RX LNA gain (or attenuation from +20dB) and the
+software will switch to that gain setting during TX.
+
+Quisk and perhaps other SDR applications makes use of the the hardware
+managed TX LNA gain as described on the protocol wiki page to set two
+gain levels and then let the HL2 do the switching.  The hardware managed
+TX LNA gain is a HL2-specific protocol extension.
+
+At this point in time, it appears that SDR Console does not change the
+LNA gain during transmission nor uses the hardware managed TX LNA gain
+and hence your clipping during TX.  
+
+One reason for these two gain levels is that PureSignal needs a clean
+signal from the RX ADC during transmission, not one with clipping.
 
 ## External Clocks
 
