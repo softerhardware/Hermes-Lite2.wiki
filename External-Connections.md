@@ -70,13 +70,13 @@ A summary of the LEDs meaning is in the picture below:
 
 [![hl2b8leds](pictures/hl2b8leds.jpg)](pictures/hl2b8leds.jpg)
 
-## ADC LED Operation During Transmission
+### ADC LED Operation During Transmission
 
 As above, two LEDs are used in Run Mode to show AGC operation:
   * D4, labeled ADC-75/spd: ADC Level OK
   * D5, labeled ADC-100/hw: ADC Clipping 
 
-The HL2 always operates in full duplex mode whether or not software is
+The Hermes-Lite 2.0 always operates in full duplex mode whether or not software is
 making use of that mode.  This means the receive path does pick up the
 transmitted signal and D4 (ADC-75) and D5 (ADC-100) LEDs can indicate RX
 clipping even during transmission.
