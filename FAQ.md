@@ -49,6 +49,5 @@ See also the Wifi section of the [Troubleshoot Network](Troubleshoot-Network) pa
 
 ## I see a lower decode rate than expected using WSJT-X/FT8 and frequency drift is observed, any tips?
 
-Some Windows users have seen a WSJT-X FT8 decode rate 60%-70% lower than expected and frequency drift is observed in the WSJT-X waterfall.  This issue has been seen using multiple Thetis and PowerSDR versions.  Testing by monitoring a stable frequency indicated the RF appeared stable but WSJT-X's waterfall was showing frequency drift between transmit cycles. It was cured by checking the "Force" boxes under Setup/Audio/VAC1 VAC1 Monitor and confirming all the virtual audio devices were set to the same sample rates. The VB cables often default to 44.1K on my system so changed them to 48K is recommended, and if you are using VB Banana or similar, check its settings as well.
-
+Some Windows users have seen a WSJT-X FT8 decode rate 60%-70% lower than expected and frequency drift is observed in the WSJT-X waterfall.  This issue has been seen using multiple Thetis and PowerSDR versions.  Testing by monitoring a stable frequency indicated the RF appeared stable but WSJT-X's waterfall was showing frequency drift between transmit cycles. It was cured by checking the "Force" boxes under Setup/Audio/VAC1 VAC1 Monitor and confirming all the virtual audio devices were set to the same sample rates. The VB cables often default to 44.1K on my system and changing them to 48K is advised.  If you are using VB Banana or similar, check for similar settings.
 
