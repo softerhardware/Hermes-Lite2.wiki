@@ -96,27 +96,12 @@ Please see [this page](Address-Management-SparkSDR/Address-Management-SparkSDR)
 
 ### "Relay chatter" during transmit
 
-The relays on the HL2 energize when transmitting.  If data from the SDR application is dropped intermittently the relays will energize then de-energize, causing "chatter".
+The relays on the HL2 energize when transmitting.  If data from the SDR application is dropped intermittently the relays will energize then de-energize, causing "chatter".  There have been some changes to gateware over time to increase buffering.  Gateware 20201212_72p8 increased the TX buffer latency to 20 ms and PTT to 12 ms based on some feedback from SDR Console users. The max buffer size is now 70-80 ms.  Also, some SDR applications have settings to increase buffering.  For instance, with piHPSDR (github.com/dl1ycf) you can set the "PTT hang" to 5 ms and "TX latency" to 30 ms.  However, if your network is very lossy, these settings probably will not solve the problem, you will have to address the network loss instead.
 
-There have been some changes to gateware over time to increase buffering.  Gateware 20201212_72p8 increased the TX buffer latency to 20 ms and PTT to 12 ms based on some feedback from SDR Console users. The max buffer size is now 70-80 ms.
+Handling the case where the Hermes Lite is in transmit mode and the transmit buffer runs out of samples to transmit is an issue.  Ideally this should never happen, the SDR application and the network should be able to deliver samples at an appropriate speed then change back to receive mode.  With older gateware, Hermes Lite would just stay in transmit mode waiting for software to command it to go into receive mode. 
+ With updated gatewware, it waits the "PTT hang" time period then begins the process of going into receive mede.  In both cases the transmit signal is corrupted because the transmit buffer is empty so the Hermes Lite transmits quiet.
 
-Also, some SDR applications have settings to increase buffering.  For instance, with piHPSDR (github.com/dl1ycf) you can set the "PTT hang" to 5 ms and "TX latency" to 30 ms.
-
-However, if your network is very lossy, these settings probably will not solve the problem, you will have to address the network loss instead.
-
-Handling the case where the Hermes Lite is in transmit mode and the transmit buffer runs out of samples to transmit is an issue.
-
-Ideally this should never happen, the SDR application and the network should be able to deliver samples at an appropriate speed then change back to receive mode.
-
-With older gateware, Hermes Lite would just stay in transmit mode waiting for software to command it to go into receive mode.
-
-Currently, it waits the "PTT hang" time period then begins the process of going into receive mede.
-
-In both cases the transmit signal is corrupted because the transmit buffer is empty so the Hermes Lite transmits quiet.
-
-In the current case, the transmit quiet period is reduced and the user is made aware of the buffer empty problem by seeing and hearing the relays going back to receive mode.
-
-If you set the "PTT hang" time to 31ms and the TX buffer length to 50ms-60ms (which is just over half of the current TX buffer length) then any relay clicks you hear now indicate that there there are gaps with missing transmit samples which is the root problem to be addressed, presumably by improving the network or the SDR application or the operating system's performance.  Since most people are not developers, the first thing to look into is the network performance, however applications and operating systems often have settings that may be tuned for better performance or for reducing workload.
+In the current case, the transmit quiet period is reduced and the user is made aware of the buffer empty problem by seeing and hearing the relays going back to receive mode.  If you set the "PTT hang" time to 31ms and the transmit buffer length to 50ms-60ms (which is just over half of the current transmit buffer length) then any relay clicks you hear now indicate that there there are gaps with missing transmit samples which is the root problem to be addressed, presumably by improving the network or the SDR application or the operating system's performance.  Since most people are not developers the first thing to look into is the network performance, however applications and operating systems often have settings that may be tuned for better performance or for reducing workload.
 
 ### Poor performance or disconnections when Hermes Lite is accessed using WiFi
 
