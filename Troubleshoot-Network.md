@@ -104,13 +104,27 @@ Also, some SDR applications have settings to increase buffering.  For instance, 
 
 However, if your network is very lossy, these settings probably will not solve the problem, you will have to address the network loss instead.
 
-### Poor performance or disconnections when HL2 is accessed using WiFi
+Handling the case where the Hermes Lite is in transmit mode and the transmit buffer runs out of samples to transmit is an issue.
 
-Unlike other network gear which may have a dedicated processor and lots of processor memory, the HL2 only has a FPGA implementation for ethernet. This means that the HL2 can offer much lower communication latencies but is more susceptible to network packet delays or jitter. WIFI is notorious for longer latencies and higher jitter.
+Ideally this should never happen, the SDR application and the network should be able to deliver samples at an appropriate speed then change back to receive mode.
 
-WiFi connections often cause problems for low latency UDP connections, and these are the kind required by the Hermes Lite 2. Often faster WiFi routers are worse, as they "bunch up" the data for higher speed data bursts, and do "smart" spectrum sharing, which can cause large gaps in the UDP data streams.
+With older gateware, Hermes Lite would just stay in transmit mode waiting for software to command it to go into receive mode.
 
-Given these problems exist, it may be worthwhile to avoid using WiFi anywhere in the path between the HL2 and the SDR application.
+Currently, it waits the "PTT hang" time period then begins the process of going into receive mede.
+
+In both cases the transmit signal is corrupted because the transmit buffer is empty so the Hermes Lite transmits quiet.
+
+In the current case, the transmit quiet period is reduced and the user is made aware of the buffer empty problem by seeing and hearing the relays going back to receive mode.
+
+If you set the "PTT hang" time to 31ms and the TX buffer length to 50ms-60ms (which is just over half of the current TX buffer length) then any relay clicks you hear now indicate that there there are gaps with missing transmit samples which is the root problem to be addressed, presumably by improving the network or the SDR application or the operating system's performance.  Since most people are not developers, the first thing to look into is the network performance, however applications and operating systems often have settings that may be tuned for better performance or for reducing workload.
+
+### Poor performance or disconnections when Hermes Lite is accessed using WiFi
+
+Unlike other network gear which may have a dedicated processor and lots of processor memory, the Hermes Lite only has a FPGA implementation for ethernet. This means that it can offer much lower communication latency but is more susceptible to network packet delays or jitter. WiFi is notorious for longer latency and higher jitter.
+
+WiFi connections often cause problems for low latency UDP connections, and these are the kind required by the Hermes Lite. Often faster WiFi routers are worse, as they "bunch up" the data for higher speed data bursts, and do "smart" spectrum sharing, which can cause large gaps in the UDP data streams.
+
+Given these problems exist, it may be worthwhile to avoid using WiFi anywhere in the path between the Hermes Lite and the SDR application.
 
 ## Glossary
 
