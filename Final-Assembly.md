@@ -3,7 +3,7 @@ The Hermes-Lite 2.0 main board, the N2ADR filter companion board, and the recomm
 
 ## Hermes-Lite 2.0 Main Board
 
-Below is a picture of what is included with the Hermes-Lite 2.0 main board purchase. The heat sinks should be attached to the FPGA and AD9866 as seen in later pictures. The wire is optional and is included should you wish to rewind T3, the TX balun, for slighly more power as described in the [Build8 Notes](Build8-Notes). The wire is special as it has thin insulation which can withstand heat.
+Below is a picture of what is included with the Hermes-Lite 2.0 main board purchase. The heat sinks should be attached to the FPGA and AD9866 as seen in later pictures. The wire is optional and is included should you wish to rewind T3, the TX balun, for slighly more power as described in the [Build8 Notes](Build8-Notes). This should not be needed for recent builds. The wire is special as it has thin insulation which can withstand heat.
 
 [![hl2_kit](pictures/hl2_kit.jpg)](pictures/hl2_kit.jpg)
 
