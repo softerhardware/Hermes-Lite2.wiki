@@ -12,7 +12,7 @@ Please keep in mind the first answer to the first FAQ question: "The Hermes-Lite
 
 ### Is it the hardware?
 
-The first thing you might want to do is figure out if you are experiencing a hardware problem or a software or network problem.  Note that all the factory made units are tested for proper operation before they leave the factory.  **Regardless, it is a good idea to troubleshoot the hardware first then move on to the network and finally the software.**  It provides very reliable indications of what it thinks is going on.
+The first thing you might want to do is figure out if you are experiencing a hardware problem or a software or network problem.  Note that all the factory made units are tested for proper operation before they leave the factory.  **Regardless, it is a good idea to troubleshoot the hardware first then move on to the network and finally the software.**  This is because the hardware provides very reliable indications of what it thinks is going on.
 
 The best way to troubleshoot the hardware is to use the LEDs on the front panel.  These LEDs are described on our [external connections page](https://github.com/softerhardware/Hermes-Lite2/wiki/External-Connections).  This section focuses on using those LEDs to troubleshoot network issues.  Below is the same picture you will find on that page:
 
@@ -32,7 +32,7 @@ I recommend skipping over D3 for now to look at the next LED, D4, labeled "ADC-7
   
 **If D4 is off**, the Ethernet link speed negotiation has failed, or the path between the FPGA and the Ethernet chip has failed.  Since this path is tested at the factory, chances are that this is an issue with poor signalling at the Ethernet physical interface and is thus a hardware problem that needs to be resolved.
 
-**If D4 is off or flashing**, Ethernet link speed negotiation has succeeded at either 100 Mbps rate (flashing) or 1 Gbps (on) rate.  We can be confident this is not a hardware issue.
+**If D4 is on or flashing**, Ethernet link speed negotiation has succeeded at either 100 Mbps rate (flashing) or 1 Gbps (on) rate.  We can be confident this is not a hardware issue.
 
 ### Is it a problem with IP address assignment?
 
