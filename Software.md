@@ -37,11 +37,12 @@ For basic operation, the Hermes-Lite 2.0 is compatible with all software support
  * Defacto standard for openhpsdr protocol 1
  * Includes PureSignal support
 
-## [Thetis](https://github.com/mi0bot/OpenHPSDR-Thetis/releases/download/v2.8.12-beta1/Thetis_2_8_12-beta1.zip)
+## [Thetis](https://github.com/mi0bot/OpenHPSDR-Thetis/releases/download/v2.8.12-beta4/Thetis_2_8_12-beta4.zip)
 
  * Experimental support by MI0BOT. See [this thread](https://groups.google.com/g/hermes-lite/c/dGGOPgxM0is/m/3ju6toNKBwAJ)
 
 * [Thetis set-up details](Thetis-Setup)
+* [Thetis I2C Control Panel](Thetis-I2C-Control)
 
 ## [LinHPSDR](https://github.com/g0orx/linhpsdr)
 
