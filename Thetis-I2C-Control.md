@@ -2,6 +2,7 @@
 
 Thetis has been updated to allow direct user control of the two I2C buses on the Hermes-Lite2. This control will allow changes to be made to the programmable clock generator, the digital POT controlling the PA bias, N2ADR filter board or any other device which may be added to the I2C buses in the future. It is possible that you may accidentally change the PA bias and destroy your devices if you don't know exactly what you are doing - you have been warned. This control's main purpose is to allow experimenters to change parameters in any of the I2C devices, particularly the programmable clock generator.   
 
+# Setup|General|F/W Set
 
 The control has been placed on the F/W Set panel in setup.
 
@@ -19,7 +20,7 @@ Data locations within a device are selected via the Reg/Control spin boxes. They
 
 The Read button initiates a read and the results are displayed in the two boxes below the button. The right box displays the byte at the given address and the left, the data in the address+1.
 
-The write button has an enable tick box to avoid accidental writes. The data to be written is entered in the Write Data spin box and the operation is initiated with the write button. There is no automatic read back of the written data, so it is recommended that any values written should be read back for verification. Sometimes how this is done is not as obvious as you would think - more on this later.  
+The write button has an enable tick box to avoid accidental writes. The data to be written is entered in the Write Data spin box and the operation is initiated with the Write button. There is no automatic read back of the written data, so it is recommended that any values written should be read back for verification. Sometimes how this is done is not as obvious as you would think - more on this later.  
 
 # Programmable Clock Generator  
 
@@ -45,9 +46,9 @@ The panel above shows a NV write. Notice that the lower nibble is 0x0 specifying
 
 ![](pictures/thetis/setup-general-firmware-i2c-nv-write-read.jpg) 
 
-As previous mentioned, a read after a write s required to verify that the correct data had been written. Notice in the above panel that the lower nibble had to be changed back to 0xc (1100) in order to read the data. This makes this device a little bit more awkward to work with.
+As previous mentioned, a read after a write is required to verify that the correct data had been written. Notice in the above panel that the lower nibble had to be changed back to 0xc (b1100) in order to read the data. This makes this device a little bit more awkward to work with.
 
-There is no real need to read/write the filter switch on the N2ADR boards, as it is already controlled in the Thetis software. In the future there may be additional companion boards developed using I2C devices. This control panel will allow developers to test new circuits and if the companion boards become mainstream, Thetis can be update to expose the new functionality.    
+There is no need to read/write the filter switch on the N2ADR boards, as it is already controlled in the Thetis software. In the future there may be additional companion boards developed using I2C devices. This control panel will allow developers to test new circuits and if the companion boards become mainstream, Thetis can be update to expose the new functionality.    
 
 
 
