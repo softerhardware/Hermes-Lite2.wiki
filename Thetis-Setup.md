@@ -9,7 +9,7 @@ The openHPSDR Thetis program now supports protocol 1 and so can be used with the
 
 # Setup|General|F/W Set
 
-![](pictures/thetis/setup-general-firmware.jpg) 
+![](pictures/thetis/setup-general-firmware-i2c.jpg) 
 
 * Select RX1 Sample Rate of 384000.
 * Hermes Lite Options allows for hardware specific changes to be made.
