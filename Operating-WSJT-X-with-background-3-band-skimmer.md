@@ -23,7 +23,7 @@ Then setup WSJT-X
 I find it helpful to use [pskreporter](https://pskreporter.info/) to visualize what is happening on the three different bands.
 
 Links to software used:
-* [SparkSDR](https://ihopper.org/radio/index.htm)
+* [SparkSDR](https://www.sparksdr.com/)
 * [WSJT-X](https://physics.princeton.edu/pulsar/K1JT/wsjtx.html)
 * [VB-Cable](https://www.vb-audio.com/Cable/)
 
