@@ -120,11 +120,60 @@ The register values below are addresses in the Hermes-Lite 2 space as defined on
 
 By default, all commands sent to the master are sent to the slave and executed by both units in lock step. It is possible to route one command only to the master or slave. There are three 0x7f sent before every command packet. Bits 1 and 0 of the the third 0x7f are a destination mask. Set bit 0 for the command to be sent to the master. Set bit 1 for the command to be sent to the slave. By default 0x7f sets both bits and commands are sent to both units.
 
- 
+# 10 MHz External Clock 
 
+It has been shown that a 10 MHz clock from a GPS disciplined oscillator
+(GPSDO) can be fed into the CL1 port and the Hermes Lite can be commanded
+to use that source using the hermeslite.py script to generate the 76.8MHz
+clock that it uses internally.  Care must be used to not overdrive the CL1
+input to the VersaClock chip otherwise it may be damaged.  Many GPSDOs 
+provide 5V output whereas HL2 requires 3.3V input.
 
+The key to dynamically switching the clock source is to always supply a
+legitimate clock (80MHz or less) to the AD9866. The clock can't stop. Even
+so, sometimes the AD9866 PLL no longer locks and then no clock is sent to
+the FPGA. It has been found that both the internal and external clocks
+have to be enabled for a short time so that neither clock was stopped
+during the switch. 
 
+The following code can be added to hermeslite.py and invoked to dynamically 
+switch the clock source from the internal crystal to the 10 MHz signal on CL1:
 
+```python
+  def enable_cl1_10mhz(self):
+    """Use 10MHz CL1 as input to PLL1 and then to AD9866"""
+    # Multiplying 10MHz by 288 will give us the desired 2880.0MHz VCO.
+    # We then need to use the output divider (18.75 * 2) to get us down
+    # to the required 76.8 MHz.
 
+    self.write_versa5(0x10,0xc0) ## Enable xtal and clock
+    self.write_versa5(0x13,0x03) ## Switch to clock
+    self.write_versa5(0x10,0x40) ## Enable clock input only, won't lock to master
 
+    # Output Divider 1
+    self.write_versa5(0x2d,0x01) ## Change top divider to 0x012
+    self.write_versa5(0x2e,0x20)
+    self.write_versa5(0x22,0x03) ## Change fractional divider to 0x3000000
+    self.write_versa5(0x23,0x00)
+    self.write_versa5(0x24,0x00)
+    self.write_versa5(0x25,0x00)
+
+    # PLL multiplier
+    self.write_versa5(0x19,0x00) ## Change fractional multiplier to 0x000000
+    self.write_versa5(0x1A,0x00)
+    self.write_versa5(0x1B,0x00)
+    self.write_versa5(0x18,0x00) ## Change top multiplier to 0x120. LSB first to prevent VCO > 2900MHz
+    self.write_versa5(0x17,0x12)
+```
+
+The Quisk software has a built-in frequency meter which can be used to
+measure the frequency of station WWV by clicking the menu button next to
+its S-meter and selecting the average time.  When doing so with the Hermes
+Lite using its internal crystal, "Frequency 2" results in 10,000,001.78 Hz, 
+with the 8 occasionally going up to 9 before going back.  1.78 Hz error
+at 10 MHz (~0.18ppm) with the internal crystal is quite good.  When using
+the GPSDO connected to CL1, the output is locked right on 10,000,000.00
+Hz and doesn't deviate.
+
+Ref: https://groups.google.com/g/hermes-lite/c/v6EqUb4QGns/m/ott2USEeAgAJ
 
