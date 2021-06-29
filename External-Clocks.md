@@ -88,46 +88,16 @@ To switch back to the local crystal oscillator, please program:
 | 0x17 | 0x04 | FB_intdiv[11:4] Adjust multiplication for new 38.4MHz reference |
 | 0x18 | 0x40 | FB_intdiv[3:0] |
 
-
-
-# Gateware RX Synchronization
-
-Besides synchronizing clocks, all delay elements in the gateware receive path as well as numerical oscillators must be synchronized.
-
-## HL2 Link
-
-Two HL2s must be linked as shown below. Note that on one HL2 the red wire of the 6-pin ribbon cable is on the right and the other HL2 has it on the left. The red wire must be on opposite sides for each HL2.
-
-One HL2 is designated as the master and must have an ethernet connection. The master HL2 sends a clock signal to the secondary HL2. This requires a 50Ohm SMA short coax connection from CL2 on the master to CL1 on the secondary HL2. The secondary HL2 may or may not be connected to ethernet.
-
-[![hl2link](pictures/hl2link.jpg)](pictures/hl2link.jpg)
-
-## Synchronization Process
-
-The register values below are addresses in the Hermes-Lite 2 space as defined on the [Protocol](Protocol) wiki page. All writes are sent to the designated master unit. Only the master unit needs to be connected to the network.
-
-| HL2 Register | Value | Description |
-| ---------| ----- | ----------- |
-| 0x39 | 0x0000_000b | Enable the clock output on the master unit |
-| 0x39 | 0x0000_0900 | Designate and enable master unit, the slave unit should train and show connected LED status |
-| 0x39 | 0x0000_0080 | Reset all filter pipelines in both units |
-| 0x39 | 0x0081_0000 | Specify which receivers are locked, all frequency changes will then be synchronized |
-|      |             | Send frequency updates to all receivers to force loading of NCO frequency register |
-| 0x39 | 0x0000_0090 | Align all NCOs in both units |
-
-
-## Command Routing
-
-By default, all commands sent to the master are sent to the slave and executed by both units in lock step. It is possible to route one command only to the master or slave. There are three 0x7f sent before every command packet. Bits 1 and 0 of the the third 0x7f are a destination mask. Set bit 0 for the command to be sent to the master. Set bit 1 for the command to be sent to the slave. By default 0x7f sets both bits and commands are sent to both units.
-
-# 10 MHz External Clock 
+## Use CL1 with 10 MHz External Clock 
 
 It has been shown that a 10 MHz clock from a GPS disciplined oscillator
 (GPSDO) can be fed into the CL1 port and the Hermes Lite can be commanded
 to use that source using the hermeslite.py script to generate the 76.8MHz
 clock that it uses internally.  Care must be used to not overdrive the CL1
 input to the VersaClock chip otherwise it may be damaged.  Many GPSDOs 
-provide 5V output whereas HL2 requires 3.3V input.
+provide 5V sine wave output whereas HL2 requires a 3.3V square wave input; 
+a 50 ohm SMA attenuator of at least 6 dB will reduce the voltage from a 5V 
+source to a level that will not damage the chip.
 
 The key to dynamically switching the clock source is to always supply a
 legitimate clock (80MHz or less) to the AD9866. The clock can't stop. Even
@@ -176,4 +146,35 @@ the GPSDO connected to CL1, the output is locked right on 10,000,000.00
 Hz and doesn't deviate.
 
 Ref: https://groups.google.com/g/hermes-lite/c/v6EqUb4QGns/m/ott2USEeAgAJ
+
+
+# Gateware RX Synchronization
+
+Besides synchronizing clocks, all delay elements in the gateware receive path as well as numerical oscillators must be synchronized.
+
+## HL2 Link
+
+Two HL2s must be linked as shown below. Note that on one HL2 the red wire of the 6-pin ribbon cable is on the right and the other HL2 has it on the left. The red wire must be on opposite sides for each HL2.
+
+One HL2 is designated as the master and must have an ethernet connection. The master HL2 sends a clock signal to the secondary HL2. This requires a 50Ohm SMA short coax connection from CL2 on the master to CL1 on the secondary HL2. The secondary HL2 may or may not be connected to ethernet.
+
+[![hl2link](pictures/hl2link.jpg)](pictures/hl2link.jpg)
+
+## Synchronization Process
+
+The register values below are addresses in the Hermes-Lite 2 space as defined on the [Protocol](Protocol) wiki page. All writes are sent to the designated master unit. Only the master unit needs to be connected to the network.
+
+| HL2 Register | Value | Description |
+| ---------| ----- | ----------- |
+| 0x39 | 0x0000_000b | Enable the clock output on the master unit |
+| 0x39 | 0x0000_0900 | Designate and enable master unit, the slave unit should train and show connected LED status |
+| 0x39 | 0x0000_0080 | Reset all filter pipelines in both units |
+| 0x39 | 0x0081_0000 | Specify which receivers are locked, all frequency changes will then be synchronized |
+|      |             | Send frequency updates to all receivers to force loading of NCO frequency register |
+| 0x39 | 0x0000_0090 | Align all NCOs in both units |
+
+
+## Command Routing
+
+By default, all commands sent to the master are sent to the slave and executed by both units in lock step. It is possible to route one command only to the master or slave. There are three 0x7f sent before every command packet. Bits 1 and 0 of the the third 0x7f are a destination mask. Set bit 0 for the command to be sent to the master. Set bit 1 for the command to be sent to the slave. By default 0x7f sets both bits and commands are sent to both units.
 
