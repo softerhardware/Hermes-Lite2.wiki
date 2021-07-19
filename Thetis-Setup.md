@@ -4,7 +4,7 @@ The openHPSDR Thetis program now supports protocol 1 and so can be used with the
 
 ![](pictures/thetis/setup-general-hardware.jpg) 
 
-* Select MERMES LITE for the Radio Model.
+* Select HERMES LITE for the Radio Model.
 * Select your Region to get the correct band plan for your location.
 
 # Setup|General|F/W Set
