@@ -37,4 +37,9 @@
  * [DL1YCF web page](http://dl1ycf.darc.de) with additional Hermes-Lite 2 reports
 
 
+## Presentations and Other Documentation
+
+ * [PA3FUN presentation](https://www.rfseminar.nl/cms/wp-content/uploads/2021/02/Christiaan_PA3FUN_over_de_Hermes-lite_2.pdf)
+ * [N6QW blog](http://n6qw.blogspot.com/2020/10/new-technology-for-2020-hermes-lite-20.html)
+ * [KF7O presentation](https://www.youtube.com/watch?v=qlgq52IIUo8&t)
 
