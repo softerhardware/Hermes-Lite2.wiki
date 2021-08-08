@@ -41,8 +41,8 @@
 
  * [PA3FUN presentation](https://www.rfseminar.nl/cms/wp-content/uploads/2021/02/Christiaan_PA3FUN_over_de_Hermes-lite_2.pdf)
  * [N6QW blog](http://n6qw.blogspot.com/2020/10/new-technology-for-2020-hermes-lite-20.html)
- * [KF7O presentation](https://www.youtube.com/watch?v=qlgq52IIUo8&t)
- * [forum.sdr-radio] (https://forum.sdr-radio.com:4499/viewforum.php?f=15&sid=d814068b13f2a62ebb58884515de5d38)
- * [Ham Radio Singapore] (https://hamradiosg.com/whats-new-hermes-lite-2-0-5w-sdr/)
- * [M0SPN] (https://www.m0spn.co.uk/2020/01/08/hermes-lite-2-sdr-transceiver/)
+ * [KF7O presentation](https://www.youtube.com/watch?v=qlgq52IIUo8&t) ( [slides](https://drive.google.com/open?id=1JvyX-ixEId9v8GD1DuFrKUxupTHkTW4A6mcX0O9TRrI) )
+ * [forum.sdr-radio](https://forum.sdr-radio.com:4499/viewforum.php?f=15&sid=d814068b13f2a62ebb58884515de5d38)
+ * [Ham Radio Singapore](https://hamradiosg.com/whats-new-hermes-lite-2-0-5w-sdr/)
+ * [M0SPN](https://www.m0spn.co.uk/2020/01/08/hermes-lite-2-sdr-transceiver/)
 
