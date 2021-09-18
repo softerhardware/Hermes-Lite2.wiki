@@ -11,6 +11,7 @@
  * [PA3GSB's Radioberry](https://github.com/pa3gsb/Radioberry-2.x) with tight Raspberry Pi integration
  * [ZL2APV's Diode-Switched Filter Board](https://github.com/radi8/HL_TX-RX_Filters)
  * [EA4GPZ's Hardrock-50 Amp Setup](http://destevez.net/2018/01/interfacing-the-hardrock-50-hf-amplifier-to-the-hermes-lite-2)
+*  [Hardrock-50 interface kits from AK3Q](http://bit.ly/HL2-HR50)
  * [Alex Pressl's HL2 Breadboard](https://github.com/pressla/HL2_Extension_Jumper)
  * [Alex Pressl's HL2 I2C Extender](https://github.com/pressla/I2C-Bus-extender)
  * [5B4AMO's HL2 to EB300/EB500 Interface](https://easyeda.com/martyn.osborn/eb103_interface)
