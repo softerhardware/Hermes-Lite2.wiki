@@ -6,6 +6,7 @@
    * [KiCAD Design Files](https://github.com/softerhardware/Hermes-Lite2/tree/master/hardware/companions/n2adr)
  * [DB9MAT's HL2-MRF101](https://github.com/mathisschmieder/HL2-MRF101)
  * [M5EVT's HL2_XVTR](https://github.com/m5evt/hl2_xvtr)
+ * [M5EVT's HL2 external PA monitoring](https://github.com/m5evt/hl2_extpamon)
  * [DL9LJ's HL2 with 300W PA](https://github.com/dl9lj/pa)
  * [EA3IGT's HL20PA70](https://github.com/ea3igt/HL2-PA70)
  * [PA3GSB's Radioberry](https://github.com/pa3gsb/Radioberry-2.x) with tight Raspberry Pi integration
