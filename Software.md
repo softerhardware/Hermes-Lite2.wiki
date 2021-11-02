@@ -67,7 +67,7 @@ For basic operation, the Hermes-Lite 2.0 is compatible with all software support
    * Open source
    * Runs on Linux, targets the Raspberry Pi
 
- * [PiHPSDR and FLDIGI setup on Raspberry Pi with PulseAudio](https://github.com/n7ihq/piHPSDR) by N7IHQ
+ * [piHPSDR and FLDIGI setup on Raspberry Pi with PulseAudio](https://github.com/n7ihq/piHPSDR) by N7IHQ
 
 ## [hl2_tcp](https://github.com/hotpaw2/hl2_tcp)
 
