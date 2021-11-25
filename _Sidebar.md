@@ -22,6 +22,7 @@
 * [Performance Tests](Performance-Tests)
   * [Receiver Simulation](Receiver-Simulation)
   * [N2ADR Filter Board](N2ADR-Filter-Board-Plots)
+* [Future Projects](Future-Projects)
 * Archive
   * [Options](Options)
   * [Releases](Releases)
