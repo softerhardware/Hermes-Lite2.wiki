@@ -73,3 +73,45 @@ The Hermes-Lite 2.1 with Trion T120 would not be a complete redesign of the curr
 
 # Hermes-Nano
 
+The Hermes-Nano idea is a very inexpensive small board which can serve as the core ADC/DAC plus decimation/interpolation engine of SDR transceiver projects. The concept is similar to what the [Raspberry Pi Pico](https://www.raspberrypi.com/news/raspberry-pi-silicon-pico-now-on-sale/) does for the RP2040 MCU and the [Teensy 4.X](https://www.pjrc.com/store/teensy41.html) does for the NXP MIMXRT1062 MCU. A maker could buy their own RP2040 or MIMXRT1062 chips and incorporate one of these into a project, but it is much easier to incorporate a Pico or Teensy or one of the many other MCU boards. These MCU boards don't do much specific, but they are setup with libraries, examples, support and other facilities to make them easy for makers to incorporate into their own projects. The Hermes-Nano would fill a similar purpose but for projects which need an inexpensive SDR core.
+
+## Basic Architecture
+
+The Hermes-Nano would consist of a single AD9865 or AD9866 coupled with an Efinix [T20](https://www.digikey.com/en/products/detail/efinix-inc/T20F256C3/10654501) FPGA which costs less than $10. There would be no Versa clock generator, but instead a crystal or oscillator directly connected to the AD9865/AD9866 as seen on the radioberry and tested on some customized Hermes-Lite 2.0 units. There would be a [uFL](https://www.adafruit.com/product/1661) connector for alternate external clock input and an easy way to manually disconnect the onboard oscillator if the external clock is preferred. External power of 5V would be expected and regulators to 3.3V and 1.2V for the AD9866/AD9865 and FPGA would be on the board. There would be no RF filters on the board. Instead, the board would have castellated holes on all edges or low profile common and inexpensive board-to-board interconnect and is meant to be soldered or connected to another board. The Hermes-Nano board would be as small as possible to ease shipping and manufacturing. With an AD9865, the estimated price is in the $50-$65 range, and with an AD9866 in the $60-$75 range.
+
+## Carrier Boards
+
+No communication method to a host PC or microcontroller has been specified. Instead, the Hermes-Nano board will expose an ample number of pins for a communication method on the maker's larger board. Furthermore, there will be a library of gateware variants and IPs to support a number of common communication methods. To facilitate discussion, let us refer to this larger board which incorporates the Hermes-Nano, communication method plus possibly filters, amps, and other support components as the carrier board. Some possible carrier boards are:
+
+ 1. A carrier board which is a cape for a commonly available [FT2232HL development board](https://www.amazon.com/FT2232HL-Development-Board-FT2232H-Mini/dp/B082NJD1LG). This would leverage the work done for the [radioberry juice board](http://www.pa3gsb.nl/2021/05/31/radioberry-juice/). The FPGA is programmed via the FT2232HL JTAG interface. Communication to the HOST PC is via USB 2.0 at bandwidth greater than 300Mbs. The carrier board could also include footprints for simple filters so that the carrier board and this FT2232HL board could be used immediately for receive. Future carrier boards could include the FT2232HL directly on the carrier board when these FTDI parts are readily available again.
+ 2. A carrier board which is a cape for a Raspberry Pi. Recent developments with the [CaribouLite SDR](https://github.com/cariboulabs/cariboulite#smi-interface) include proven open source code and RTL to use the secondary memory interface (SMI) on the Raspberry Pi. More information about the SMI can be found one the CaribouLite link, but the high-level description is a bidirectional data link with a Raspberry Pi in the 500Mbps bandwidth range which requires no additional chips, just enough pins on the FPGA. This is about the same bandwidth as USB 2.0 but would be a dedicated link.
+ 3. A carrier board which includes a socket for a Teensy 4.0 or 4.1. This would leverage the work of the [CW Keyer](https://github.com/softerhardware/CWKeyer) project and would be progress towards a standalone transceiver built around a Teensy 4.1, which is capable of running simple standalone SDR software. Communication with the Teensy would be via quad SPI or FPGA-emulation of a common memory device which the Teensy already supports. This would provide greater than 100Mbps bandwidth.
+ 4. A carrier board which allows connection to an inexpensive (<$2) LAN8720 100Mbps ethernet connection. This would leverage work done for the [original Hazelnut](https://groups.google.com/g/hermes-lite/c/_xhZanzt9KE/m/SqQuimxHCAAJ) as well as the existing ethernet support in the Hermes-Lite 2.0. A more advanced carrier board could also include a RGMII ethernet PHY for gigabit support.
+
+ Example carrier boards complete with KiCAD files for 1,2 and 4 above would be made available on github. They would also be available to order (unpopulated) from Makerfabs along with the Hermes-Nano. They would be very inexpensive 4 layer boards and easy for a maker to build up. These would be starter boards and allow for immediate basic RF use. The intent is for the community to build up more interesting and sophisticated carrier boards over time, while the Hermes-Nano is developed to support more required interfacing scenarios and better internal DSP.
+
+## IO Pins
+
+ A goal is to keep the number of external pins on the Hermes-Nano low but use all available space on all edges of the Hermes-Nano for pins. Basic interfacing with the Hermes-Nano would include:
+
+  * 4 pins for JTAG programming of the FPGA.
+  * 18-20 pins targetting high speed communication to a host. This is enough pins to support any of the methods described above.
+  * 5-10 pins targetting carrier board use. This would include i2c master from the FPGA for filter switching, pin for RX/TX switching, pin for EER PWM generation, and other uses.
+  * 2 pins IAMP RF output
+  * 2 pins TXDAC RF output
+  * 2 pins ADC input
+  * 1 uFl alternate clock input
+  * 1 uFl clock output
+  * 4 or more ground pins for good grounding
+  * 1 or 2 3.3V or 5V power input pins
+
+This is a total of 38 to 46 pins. For comparison, the Raspberry Pi Pico has 43 pins plus a USB connector.
+
+## MIPI Option
+
+One interesting option with the Efinix FPGAs is to use a part with [hardened MIPI CSI-2 and D-PHY interfaces](https://www.efinixinc.com/products-devkits-triont20-mipi.html). This could conceivably allow much higher bandwidth (2 Gbps is practical with 2 lanes found on most RPis) with a Raspberry Pi. Now that the Raspberry Pi 4 is [Vulkan 1.1 compliant](https://www.cnx-software.com/2021/10/27/raspberry-pi-4-achieves-vulkan-1-1-conformance-gets-up-to-60-gpu-performance-boost/), it should be possible to use the GPU and [VkFFT](https://github.com/DTolm/VkFFT) to do more interesting DSP on the Raspbery Pi with this extra data. From the FPGA point of view, it is easy to pack data with some padding into a specific video format, where pixel data represents ADC samples, and send it to the RPi. It is probably a bigger job on the RPi software and driver side to use this data.
+
+The Efinix FPGAs with hardened MIPI only appear in devices with denser pitched ball grids. This may complicate fabrication. Also, there are additional power supply and power sequencing requirements to use MIPI. Finally, extra FPC connectors must be added to connect CSI-2.
+
+The current MIPI CSI-2 IP only speaks one way to the Raspberry Pi's camera interface. Although the Raspberry Pi does have a DSI display interface, that does not interface easily with the Efinix hardened IPs. The Efinix CSI-2 IP can be either TX or RX, so multiple Hermes-Nano boards could be daisy chained before the last jump to the Raspberry Pi.
+
