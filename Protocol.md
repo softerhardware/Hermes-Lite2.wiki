@@ -117,6 +117,20 @@ Please refer to the [original openHPSDR protocol](https://github.com/TAPR/OpenHP
 | 0x3d | [7:0] | I2C2 data (only for write) |
 | 0x3f | [31:0] | Error for responses |
 
+### I2C Read and Write
+
+The Hermes-Lite2 has two I2C buses at ADDR 0x3c and 0x3d. To read from an I2C bus, the RQST bit C0[7] must be set. So a read request looks like this:
+
+ * c0[7] one, ADDR either 0x3c or 0x3d depending on which bus is addressed.
+ * The next byte is 0x07 to read.
+ * The next byte is the 7-bit I2C address of the device, with continue or stop in the most significant bit. This bit is not currently used but should be "stop" for future compatibility.
+ * The next byte is the register or control number in the device.
+ * The next byte is not used for a read.
+
+Note that there are three addresses, the address of the bus, the I2C address of the device on the bus and the register or control number in the device. The Hermes will then request four bytes of data from the I2C device and return the data in C1, C2, C3 and C4. Bit C0[7] ACK will be set in the response and there can be an error response. See below for ACK equal to one. A simple I2C device may just return the same register value four times. Or the device may keep an index and return four different bytes.
+
+An I2C write is similar. Using C0[7] to request a response is optional. Otherwise the bytes are the same as a read except that the second byte is 0x06 to write and the last byte is the data to write to the register of the device. The Hermes only supports one-byte writes at this time.
+
 
 ### LNA Gain
 
