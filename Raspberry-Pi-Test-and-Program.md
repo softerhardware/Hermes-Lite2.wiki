@@ -6,6 +6,8 @@ This page describes how to use a Raspberry Pi to test and program a new Hermes-L
 
  1. Copy the Raspberry Pi Image to an SD card, size 4GB or larger. [BalenaEtcher](https://www.balena.io/etcher/) works well. See the [Raspberry Pi Documentation](https://www.raspberrypi.org/documentation/installation/installing-images/) for more details.
 
+ 1. Boot your Raspberry Pi with this image once while connected to the internet. There is an icon on the desktop to update Hermes-Lite files. Double-click on this icon to make sure you have the latest gateware images.
+
 
 ## Setup Raspberry Pi
 
