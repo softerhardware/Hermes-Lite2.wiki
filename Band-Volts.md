@@ -1,5 +1,7 @@
 The Fan PWM output of the Hermes-Lite can be re-purposed to provide a DC voltage which represents the current transmission band. The output circuitry of the Fan PWM has also been re-purposed to provide a filtered DC voltage. 
 
+The output has been designed to drive the band control input of the XPA125B amplifier which has an input impedance of about 90K ohms.  
+
 # Circuit
 
 ![](pictures/BVCircuit.jpg) 
@@ -12,7 +14,8 @@ Two additional resistors have been added to the circuit and C4 has been increase
 | --------- | -------- | --------- |
 | Q1 | 1 | [DTC144E](https://www.digikey.com/products/en?keywords=ddtc144tuadict-nd) |
 | Q2 | 1 | [IRLM6402](https://www.digikey.com/products/en?keywords=irlml6402pbfct-nd) |
-| R1 | 1 | [10K 0805](https://www.digikey.com/product-detail/en/yageo/RC0805FR-0710KL/311-10.0KCRCT-ND/730482) |
+| Q2 (alt) | 1 | [PMV50UPE](https://www.digikey.co.uk/en/products/detail/nexperia-usa-inc/PMV50UPE-215/3679494) |
+| R1 | 1 | [2K1 0805](https://www.digikey.co.uk/en/products/detail/yageo/RC0805FR-072K1L/727670) |
 | R18 | 1 | [1K 0805](https://www.digikey.com/product-detail/en/yageo/RC0805FR-071KL/311-1.00KCRCT-ND/730391) |
 | R19 | 1 | [5k1 0805](https://www.digikey.com/en/products/detail/yageo/RC0805FR-075K1L/311-5.10KCRCT-ND/727988) |
 | R20 | 1 | [511 0805](https://www.digikey.com/en/products/detail/yageo/RC0805FR-07511RL/728018) |
@@ -60,4 +63,3 @@ The output voltage for a particular band is given in the following table, with t
 | 21.0 MHz |   1840    |  1836  |
 | 24.0 MHz |   2070    |  2048  |
 | 28.0 MHz |   2300    |  2257  |
-
