@@ -18,40 +18,21 @@ This page describes how to use a Raspberry Pi to test and program a new Hermes-L
 
 ## Connect Raspberry Pi to Hermes-Lite 2.0
 
-[YouTube Video](https://www.youtube.com/watch?v=iOxb9QwSIJU) of the connection process.
 
- 1. You will be making ten pin-to-pin connections between the Raspberry Pi (RPi) GPIO pins and the pins of CN1 adjacent to the Cyclone IV E FPGA (U2) on the Hermes-Lite 2.0 (HL2). Use 200mm or shorter dual female jumper wires meant for 2.54mm pin headers. 
- 2. Jumper wire sources include [multi-wire jumper cables](https://www.elecrow.com/40-pin-male-female-splittable-jumper-wire-200mm-p-192.html), [various pin counts and lengths](https://www.adafruit.com/category/468), [3P dual female 200m long](https://www.amazon.com/uxcell-2-54mm-Female-Breadboard-Double/dp/B01M1BZHQD/), and [1P dual female 150mm long](https://www.amazon.com/EDGELEC-Breadboard-Optional-Assorted-Multicolored/dp/B07GCZVCGS/).
- 3. The wiring tables below assume you will be using the triple female jumpers shown in the photographs. For further reference, [a detailed RPi GPIO pinout diagram](https://pinout.xyz/) is available.
+ 1. You will be making six pin-to-pin connections between the Raspberry Pi (RPi) GPIO pins and the pins of CN1 adjacent to the Cyclone IV E FPGA (U2) on the Hermes-Lite 2.0 (HL2). Use 200mm or shorter dual female jumper wires meant for 2.54mm pin headers. 
+ 2. Jumper wire sources include [multi-wire jumper cables](https://www.elecrow.com/40-pin-male-female-splittable-jumper-wire-200mm-p-192.html), [various pin counts and lengths](https://www.adafruit.com/category/468), [3P dual female 200mm long](https://www.amazon.com/10pcs-2-54mm-Female-Connect-Jumper/dp/B0143YMAXI/), and [1P dual female 150mm long](https://www.amazon.com/EDGELEC-Breadboard-Optional-Assorted-Multicolored/dp/B07GCZVCGS/).
+ 3. Follow the wiring tables below. This is assuming you are using single female jumpers. For further reference, [a detailed RPi GPIO pinout diagram](https://pinout.xyz/) is available.
  * First row:
 
 | RPi GPIO Pin | HL2 CN1 Pin | 
 | -------------:| -----:|
-| 40 | 1 |
-| 38 | 3 |
-| 36 | 5 |
-| 34 | 7 |
-| 32 | 9 |
-| 30 | NC (hangs over) | 
+| 20 | 2 |
+| 22 | 1 |
+| 24 | 3 |
+| 26 | 5 |
+| 28 | 7 |
+| 30 | 10 | 
 
- ![](pictures/rpi/rpiconnect1.jpg)
- ![](pictures/rpi/rpiconnect3.jpg)
- ![](pictures/rpi/rpiconnect2.jpg)
-
- * Second row:
-
-| RPi GPIO Pin | HL2 CN1 Pin | 
-| -------------:| -----:|
-| 39 | 2 |
-| 37 | 4 |
-| 35 | 6 |
-| 33 | 8 |
-| 31 | 10 |
-| 29 | NC (hangs over) |
-
- ![](pictures/rpi/rpiconnect4.jpg)
- ![](pictures/rpi/rpiconnect6.jpg)
- ![](pictures/rpi/rpiconnect5.jpg)
 
  * Connect Ethernet and Power to HL2 as shown below. The HL2 can use a center positive [5.5mm x 2.1mm barrel connector 12V power supply](https://www.elecrow.com/12v2a-acdc-power-adapter-with-cable-p-683.html) supplying at least 2A.
 
