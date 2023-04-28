@@ -1,5 +1,5 @@
 
-There is an agreement between [Makerfabs](http://www.makerfabs.com) and kf7o that Hermes-Lite problems be diagnosed in this group before returning any Hermes-Lite to Makerfabs. If you believe there is a problem with your Hermes-Lite, the expected process is:
+There is an agreement between [Makerfabs](http://www.makerfabs.com) and kf7o that Hermes-Lite problems be diagnosed in the [Hermes-Lite Google Group](https://groups.google.com/g/hermes-lite) before returning any Hermes-Lite to Makerfabs. If you believe there is a problem with your Hermes-Lite, the expected process is:
 
 1. Post your problem to this group. This should happen within two weeks of receiving your Hermes-Lite.
 2. Wait for responses. Since this is a volunteer group, responses may take up to one week. If your issue appears resolved, you may not see additional responses. Ask again if unclear.
