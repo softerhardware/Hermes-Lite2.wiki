@@ -5,6 +5,7 @@
   * [Final Assembly](Final-Assembly)
   * [External Connections](External-Connections)
   * [Software](Software)
+  * [Repair](Repair)
 * [Hardware](Hardware)
   * [Optional IO](IO)
   * [RPi Test and Program](Raspberry-Pi-Test-and-Program)
