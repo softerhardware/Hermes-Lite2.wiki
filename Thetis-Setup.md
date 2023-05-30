@@ -1,4 +1,4 @@
-The openHPSDR Thetis program now supports protocol 1 and so can be used with the Hermes Lite. A variant of the Thetis program has been modified to better integrate with the HL2 which can be downloaded [here](https://github.com/mi0bot/OpenHPSDR-Thetis/releases/latest). This page describes the setup procedure for this modified software.   
+The openHPSDR Thetis program now supports protocol 1 and so can be used with the Hermes Lite. A variant of the Thetis program has been modified to better integrate with the HL2 which can be downloaded [here](https://github.com/mi0bot/OpenHPSDR-Thetis/releases/). This page describes the setup procedure for this modified software.   
 
 # Setup|General|H/W Select
 
