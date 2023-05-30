@@ -1,4 +1,4 @@
-The openHPSDR Thetis program now supports protocol 1 and so can be used with the Hermes Lite. A variant of the Thetis program has been modified to better integrate with the HL2 and this page describes the setup procedure for this modified software.   
+The openHPSDR Thetis program now supports protocol 1 and so can be used with the Hermes Lite. A variant of the Thetis program has been modified to better integrate with the HL2 which can be downloaded [here](https://github.com/mi0bot/OpenHPSDR-Thetis/releases/latest). This page describes the setup procedure for this modified software.   
 
 # Setup|General|H/W Select
 
@@ -18,7 +18,7 @@ The openHPSDR Thetis program now supports protocol 1 and so can be used with the
 
 ![](pictures/thetis/setup-general-options-options1.jpg)
 
-* Hermes Lite Step Attenuator should be on.
+* Hermes Lite Step Attenuator for RX1 should be enabled.
 * Auto Att allows the full rage of the ADC to be utilised. The Auto Delay determines how often the software tests for changes in the band conditions to determine if correct attenuation is being used. 
 
 # Setup|General|OC Control
@@ -58,8 +58,12 @@ The openHPSDR Thetis program now supports protocol 1 and so can be used with the
 ![](pictures/thetis/setup-pasettings-pagain.jpg)
 
 * The gain settings should all be 38.8. If not press the reset button to reset them.
+* Click Apply, then Click OK.
 
+![](pictures/thetis/drive-slider.jpg)
 
+* Click the power button to connect to the Hermes-Lite 2.0
+* The drive slider will default to -3.5dB. This will result in reduced transmit power levels. Slide this to the right to 0dB to increase to maximum power. This must be done for each band individually.
 
 
 
