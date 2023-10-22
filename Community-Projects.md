@@ -20,6 +20,7 @@
    * [Alexandrie Filter Board](https://github.com/F6ITU/Alexandrie)
    * [EER and ET](https://github.com/F6ITU/ET-EER-Project)
  * [N6QW's blog](http://n6qw.blogspot.com/) with Hermes-Lite review and enhancements
+ * [MI0BOT's Band volts interface to XPA125B amp](https://github.com/softerhardware/Hermes-Lite2/wiki/Band-Volts)
  * [KP4RX's HL2 to XPA125b Interface](https://github.com/kp4rx/hl2-xpa125b) XPA125b Automatic Band Switching and remote control capability
 
 ## CW Resources
