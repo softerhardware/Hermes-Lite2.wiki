@@ -41,6 +41,7 @@ For basic operation, the Hermes-Lite 2.0 is compatible with all software support
 
  * Experimental support by MI0BOT. See [this thread](https://groups.google.com/g/hermes-lite/c/dGGOPgxM0is/m/3ju6toNKBwAJ) 
  * [Download](https://github.com/mi0bot/OpenHPSDR-Thetis/releases/) the Hermes-Lite 2.0 specific version of Thetis. Also follow the installation instructions given there.
+ * [Hermes Lite 2 Thetis Installation and 3rd Party Apps by Rick N8SDR] (docs/Hermes_Lite_2_Thetis_Installation_and_3rd_Party_Apps_100223-V7.pdf)
  * [Thetis set-up details](Thetis-Setup)
  * [Thetis I2C Control Panel](Thetis-I2C-Control)
 
