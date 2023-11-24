@@ -19,7 +19,7 @@ The individual devices on each of the buses is selected using the I2C Address sp
 
 Data locations within a device are selected via the Reg/Control spin boxes. They have been split into a upper and lower nibble for easier setup of some devices.
 
-The Read button initiates a read and the results are displayed in the two boxes below the button. The right box displays the byte at the given address and the left, the data in the address+1.
+The Read button initiates a read and the results are displayed in the two boxes below the button. The right box displays the byte at the given address and the ones to the left, the data in the address+1, +2 & +3.
 
 The write button has an enable tick box to avoid accidental writes. The data to be written is entered in the Write Data spin box and the operation is initiated with the Write button. There is no automatic read back of the written data, so it is recommended that any values written should be read back for verification. Sometimes how this is done is not as obvious as you would think - more on this later.  
 
