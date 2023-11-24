@@ -15,6 +15,7 @@ The individual devices on each of the buses is selected using the I2C Address sp
 * Bus 1, address 0xd4 - Programmable clock generator
 * Bus 2, address 0x2c - Digital POT
 * Bus 2, address 0x20 - N2ADR filter selection switch
+* Bus 2, address 0x1D - I/O Board
 
 Data locations within a device are selected via the Reg/Control spin boxes. They have been split into a upper and lower nibble for easier setup of some devices.
 
@@ -38,7 +39,7 @@ For many devices the Reg/Control byte gives the address within the device that s
 
  ![](pictures/thetis/setup-general-firmware-i2c-nv.jpg) 
 
-The above panel shows a read of address 0xa in the digital pot device. Notice that the lower nibble is set to 0xc (b1100), so specifying a read operation. Also notice that the data read is in the left-hand data window. This is due to the read data being 9 bits and the left window will show the lower 8 bits. 
+The above panel shows a read of address 0xd in the digital pot device. Notice that the lower nibble is set to 0xc (b1100), so specifying a read operation. Also notice that the data read is in the left-hand data window. This is due to the read data being 9 bits and the left window will show the lower 8 bits. 
 
  ![](pictures/thetis/setup-general-firmware-i2c-nv-write.jpg) 
 
