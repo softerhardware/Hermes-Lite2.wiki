@@ -57,7 +57,7 @@ The openHPSDR Thetis program now supports protocol 1 and so can be used with the
 
 ![](pictures/thetis/setup-pasettings-pagain.jpg)
 
-* The gain settings should all be 38.8. If not press the reset button to reset them.
+* The gain settings should all be 100 for the bands that the HL2 supports. If not press the reset button to reset them.
 * Click Apply, then Click OK.
 
 ![](pictures/thetis/drive-slider.jpg)
