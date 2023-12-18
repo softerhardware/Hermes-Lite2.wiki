@@ -22,6 +22,7 @@
  * [N6QW's blog](http://n6qw.blogspot.com/) with Hermes-Lite review and enhancements
  * [MI0BOT's Band volts interface to XPA125B amp](https://github.com/softerhardware/Hermes-Lite2/wiki/Band-Volts)
  * [KP4RX's HL2 to XPA125b Interface](https://github.com/kp4rx/hl2-xpa125b) XPA125b Automatic Band Switching and remote control capability
+ * [DL1BZ's XPA125B control for HL2](https://github.com/dl1bz/ESP32-XPA125B-HL2) Auto band select and isolated PTT switch for XIEGU XPA125B and HL2 with ESP32 T-Display
 
 ## CW Resources
 
