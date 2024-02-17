@@ -30,7 +30,7 @@ This page describes how to use a Raspberry Pi to test and program a new Hermes-L
 | 22 | 1 |
 | 24 | 3 |
 | 26 | 5 |
-| 28 | 7 |
+| 28 | 9 |
 | 30 | 10 | 
 
 
