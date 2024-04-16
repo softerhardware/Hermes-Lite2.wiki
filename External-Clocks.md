@@ -145,7 +145,8 @@ at 10 MHz (~0.18ppm) with the internal crystal is quite good.  When using
 the GPSDO connected to CL1, the output is locked right on 10,000,000.00
 Hz and doesn't deviate.
 
-Ref: https://groups.google.com/g/hermes-lite/c/v6EqUb4QGns/m/ott2USEeAgAJ
+Ref: [Original thread on Google Groups[(https://groups.google.com/g/hermes-lite/c/v6EqUb4QGns/m/ott2USEeAgAJ)
+Ref: [EA4GPZ on external 10 MHz reference from GPSDO](https://destevez.net/2021/11/hermes-lite-2-external-10-mhz-reference/)
 
 
 # Gateware RX Synchronization
