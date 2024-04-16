@@ -52,4 +52,5 @@
  * [KF7O presentation](https://www.youtube.com/watch?v=qlgq52IIUo8&t) ( [slides](https://drive.google.com/open?id=1JvyX-ixEId9v8GD1DuFrKUxupTHkTW4A6mcX0O9TRrI) )
  * [forum.sdr-radio](https://forum.sdr-radio.com:4499/viewforum.php?f=15&sid=d814068b13f2a62ebb58884515de5d38)
  * [M0SPN](https://www.m0spn.co.uk/2020/01/08/hermes-lite-2-sdr-transceiver/)
+ * [EA4GPZ on external 10 MHz reference from GPSDO](https://destevez.net/2021/11/hermes-lite-2-external-10-mhz-reference/)
 
