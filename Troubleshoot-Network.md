@@ -92,6 +92,18 @@ Please see [this page](Address-Management-Quisk/Address-Management-Quisk)
 
 Please see [this page](Address-Management-SparkSDR/Address-Management-SparkSDR)
 
+### How can I do a detailed investigation of the data that the HL2 and the SDR application are exchanging?
+
+Note that the following tools and techniques should only be used by those comfortable with advanced networking administration and/or design, and software development.  Almost all network troubleshooting problems can be solved just by decoding the HL2's LEDs as described earlier on this page, and do not need these tools. 
+
+Having said this, the well-known [Wireshark](https://www.wireshark.org/) "sniffer" application is available in binary form for many platforms, as well as in source form.  
+
+On its own, Wireshark can be helpful because it can display the packets and their data being exchanged between the HL2 and the SDR application.  At this level it can tell you if communication is happening or not happening.
+
+If you need to dig deeper, the [OpenHPSDR-USB Plug-in for Wireshark](https://github.com/matthew-wolf-n4mtt/openhpsdr-u) is available in source form.  Once compiled and installed, it can display many but not all details of [the OpenHPSDR "Protocol 1" packets that HL2 supports](https://github.com/softerhardware/Hermes-Lite2/wiki/Protocol).
+
+Also, the [Hermes-Lite Python Module](https://github.com/softerhardware/Hermes-Lite2/tree/master/software/hermeslite) implements the discovery protocol used by HL2 and its applications.  Given it is written in Python, it is relatively easy to use it to provide command and control of the HL2 for troubleshooting, and to add additional debugging output while doing so.  This wiki's [Address-Management-Python](Address-Management-Python/Address-Management-Python) page has examples of using that module.
+
 ## Issues after the initial out-of-the-box network connection is working
 
 ### "Relay chatter" during transmit
