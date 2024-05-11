@@ -6,6 +6,7 @@
   * [External Connections](External-Connections)
   * [Software](Software)
   * [Repair](Repair)
+  * [Documents](Documents)
 * [Hardware](Hardware)
   * [Optional IO](IO)
   * [RPi Test and Program](Raspberry-Pi-Test-and-Program)
