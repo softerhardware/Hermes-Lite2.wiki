@@ -1,4 +1,4 @@
-[Thetis Installation and 3rd Party Apps](docs/Hermes_Lite_2_Thetis_Installation_and_3rd_Party_Apps_100223-V7.pdf)
+[Thetis Installation and 3rd Party Apps](docs/Hermes_Lite_2_Thetis_Installation_and_3rd_Party_Apps.pdf)
 
 [CW and Logging on linHPSDR](docs/CW_and_Logging_on_linHPSDR.pdf)
 
