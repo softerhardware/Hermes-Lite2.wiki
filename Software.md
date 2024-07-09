@@ -44,6 +44,7 @@ For basic operation, the Hermes-Lite 2.0 is compatible with all software support
  * [Hermes Lite 2 Thetis Installation and 3rd Party Apps by Rick N8SDR](docs/Hermes_Lite_2_Thetis_Installation_and_3rd_Party_Apps_100223-V7.pdf)
  * [Thetis set-up details](Thetis-Setup)
  * [Thetis I2C Control Panel](Thetis-I2C-Control)
+ * [Running multiple instances of Thetis](https://g4zal.blogspot.com/2024/02/multiple-instances-of-thetis.html)
 
 ## [LinHPSDR](https://github.com/g0orx/linhpsdr)
 
