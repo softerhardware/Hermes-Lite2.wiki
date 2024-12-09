@@ -153,6 +153,8 @@ Ref: [EA4GPZ on external 10 MHz reference from GPSDO](https://destevez.net/2021/
 
 Besides synchronizing clocks, all delay elements in the gateware receive path as well as numerical oscillators must be synchronized.
 
+**Note -** this wiki page describes how to synchronize gateware (and does not comment on SDR applications) and this feature remains experimental. The only known implemented support for this in the listed [software](https://github.com/softerhardware/Hermes-Lite2/wiki/Software) is the m5evt fork of linHPSDR SDR. It is expected that SDR developers would need to make changes to their SDR application to support this. The whole thread [here](https://groups.google.com/g/hermes-lite/c/FYS15G-tWhs) should be read to understand this further.
+
 ## HL2 Link
 
 Two HL2s must be linked as shown below. Note that on one HL2 the red wire of the 6-pin ribbon cable is on the right and the other HL2 has it on the left. The red wire must be on opposite sides for each HL2.
