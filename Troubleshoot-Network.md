@@ -30,7 +30,7 @@ The first LED to look at is the left-most one called "D2", labeled "RUN/clk" on 
 
 I recommend skipping over D3 for now to look at the next LED, D4, labeled "ADC-75/spd" on the front panel, which indicates Link Speed when we are in Idle Mode. 
   
-**If D4 is off**, the Ethernet link speed negotiation has failed, or the path between the FPGA and the Ethernet chip has failed.  Since this path is tested at the factory, chances are that this is an issue with poor signalling at the Ethernet physical interface and is thus a hardware problem that needs to be resolved.
+**If D4 is off**, the Ethernet link speed negotiation has failed, or the path between the FPGA and the Ethernet chip has failed.  Since this path is tested at the factory, chances are that this is an issue with poor signalling at the Ethernet physical interface and is thus a physical layer problem that needs to be resolved.  Typically this is an issue with the grade of Ethernet cable chosen (it needs to be CAT5 or better, capable of gigabit Ethernet), or the seating of the connector at either end, or a bent pin within a connector, or some corrosion on the pins of the connectors.  Try inspecting the connectors to look for damage or corrosion, and/or try different cables, and/or re-seating the connectors, then power-cycling the HL2 so Ethernet link speed negotiation will be repeated.
 
 **If D4 is on or flashing**, Ethernet link speed negotiation has succeeded at either 100 Mbps rate (flashing) or 1 Gbps (on) rate.  We can be confident this is not a hardware issue.
 
