@@ -25,6 +25,8 @@
  * [MI0BOT's Band volts interface to XPA125B amp](https://github.com/softerhardware/Hermes-Lite2/wiki/Band-Volts)
  * [KP4RX's HL2 to XPA125b Interface](https://github.com/kp4rx/hl2-xpa125b) XPA125b Automatic Band Switching and remote control capability
  * [DL1BZ's XPA125B control for HL2](https://github.com/dl1bz/ESP32-XPA125B-HL2) Auto band select and isolated PTT switch for XIEGU XPA125B and HL2 with ESP32 T-Display
+ * [DL1EGL 3D Enclosure pihlSDR](https://www.dl1egl.de/pihlsdr-enclosure-pihpsdr-deskhpsdr/pihlsdr-enclosure-3d-printed/)
+ * [W3URL 3D Enclosre](https://www.printables.com/model/1265339-case-for-pihpsdr-controller-mkii)
 
 ## CW Resources
 
