@@ -7,6 +7,7 @@
   * [Software](Software)
   * [Repair](Repair)
   * [Documents](Documents)
+  * [Architecture](Architecture)
 * [Hardware](Hardware)
   * [Optional IO](IO)
   * [RPi Test and Program](Raspberry-Pi-Test-and-Program)
